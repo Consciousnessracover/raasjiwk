@@ -1,0 +1,228 @@
+{
+  "engine": "Godot 4.7.2 Linux headless",
+  "release_suites": [
+    {
+      "test": "test_localization_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_scenes_combat_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_78.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_hulls_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v96_regressions.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v95_fixes.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_local_incidents_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_incident_save_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_flow_v41.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_combat_player_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_speech_market_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_life_89.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_visuals_79.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bins_77.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_inventory_ui.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_service.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_fireflies_991.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_junction_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_flow_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_overlap_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_safety_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_spatial_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_adjacent_live_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_lifecycle_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_maneuvers_101.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_turns_101.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_62.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_scene_63.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cleanup_v86.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_service_streaming_102.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_wake_reservation_102.gd",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "previously_failing": {
+    "test_traffic_62.gd": {
+      "before": "16/17",
+      "after": "17/17",
+      "cause": "hidden/misaligned frozen city fixture; physics cast before space readiness guarded"
+    },
+    "test_traffic_scene_63.gd": {
+      "before": "four failed checks + null FileAccess write",
+      "after": "0 failures",
+      "max_population": 26,
+      "max_buses": 2,
+      "visible_bus_ids": 2,
+      "bus_total_distance_px": 19832.7959982157,
+      "max_step_px": 3.364501953125,
+      "fleet_penetration_over_0_1px": false,
+      "cause": "frozen parent/streaming fixture + real off-camera service freeze and dormant queue occupancy"
+    },
+    "test_cleanup_v86.gd": {
+      "before": "3 trucks, 1 moved",
+      "after": "3 trucks, 3 moved",
+      "wanted_level": 5,
+      "cause": "assigned trucks slept beyond camera buffer"
+    }
+  },
+  "new_checks": {
+    "test_service_streaming_102.gd": "14/14",
+    "test_nc_wake_reservation_102.gd": {
+      "before": "4/5",
+      "after": "5/5"
+    }
+  },
+  "live_run": {
+    "runs": 6,
+    "seconds_per_run": 120,
+    "day_night_alternating": true,
+    "points": [
+      [
+        14900,
+        1545
+      ],
+      [
+        12300,
+        1545
+      ],
+      [
+        17500,
+        -850
+      ],
+      [
+        21900,
+        2950
+      ],
+      [
+        19300,
+        -3180
+      ],
+      [
+        14900,
+        1545
+      ]
+    ],
+    "samples": 3600,
+    "active_nc_penetrations_over_0_1px": 0,
+    "max_observed_still_seconds": 18.2,
+    "moving_samples": 7286
+  },
+  "asset_checks": 1928,
+  "android_tested": false
+}
