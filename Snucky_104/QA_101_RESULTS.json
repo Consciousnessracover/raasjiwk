@@ -1,0 +1,224 @@
+{
+  "engine": "Godot 4.7.2 Linux headless",
+  "release_suites": [
+    {
+      "test": "test_localization_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_scenes_combat_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_78.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_hulls_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v96_regressions.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v95_fixes.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_local_incidents_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_incident_save_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_flow_v41.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_combat_player_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_speech_market_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_life_89.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_visuals_79.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bins_77.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_inventory_ui.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_service.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_fireflies_991.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_junction_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_flow_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_overlap_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_safety_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_spatial_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_adjacent_live_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_lifecycle_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_maneuvers_101.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_turns_101.gd",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "fixed_regression": {
+    "before_version": "100",
+    "before_yaw_degrees": -89.995458,
+    "after_version": "101",
+    "after_yaw_degrees": 0,
+    "maneuver_checks": "21/21",
+    "directions": [
+      "right",
+      "left",
+      "up",
+      "down"
+    ]
+  },
+  "live_run": {
+    "runs": 6,
+    "seconds_per_run": 120,
+    "day_night_alternating": true,
+    "observation_points": [
+      [
+        14900,
+        1545
+      ],
+      [
+        12300,
+        1545
+      ],
+      [
+        17500,
+        -850
+      ],
+      [
+        21900,
+        2950
+      ],
+      [
+        19300,
+        -3180
+      ],
+      [
+        14900,
+        1545
+      ]
+    ],
+    "samples": 3600,
+    "active_nc_penetrations_over_0_1px": 0,
+    "max_observed_still_seconds": 17.4
+  },
+  "extra_corner_timings": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      -80
+    ],
+    [
+      0,
+      -160
+    ],
+    [
+      -80,
+      0
+    ],
+    [
+      -160,
+      0
+    ]
+  ],
+  "extra_legacy_comparison": [
+    {
+      "test": "test_traffic_62.gd",
+      "v100": "16/17",
+      "v101": "16/17",
+      "remaining": "Oncoming body denies the full bus swept envelope before an inner-exit turn"
+    },
+    {
+      "test": "test_traffic_scene_63.gd",
+      "v100": "four failed assertions and null report-file write",
+      "v101": "same four failed assertions and null report-file write"
+    },
+    {
+      "test": "test_cleanup_v86.gd",
+      "v100": "fleet3 moved1 in600frames",
+      "v101": "fleet3 moved1 in600frames"
+    }
+  ],
+  "asset_checks": 1927,
+  "android_device_tested": false
+}
