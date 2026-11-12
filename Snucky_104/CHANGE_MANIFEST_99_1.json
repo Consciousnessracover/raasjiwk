@@ -1,0 +1,49 @@
+{
+  "base": "Snucky_99_Optimized_City_RU.zip",
+  "release": "99.1",
+  "changed": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "0653c851c7c4bb0c324d1f6a4c85dc11d103e2875e69a183e26679f6b8215ecd"
+    },
+    {
+      "path": "README_RU.md",
+      "sha256": "66394e13ca7c53300186f4d6932ce354eedf9b0d2ea0adcb2bf110c8708994b6"
+    },
+    {
+      "path": "scripts/city_bins_77.gd",
+      "sha256": "d1e55c54d76b4cc4c4f8dc0c23d8175d80a9dab82e0f222871169d24ffc71a5e"
+    },
+    {
+      "path": "tools/run_checks_97.py",
+      "sha256": "ca3175303dca4b2b4f7f1689430b1d6951dde60455a08c50e265e1874259c36a"
+    }
+  ],
+  "added": [
+    {
+      "path": "UPDATE_99_1_RU.md",
+      "sha256": "5732c36882d50be9983f60523a11362cc6921cbab02e6085f697e58f00c96167"
+    },
+    {
+      "path": "scripts/bin_fireflies_99.gd",
+      "sha256": "4dc361cc336d3661261d169bf523371f6b836093dedabf4a5f91419abda438cc"
+    },
+    {
+      "path": "scripts/bin_fireflies_99.gd.uid",
+      "sha256": "e78dd803e6868ad90813a458561607560c454567adb937d30c2fe27d828c3d94"
+    },
+    {
+      "path": "tests/test_bin_fireflies_991.gd",
+      "sha256": "dbb1bc7d247e7b3935ba76a6102c155ceb3efc8260bc14dd73af0a428d4c4fa7"
+    }
+  ],
+  "removed": [],
+  "validation": {
+    "bin_fireflies": "17/17",
+    "bins77": "25/25",
+    "bin_inventory_ui": "17/17",
+    "bin_service_failures": 0,
+    "assets_checks": 1924,
+    "android_device_tested": false
+  }
+}
