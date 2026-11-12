@@ -1,0 +1,5 @@
+.godot/
+*.import.bak
+# v94: test logs and evidence are not part of the archive
+tests/*.log
+tests/evidence*/
