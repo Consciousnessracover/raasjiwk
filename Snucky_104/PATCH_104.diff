@@ -1,0 +1,1776 @@
+--- a/export_presets.cfg
++++ b/export_presets.cfg
+@@ -0,0 +1,32 @@
++[preset.0]
++name="Android"
++platform="Android"
++runnable=true
++advanced_options=false
++dedicated_server=false
++custom_features=""
++export_filter="all_resources"
++include_filter="localization/*.csv,localization/*.json"
++exclude_filter="tests/*,docs/*,tools/*,QA_*,CARGO_103_RU.md"
++export_path="build/Snucky_104.apk"
++encryption_include_filters=""
++encryption_exclude_filters=""
++encrypt_pck=false
++encrypt_directory=false
++
++[preset.0.options]
++custom_template/debug=""
++custom_template/release=""
++gradle_build/use_gradle_build=false
++architectures/armeabi-v7a=true
++architectures/arm64-v8a=true
++architectures/x86=false
++architectures/x86_64=false
++version/code=104
++version/name="1.04"
++package/unique_name="org.snucky.skway"
++package/name="Snucky Skway"
++package/signed=true
++screen/orientation=0
++screen/immersive_mode=true
++permissions/internet=false
+--- a/localization/strings.csv
++++ b/localization/strings.csv
+@@ -2584,3 +2584,76 @@
+ Перебор,Перебор,Bust
+ Победа,Победа,Win
+ Проигрыш,Проигрыш,Loss
++ГОРОД 7 / ЛОГИСТИКА,ГОРОД 7 / ЛОГИСТИКА,CITY 7 / LOGISTICS
++Грузовой терминал,Грузовой терминал,Freight terminal
++ДИСПЕТЧЕРСКАЯ,ДИСПЕТЧЕРСКАЯ,DISPATCH
++Репутация,Репутация,Reputation
++Доставлено: %d,Доставлено: %d,Delivered: %d
++Неустойка к удержанию: %d B,Неустойка к удержанию: %d B,Outstanding penalty: %d B
++Личный седан — посылки. Газель — все грузы. Купить газель можно в автосалоне за 2500 B.,Личный седан — посылки. Газель — все грузы. Купить газель можно в автосалоне за 2500 B.,Own sedan: parcels. Van: all cargo. Buy a van at the dealership for 2500 B.
++доступно,доступно,available
++реп. %d,реп. %d,rep. %d
++Следующее обновление через %d мин,Следующее обновление через %d мин,Next refresh in %d min
++Погрузка: %d%%,Погрузка: %d%%,Loading: %d%%
++Груз в пути · целостность %d%%,Груз в пути · целостность %d%%,In transit · condition %d%%
++РЕЙС №%d,РЕЙС №%d,RUN #%d
++%d мин · %d мест · %s,%d мин · %d мест · %s,%d min · %d slots · %s
++седан / газель,седан / газель,sedan / van
++газель,газель,van
++ВЗЯТЬ РЕЙС,ВЗЯТЬ РЕЙС,ACCEPT RUN
++Оплата до %d B · груз занимает %d мест,Оплата до %d B · груз занимает %d мест,Up to %d B · cargo uses %d slots
++Опечатанные места находятся в багажнике. Их нельзя продать или переложить. Ремонт машины не восстанавливает груз.,Опечатанные места находятся в багажнике. Их нельзя продать или переложить. Ремонт машины не восстанавливает груз.,Sealed cargo is in the trunk. It cannot be sold or moved. Vehicle repairs do not restore cargo.
++ПОКАЗАТЬ МАРШРУТ,ПОКАЗАТЬ МАРШРУТ,SHOW ROUTE
++ПОДТВЕРДИТЬ ОТМЕНУ · 60 B,ПОДТВЕРДИТЬ ОТМЕНУ · 60 B,CONFIRM CANCEL · 60 B
++Прервать погрузку,Прервать погрузку,Stop loading
++Отказаться от рейса,Отказаться от рейса,Cancel run
++РЕЙС ЗАВЕРШЁН,РЕЙС ЗАВЕРШЁН,RUN COMPLETE
++РЕЙС ПРЕРВАН,РЕЙС ПРЕРВАН,RUN FAILED
++Опоздание: %d мин · повреждения: %d%%,Опоздание: %d мин · повреждения: %d%%,Late: %d min · damage: %d%%
++Удержано в счёт неустойки: %d B,Удержано в счёт неустойки: %d B,Penalty withheld: %d B
++Списано: %d B,Списано: %d B,Charged: %d B
++"Остановись на площадке. Погрузка — 4 с, сдача — 3 с. Сон не останавливает срок.","Остановись на площадке. Погрузка — 4 с, сдача — 3 с. Сон не останавливает срок.",Stop in the bay. Loading: 4 s. Unloading: 3 s. Deadlines continue during sleep.
++Погрузка,Погрузка,Loading
++Осталось %d мин,Осталось %d мин,%d min remaining
++Опоздание %d мин,Опоздание %d мин,%d min late
++ПОГРУЗКА,ПОГРУЗКА,LOADING
++ОСТАНОВИСЬ ДЛЯ РАЗГРУЗКИ,ОСТАНОВИСЬ ДЛЯ РАЗГРУЗКИ,STOP TO UNLOAD
++Посылки,Посылки,Parcels
++Стройматериалы,Стройматериалы,Building materials
++Продукты,Продукты,Food
++Топливо,Топливо,Fuel
++Стекло / техника,Стекло / техника,Glass / electronics
++Серый груз,Серый груз,Grey cargo
++Рынок Города 7,Рынок Города 7,City 7 market
++Ферма,Ферма,Farm
++Казино · служебный двор,Казино · служебный двор,Casino service yard
++Магазин За МКАДом,Магазин За МКАДом,Beyond-the-ring-road shop
++Сначала заверши текущий рейс,Сначала заверши текущий рейс,Finish your current run first
++Предложение обновилось. Выбери новый рейс,Предложение обновилось. Выбери новый рейс,This offer has expired. Choose a new run.
++Подъезжай к погрузочной площадке,Подъезжай к погрузочной площадке,Drive to the loading bay
++Для этого груза нужна газель,Для этого груза нужна газель,This cargo requires a van
++Нужен личный транспорт,Нужен личный транспорт,Use your own vehicle
++Арендованное такси не подходит для грузов,Арендованное такси не подходит для грузов,A rented taxi cannot carry freight
++Транспорт находится на штрафстоянке,Транспорт находится на штрафстоянке,The vehicle is impounded
++Остановись для погрузки,Остановись для погрузки,Stop to load cargo
++Сначала заверши другой контракт,Сначала заверши другой контракт,Finish your other contract first
++Освободи места в багажнике,Освободи места в багажнике,Free up trunk space
++Этот груз доступен только ночью при репутации 4,Этот груз доступен только ночью при репутации 4,This cargo requires night time and reputation 4
++Опечатанный груз,Опечатанный груз,Sealed cargo
++Доставь груз заказчику,Доставь груз заказчику,Deliver the cargo to the customer
++Опечатанный груз нельзя продать,Опечатанный груз нельзя продать,Sealed cargo cannot be sold
++ГРУЗЫ,ГРУЗЫ,FREIGHT
++Рейс отменён,Рейс отменён,Run cancelled
++Груз утрачен: больница,Груз утрачен: больница,Cargo lost during hospitalization
++Груз конфискован,Груз конфискован,Cargo confiscated
++Машина с грузом эвакуирована,Машина с грузом эвакуирована,Cargo vehicle impounded
++Груз уничтожен,Груз уничтожен,Cargo destroyed
++Срок доставки истёк,Срок доставки истёк,Delivery deadline expired
++Сон не останавливает срок доставки,Сон не останавливает срок доставки,Delivery deadlines continue during sleep
++Погрузка прервана,Погрузка прервана,Loading interrupted
++Груз загружен. Маршрут построен,Груз загружен. Маршрут построен,Cargo loaded. Route ready.
++Опечатанный груз утрачен,Опечатанный груз утрачен,Sealed cargo lost
++Рейс прерван: задержание,Рейс прерван: задержание,Run failed: detained
++Рейс недоступен во время задержания,Рейс недоступен во время задержания,Freight jobs are unavailable during detention
++Недостаточно репутации для этого груза,Недостаточно репутации для этого груза,Your reputation is too low for this cargo
++Грузовой рейс,Грузовой рейс,Freight run
+--- a/scripts/cargo/cargo_catalog.gd
++++ b/scripts/cargo/cargo_catalog.gd
+@@ -0,0 +1,89 @@
++extends RefCounted
++# Coordinates are authored logical world positions; no streamed node lookup.
++const TERMINAL := Vector2(15600,-4310)
++const BUILDING := Vector2(15600,-4870)
++const LOAD_SECONDS := 4.0
++const UNLOAD_SECONDS := 3.0
++const CAPACITY := 24
++const REFRESH_MINUTES := 180
++const FAIL_FINE := 60
++const GREY_FINE := 250
++const TYPES := {
++    "parcel": {"name":"Посылки", "rep":0, "mult":0.8, "fragile":0.3, "slots":2, "car":true, "tags":["market","hospital","dealer","depot","farm"]},
++    "building": {"name":"Стройматериалы", "rep":0, "mult":1.0, "fragile":0.1, "slots":12, "car":false, "tags":["farm","depot","dealer"]},
++    "food": {"name":"Продукты", "rep":1, "mult":1.15, "fragile":0.4, "slots":8, "car":false, "tags":["market","hospital"]},
++    "fuel": {"name":"Топливо", "rep":2, "mult":1.4, "fragile":0.6, "slots":16, "car":false, "tags":["fuel"]},
++    "glass": {"name":"Стекло / техника", "rep":3, "mult":1.5, "fragile":1.0, "slots":10, "car":false, "tags":["hospital","dealer","depot"]},
++    "grey": {"name":"Серый груз", "rep":4, "mult":2.0, "fragile":0.3, "slots":4, "car":true, "tags":["grey"]}
++}
++# Source references: east_region_geometry_40, east_city_plan_41, casino_quarter.
++# Farm delivery is at the service road entrance, not inside the wheat/silo solids.
++const DROPS := {
++    "azs":{"name":"АЗС", "at":Vector2(13500,890), "tags":["fuel"]},
++    "market":{"name":"Рынок Города 7", "at":Vector2(13200,2380), "tags":["market"]},
++    "hospital":{"name":"Больница", "at":Vector2(13200,-30), "tags":["hospital"]},
++    "farm":{"name":"Ферма", "at":Vector2(22870,-2395), "tags":["farm"]},
++    "dealer":{"name":"Авторынок", "at":Vector2(21660,1810), "tags":["dealer"]},
++    "depot":{"name":"Автобусный парк", "at":Vector2(15800,1930), "tags":["depot"]},
++    "casino":{"name":"Казино · служебный двор", "at":Vector2(1480,-640), "tags":["grey"]},
++    "zamkad":{"name":"Магазин За МКАДом", "at":Vector2(4800,610)+Vector2(680,1800), "tags":["market","grey"]}
++}
++# Authored access aisles link every bay to the existing road graph.
++const ACCESS := [
++    [Vector2(15600,-4555),TERMINAL],
++    [Vector2(13500,1240),Vector2(13500,890)],
++    [Vector2(11900,2380),Vector2(13200,2380)],
++    [Vector2(11900,-30),Vector2(13200,-30)],
++    [Vector2(22300,-2395),Vector2(22870,-2395)],
++    [Vector2(22300,1810),Vector2(21660,1810)],
++    [Vector2(14500,1930),Vector2(15800,1930)],
++    [Vector2(650,-500),Vector2(1480,-500),Vector2(1480,-640)],
++    [Vector2(5250,1240),Vector2(5250,1900),Vector2(5250,2410),Vector2(5480,2410)]
++]
++static func destinations(type_id:String)->Array:
++    var result:Array=[]
++    if not TYPES.has(type_id):return result
++    for id in DROPS:
++        for tag in TYPES[type_id].tags:
++            if tag in DROPS[id].tags:result.append(id);break
++    return result
++static func number(value, fallback:float=0.0)->float:
++    return float(value) if (value is int or value is float) and is_finite(float(value)) else fallback
++static func integer(value, fallback:int=0)->int:return int(number(value,float(fallback)))
++static func normalize(source, loaded:bool=false)->Dictionary:
++    if not source is Dictionary or source.is_empty():return {}
++    var type_id=str(source.get("type",""))
++    # Compatibility with the early v103 integer type table.
++    if source.get("type") is int or source.get("type") is float:
++        var index=integer(source.type,-1)
++        if index>=0 and index<6:type_id=["parcel","building","food","fuel","glass","grey"][index]
++    if not TYPES.has(type_id):return {}
++    var dest=str(source.get("dest_id",""))
++    if not DROPS.has(dest):
++        if not source.has("x") or not source.has("y"):return {}
++        var p=Vector2(number(source.x,INF),number(source.y,INF))
++        if not p.is_finite():return {}
++        var legacy={Vector2(13500,850):"azs",Vector2(13200,2184):"market",Vector2(13356,-236):"hospital",Vector2(21660,1810):"dealer"}
++        if legacy.has(p):dest=legacy[p]
++        var best=250.0
++        for id in DROPS:
++            var d=p.distance_to(DROPS[id].at)
++            if d<best:best=d;dest=id
++        if not DROPS.has(dest):return {}
++    if dest not in destinations(type_id):
++        if type_id=="grey" and dest=="dealer":dest="casino"
++        else:return {}
++    var id=integer(source.get("id"),-1)
++    if id<1:return {}
++    var duration=integer(source.get("duration"),-1)
++    if duration<1 or duration>1440:return {}
++    var out={"id":id,"type":type_id,"dest_id":dest,"pay":clampi(integer(source.get("pay"),100),40,700),"duration":duration}
++    if loaded:
++        var kind=str(source.get("kind",""))
++        if kind not in ["car","truck"] or (kind=="car" and not TYPES[type_id].car):return {}
++        var deadline=integer(source.get("deadline"),-1)
++        if deadline<0 or deadline>100000000:return {}
++        out.merge({"kind":kind,"vehicle_id":"owned:"+kind,"deadline":deadline,"state":str(source.get("state","loaded")),"damage":clampf(number(source.get("damage")),0,100),"progress":0.0})
++        if out.state not in ["loading","loaded"]:return {}
++    return out
++static func destination(job:Dictionary)->Vector2:return DROPS[job.dest_id].at
+--- a/scripts/cargo/cargo_panel.gd
++++ b/scripts/cargo/cargo_panel.gd
+@@ -0,0 +1,159 @@
++extends Control
++const C=preload("res://scripts/cargo/cargo_catalog.gd")
++const L=preload("res://scripts/i18n_94.gd")
++const AMBER=Color("#f4be68")
++const TEAL=Color("#7ddac8")
++const TEXT=Color("#edf1ef")
++var jobs
++var body:VBoxContainer
++var cards:GridContainer
++var summary:VBoxContainer
++var status:Label
++var hud:PanelContainer
++var hud_label:Label
++var hud_progress:ProgressBar
++var confirm_cancel:=false
++var fingerprint:=""
++var result_mode:=false
++var back_owned:=false
++var previous_back:=true
++func t(value:String)->String:return L.text(value)
++func box(color:Color,border:Color=Color("#33464e"),radius:int=16)->StyleBoxFlat:
++    var s=StyleBoxFlat.new();s.bg_color=color;s.border_color=border;s.set_border_width_all(1);s.set_corner_radius_all(radius)
++    s.content_margin_left=20;s.content_margin_right=20;s.content_margin_top=14;s.content_margin_bottom=14
++    return s
++func label(parent:Node,text:String,font:int=20,color:Color=TEXT)->Label:
++    var l=Label.new();l.text=text;l.add_theme_font_size_override("font_size",font);l.add_theme_color_override("font_color",color)
++    l.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART;l.size_flags_horizontal=Control.SIZE_EXPAND_FILL;parent.add_child(l);return l
++func button(parent:Node,text:String,action:Callable,primary:bool=false)->Button:
++    var b=Button.new();b.text=text;b.custom_minimum_size=Vector2(0,56);b.size_flags_horizontal=Control.SIZE_EXPAND_FILL;b.focus_mode=Control.FOCUS_NONE
++    b.add_theme_font_size_override("font_size",19);b.add_theme_color_override("font_color",Color("#14232a") if primary else TEXT)
++    b.add_theme_stylebox_override("normal",box(AMBER if primary else Color("#22343c"),AMBER if primary else Color("#41545d"),10))
++    b.add_theme_stylebox_override("hover",box(Color("#ffcf89") if primary else Color("#2d424d"),AMBER,10))
++    b.add_theme_stylebox_override("pressed",box(Color("#cf9c4a") if primary else Color("#395761"),TEAL,10))
++    b.set_meta("cargo_action",action)
++    parent.add_child(b);preload("res://scripts/confirmed_tap.gd").bind(b,action);return b
++func build():
++    set_meta("skin64_skip",true)
++    name="CargoTerminalPanel";z_index=185;set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);mouse_filter=Control.MOUSE_FILTER_STOP
++    var dim=ColorRect.new();dim.color=Color(0.015,.027,.04,.88);add_child(dim);dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
++    var margin=MarginContainer.new();add_child(margin);margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
++    for side in ["left","right"]:margin.add_theme_constant_override("margin_"+side,44)
++    for side in ["top","bottom"]:margin.add_theme_constant_override("margin_"+side,22)
++    var frame=PanelContainer.new();frame.add_theme_stylebox_override("panel",box(Color("#101d27"),Color("#526269"),22));margin.add_child(frame)
++    body=VBoxContainer.new();body.add_theme_constant_override("separation",14);frame.add_child(body)
++    var header=HBoxContainer.new();body.add_child(header)
++    var head=VBoxContainer.new();head.size_flags_horizontal=Control.SIZE_EXPAND_FILL;header.add_child(head)
++    label(head,t("ГОРОД 7 / ЛОГИСТИКА"),14,AMBER);label(head,t("Грузовой терминал"),32)
++    var close_button=button(header,t("ЗАКРЫТЬ"),close)
++    close_button.custom_minimum_size.x=150;close_button.size_flags_horizontal=Control.SIZE_SHRINK_END
++    var rule=ColorRect.new();rule.custom_minimum_size.y=2;rule.color=Color("#35434c");body.add_child(rule)
++    var content=HBoxContainer.new();content.size_flags_vertical=Control.SIZE_EXPAND_FILL;content.add_theme_constant_override("separation",18);body.add_child(content)
++    var left=PanelContainer.new();left.custom_minimum_size.x=270;left.add_theme_stylebox_override("panel",box(Color("#172b33")));content.add_child(left)
++    var left_scroll=ScrollContainer.new();left_scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED;left.add_child(left_scroll)
++    summary=VBoxContainer.new();summary.custom_minimum_size.x=225;summary.size_flags_horizontal=Control.SIZE_EXPAND_FILL;summary.add_theme_constant_override("separation",12);left_scroll.add_child(summary)
++    var right=VBoxContainer.new();right.size_flags_horizontal=Control.SIZE_EXPAND_FILL;content.add_child(right)
++    status=label(right,"",17,TEAL)
++    var scroll=ScrollContainer.new();scroll.name="OffersScroll";scroll.size_flags_vertical=Control.SIZE_EXPAND_FILL;scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED;scroll.scroll_deadzone=10;right.add_child(scroll)
++    cards=GridContainer.new();cards.columns=2;cards.size_flags_horizontal=Control.SIZE_EXPAND_FILL;cards.add_theme_constant_override("h_separation",12);cards.add_theme_constant_override("v_separation",12);scroll.add_child(cards)
++    var footer=label(body,t("Остановись на площадке. Погрузка — 4 с, сдача — 3 с. Сон не останавливает срок."),15,Color("#9baeb4"));footer.custom_minimum_size.y=24
++    hud=PanelContainer.new();hud.name="CargoHUD";hud.position=Vector2(520,20);hud.size=Vector2(450,76);hud.mouse_filter=Control.MOUSE_FILTER_IGNORE
++    hud.set_meta("skin64_skip",true)
++    hud.add_theme_stylebox_override("panel",box(Color(.05,.10,.13,.94),TEAL,12));jobs.game.ui_root.add_child(hud)
++    var hv=VBoxContainer.new();hud.add_child(hv);hud_label=label(hv,"",17);hud_label.mouse_filter=Control.MOUSE_FILTER_IGNORE
++    hud_progress=ProgressBar.new();hud_progress.show_percentage=false;hud_progress.custom_minimum_size.y=5
++    var bg=StyleBoxFlat.new();bg.bg_color=Color("#283b43");bg.set_corner_radius_all(3)
++    var fill=StyleBoxFlat.new();fill.bg_color=TEAL;fill.set_corner_radius_all(3)
++    hud_progress.add_theme_stylebox_override("background",bg);hud_progress.add_theme_stylebox_override("fill",fill);hv.add_child(hud_progress)
++    var native_touch=preload("res://scripts/cargo/cargo_touch.gd").new();native_touch.panel=self;add_child(native_touch)
++    jobs.changed.connect(refresh);hide();refresh()
++func clear(parent:Node):
++    for child in parent.get_children():parent.remove_child(child);child.queue_free()
++func open(result:bool=false):
++    if not back_owned:previous_back=get_tree().quit_on_go_back;back_owned=true
++    get_tree().quit_on_go_back=false
++    result_mode=result;confirm_cancel=false;fingerprint="";show();refresh()
++    jobs.game._set_panel_hud_mode()
++func close():
++    hide();confirm_cancel=false
++    if back_owned:call_deferred("restore_back_setting")
++    jobs._reset_input()
++    if is_instance_valid(jobs.game.player) and not jobs.game.caught_lock:jobs.game._restore_hud_mode()
++func refresh():
++    if not is_instance_valid(body):return
++    hud.visible=jobs.has_active_job() and jobs.game.current_location in ["outskirts","private_sector","rich_sector"] and not visible
++    if jobs.has_active_job():
++        var a=jobs.active;var title=t(C.TYPES[a.type].name);var dest=t(C.DROPS[a.dest_id].name)
++        var minutes=int(a.deadline)-jobs.now()
++        hud_label.text="%s → %s\n%s · %d%%"%[title,dest,t("Погрузка") if a.state=="loading" else (t("Осталось %d мин")%minutes if minutes>=0 else t("Опоздание %d мин")%-minutes),roundi(100.0-float(a.damage))]
++        hud_progress.value=float(a.progress)/C.LOAD_SECONDS*100 if a.state=="loading" else (float(a.progress)/C.UNLOAD_SECONDS*100 if float(a.progress)>0 else 100.0-float(a.damage))
++    if not visible:return
++    # Progress updates do not recreate buttons beneath an active finger.
++    var token=JSON.stringify([jobs.offers,jobs.active.get("id",0),jobs.active.get("state",""),jobs.rep,jobs.debt,jobs.last_result,result_mode,confirm_cancel,L.current_language()])
++    if token==fingerprint:
++        update_status();return
++    fingerprint=token;clear(summary);clear(cards)
++    label(summary,t("ДИСПЕТЧЕРСКАЯ"),14,TEAL)
++    label(summary,str(jobs.rep),54,AMBER)
++    label(summary,t("Репутация"),18)
++    label(summary,t("Доставлено: %d")%jobs.completed,17,Color("#afc2c7"))
++    if jobs.debt>0:label(summary,t("Неустойка к удержанию: %d B")%jobs.debt,17,AMBER)
++    label(summary,t("Личный седан — посылки. Газель — все грузы. Купить газель можно в автосалоне за 2500 B."),17,Color("#b9c8cb"))
++    for type_id in C.TYPES:
++        var info=C.TYPES[type_id]
++        label(summary,"%s · %s"%[t(info.name),t("доступно") if jobs.rep>=int(info.rep) else t("реп. %d")%int(info.rep)],15,TEAL if jobs.rep>=int(info.rep) else Color("#83949c"))
++    if result_mode and not jobs.last_result.is_empty():result_card();update_status();return
++    if jobs.has_active_job():active_card()
++    else:
++        for offer in jobs.offers:offer_card(offer)
++    update_status()
++func update_status():
++    status.text=t("Следующее обновление через %d мин")%maxi(0,jobs.refresh_at-jobs.now())
++    if jobs.has_active_job():
++        var a=jobs.active
++        status.text=t("Погрузка: %d%%")%clampi(roundi(float(a.progress)/C.LOAD_SECONDS*100),0,100) if a.state=="loading" else t("Груз в пути · целостность %d%%")%roundi(100.0-float(a.damage))
++func offer_card(o:Dictionary):
++    var info=C.TYPES[o.type];var accent=AMBER if o.type=="grey" else TEAL
++    var p=PanelContainer.new();p.custom_minimum_size=Vector2(280,218);p.size_flags_horizontal=Control.SIZE_EXPAND_FILL;p.add_theme_stylebox_override("panel",box(Color("#1b2c37")));cards.add_child(p)
++    var v=VBoxContainer.new();v.add_theme_constant_override("separation",8);p.add_child(v)
++    label(v,t("РЕЙС №%d")%int(o.id),13,accent)
++    label(v,t(info.name),23)
++    label(v,t(C.DROPS[o.dest_id].name),18,Color("#b1c7cd"))
++    label(v,t("%d мин · %d мест · %s")%[int(o.duration),int(info.slots),t("седан / газель") if info.car else t("газель")],15,Color("#91aab3"))
++    var row=HBoxContainer.new();v.add_child(row);label(row,"%d B"%int(o.pay),29,AMBER)
++    var id=int(o.id);button(row,t("ВЗЯТЬ РЕЙС"),func():jobs.take(id),true)
++func active_card():
++    cards.columns=1
++    var a=jobs.active;var p=PanelContainer.new();p.size_flags_horizontal=Control.SIZE_EXPAND_FILL;p.add_theme_stylebox_override("panel",box(Color("#1b2c37"),TEAL));cards.add_child(p)
++    var v=VBoxContainer.new();v.add_theme_constant_override("separation",14);p.add_child(v)
++    label(v,t(C.TYPES[a.type].name),30);label(v,t(C.DROPS[a.dest_id].name),23,TEAL)
++    label(v,t("Оплата до %d B · груз занимает %d мест")%[int(a.pay),int(C.TYPES[a.type].slots)],20,AMBER)
++    label(v,t("Опечатанные места находятся в багажнике. Их нельзя продать или переложить. Ремонт машины не восстанавливает груз."),18)
++    button(v,t("ПОКАЗАТЬ МАРШРУТ"),func():jobs.sync_gps(true);close(),true)
++    button(v,t("ПОДТВЕРДИТЬ ОТМЕНУ · 60 B") if confirm_cancel else (t("Прервать погрузку") if a.state=="loading" else t("Отказаться от рейса")),func():
++        if confirm_cancel or a.state=="loading":jobs.cancel();result_mode=not jobs.last_result.is_empty();fingerprint="";refresh()
++        else:confirm_cancel=true;refresh())
++func result_card():
++    cards.columns=1
++    var r=jobs.last_result;var p=PanelContainer.new();p.add_theme_stylebox_override("panel",box(Color("#1b3439"),TEAL if r.success else AMBER));p.size_flags_horizontal=Control.SIZE_EXPAND_FILL;cards.add_child(p)
++    var v=VBoxContainer.new();v.add_theme_constant_override("separation",14);p.add_child(v)
++    label(v,t("РЕЙС ЗАВЕРШЁН") if r.success else t("РЕЙС ПРЕРВАН"),27,TEAL if r.success else AMBER)
++    if r.success:
++        label(v,"+%d B"%int(r.pay),54,AMBER)
++        label(v,t("Опоздание: %d мин · повреждения: %d%%")%[int(r.late),roundi(float(r.damage))],20)
++        if int(r.charged)>0:label(v,t("Удержано в счёт неустойки: %d B")%int(r.charged),19)
++    else:label(v,t(str(r.reason)),23);label(v,t("Списано: %d B")%int(r.charged),22)
++    button(v,t("ПОНЯТНО"),close,true)
++func _process(_delta:float):
++    if not is_instance_valid(jobs.game.player):return
++    hud.visible=jobs.has_active_job() and not visible and jobs.game.current_location in ["outskirts","private_sector","rich_sector"] and not jobs.game.caught_lock
++    if not jobs.has_active_job():cards.columns=1 if result_mode else (2 if size.x>1000 else 1)
++func _notification(what:int):
++    if what==NOTIFICATION_TRANSLATION_CHANGED and is_instance_valid(body):fingerprint="";refresh()
++
++func restore_back_setting():
++    if visible or not back_owned:return
++    get_tree().quit_on_go_back=previous_back;back_owned=false
++
++func _exit_tree():
++    if back_owned:get_tree().quit_on_go_back=previous_back
+--- a/scripts/cargo/cargo_touch.gd
++++ b/scripts/cargo/cargo_touch.gd
+@@ -0,0 +1,50 @@
++extends Node
++# Native Android touches are routed before GUI mouse emulation, as in the HUD.
++# The same gesture may scroll OR activate a button, never both.
++var panel
++var finger:=-1
++var start:=Vector2.ZERO
++var last:=Vector2.ZERO
++var target:WeakRef
++var scroll:ScrollContainer
++var scroll_start:=0
++var dragging:=false
++var last_touch:=-1000
++func reset():finger=-1;target=null;scroll=null;dragging=false
++func hit(control:Control,at:Vector2)->bool:
++    if not control.is_visible_in_tree() or not control.get_global_rect().has_point(at):return false
++    var parent=control.get_parent()
++    while parent!=null and parent!=panel:
++        if parent is ScrollContainer and not parent.get_global_rect().has_point(at):return false
++        parent=parent.get_parent()
++    return true
++func _input(event:InputEvent):
++    if not panel.visible:reset();return
++    if panel.jobs.game.caught_lock:return
++    if event is InputEventMouseButton or event is InputEventMouseMotion:
++        if Time.get_ticks_msec()-last_touch<800:get_viewport().set_input_as_handled()
++        return
++    if event is InputEventScreenTouch:
++        last_touch=Time.get_ticks_msec()
++        if event.pressed:
++            if finger!=-1:dragging=true;get_viewport().set_input_as_handled();return
++            finger=event.index;start=event.position;last=start;dragging=false;target=null;scroll=null
++            for child in panel.find_children("*","ScrollContainer",true,false):
++                if hit(child,start):scroll=child;scroll_start=child.scroll_vertical;break
++            for button in panel.find_children("*","Button",true,false):
++                if not button.disabled and hit(button,start):target=weakref(button);break
++        elif event.index==finger:
++            var b=target.get_ref() if target!=null else null
++            var activate=not event.canceled and not dragging and event.position.distance_to(start)<10 and is_instance_valid(b) and hit(b,event.position)
++            reset()
++            if activate:
++                var action:Callable=b.get_meta("cargo_action",Callable())
++                if action.is_valid():action.call()
++        get_viewport().set_input_as_handled()
++    elif event is InputEventScreenDrag and event.index==finger:
++        last_touch=Time.get_ticks_msec();last=event.position
++        if last.distance_to(start)>=10:dragging=true
++        if dragging and is_instance_valid(scroll):scroll.scroll_vertical=scroll_start-roundi(last.y-start.y)
++        get_viewport().set_input_as_handled()
++func _notification(what:int):
++    if what in [NOTIFICATION_APPLICATION_FOCUS_OUT,NOTIFICATION_WM_WINDOW_FOCUS_OUT]:reset()
+--- a/scripts/cargo/cargo_world.gd
++++ b/scripts/cargo/cargo_world.gd
+@@ -0,0 +1,59 @@
++extends Node2D
++const C=preload("res://scripts/cargo/cargo_catalog.gd")
++const L=preload("res://scripts/i18n_94.gd")
++var jobs
++var art:Sprite2D
++var collision_bodies:Array[StaticBody2D]=[]
++func _ready():
++    name="CargoTerminalWorld";z_index=1
++    art=Sprite2D.new();art.texture=load("res://assets/cargo_terminal_103.webp");art.scale=Vector2.ONE*(700.0/768.0);art.position=C.BUILDING;add_child(art)
++    # Independent world-unit footprints matched to opaque building/container parts.
++    for rect in solid_rects():
++        var body=StaticBody2D.new();body.collision_layer=2;body.collision_mask=0;body.position=rect.get_center();add_child(body)
++        var cs=CollisionShape2D.new();var shape=RectangleShape2D.new();shape.size=rect.size;cs.shape=shape;body.add_child(cs);collision_bodies.append(body)
++func solid_rects()->Array[Rect2]:
++    return [Rect2(C.BUILDING+Vector2(-195,-150),Vector2(340,315)),Rect2(C.BUILDING+Vector2(-300,10),Vector2(150,170)),Rect2(C.BUILDING+Vector2(160,-100),Vector2(155,270))]
++func sync():
++    var outdoor=jobs.game.current_location in ["outskirts","private_sector","rich_sector"]
++    visible=outdoor
++    for body in collision_bodies:body.collision_layer=2 if outdoor else 0
++    if not outdoor:return
++    position=jobs.game.player.position-jobs.pos()
++    queue_redraw()
++func _draw():
++    if not is_instance_valid(jobs.game.player):return
++    # Keep the existing service drive (-4640..-4470) fully visible and open.
++    draw_rect(Rect2(C.BUILDING-Vector2(410,250),Vector2(820,440)),Color("#424d51"))
++    draw_rect(Rect2(C.TERMINAL-Vector2(410,140),Vector2(820,360)),Color("#3b464b"))
++    for x in [-280.0,0.0,280.0]:
++        var bay=Rect2(C.TERMINAL+Vector2(x-100,-90),Vector2(200,280))
++        draw_rect(bay,Color(.85,.78,.58,.7),false,3)
++    var near=jobs.pos().distance_to(C.TERMINAL)<650
++    if near:
++        _caption(C.TERMINAL+Vector2(-175,-110),L.text("ПОГРУЗКА"),Color("#f4be68"))
++        if jobs.has_active_job() and jobs.active.state=="loading":
++            var width=clampf(float(jobs.active.progress)/C.LOAD_SECONDS,0,1)*240
++            draw_rect(Rect2(C.TERMINAL+Vector2(-120,-65),Vector2(240,8)),Color("#1c2f38"));draw_rect(Rect2(C.TERMINAL+Vector2(-120,-65),Vector2(width,8)),Color("#7ddac8"))
++    if jobs.has_active_job() and jobs.active.state=="loaded":
++        var target=C.destination(jobs.active)
++        if jobs.pos().distance_to(target)<1600:
++            draw_circle(target,108,Color(.2,.8,.65,.13))
++            draw_arc(target,106,0,TAU,48,Color("#7ddac8"),3)
++            # Four corners read as a loading bay rather than a solid yellow tile.
++            for sign_x in [-1,1]:
++                for sign_y in [-1,1]:
++                    var p=target+Vector2(sign_x*65,sign_y*65)
++                    draw_line(p,p-Vector2(sign_x*24,0),Color("#f4be68"),4);draw_line(p,p-Vector2(0,sign_y*24),Color("#f4be68"),4)
++            if jobs.pos().distance_to(target)<220:
++                _caption(target+Vector2(-150,-140),L.text("ОСТАНОВИСЬ ДЛЯ РАЗГРУЗКИ"),Color("#7ddac8"))
++                var progress=clampf(float(jobs.active.progress)/C.UNLOAD_SECONDS,0,1)
++                draw_arc(target,90,-PI/2,-PI/2+TAU*progress,40,Color("#f4be68"),6)
++func _caption(at:Vector2,text:String,color:Color):
++    draw_string(ThemeDB.fallback_font,at,text,HORIZONTAL_ALIGNMENT_LEFT,-1,18,color)
++
++func draw_map(canvas:CanvasItem,mapper:Callable,large:bool):
++    var at:Vector2=mapper.call(C.TERMINAL)
++    var r=7.0 if large else 3.0
++    canvas.draw_rect(Rect2(at-Vector2.ONE*r,Vector2.ONE*r*2),Color("#f4be68"))
++    canvas.draw_line(at-Vector2(r,0),at+Vector2(r,0),Color("#26343d"),1)
++    if large:canvas.draw_string(ThemeDB.fallback_font,at+Vector2(12,5),L.text("Грузовой терминал"),HORIZONTAL_ALIGNMENT_LEFT,-1,14,Color("#f4be68"))
+--- a/scripts/cargo_jobs_103.gd
++++ b/scripts/cargo_jobs_103.gd
+@@ -1,113 +1,251 @@
+ extends Node
+-# All positions are logical coordinates, independent of streamed world origin.
+-const TERMINAL=Vector2(15600,-4300)
+-const DROPS=[['АЗС',Vector2(13500,850),'fuel'],['Рынок',Vector2(13200,2184),'market'],['Больница',Vector2(13356,-236),'hospital'],['Авторынок',Vector2(21660,1810),'dealer']]
+-const TYPES=[['Посылки',0,.8,.3],['Стройматериалы',0,1.0,.1],['Продукты',1,1.15,.4],['Топливо',2,1.4,.6],['Стекло / техника',3,1.5,1.0],['Серый груз',4,2.2,.3]]
++# Compatibility entry point. Model, panel and world view have separate ownership.
++signal changed
++const Catalog=preload("res://scripts/cargo/cargo_catalog.gd")
++const I18n=preload("res://scripts/i18n_94.gd")
+ var game
+ var offers:Array=[]
+ var active:Dictionary={}
+-var rep=0
+-var completed=0
+-var failed=0
+-var refresh_at=-1
+-var serial=0
+-var panel:PanelContainer
+-var list:VBoxContainer
+-var hud:Label
+-var art:Sprite2D
+-var timer=0.0
+-var solid:StaticBody2D
+-var drop_marker:Polygon2D
+-func setup(g):
+-    game=g
++var car_cargo:Array=[]
++var rep:=0
++var completed:=0
++var failed:=0
++var debt:=0
++var refresh_at:=-1
++var serial:=0
++var last_result:Dictionary={}
++var view
++var world
++var timer:=0.0
++var initialized:=false
++var legacy_payload:=false
++var route_target:=Vector2.INF
++var route_synced:=false
++var panel:Control:
++    get:return view if is_instance_valid(view) else null
++func setup(g):game=g
+ func now()->int:return int(game.day_index)*1440+int(game.game_time_minutes)
+ func night()->bool:return int(game.game_time_minutes)>=1260 or int(game.game_time_minutes)<360
+-func pos()->Vector2:return game.city_streamer.logical_position()
+-func state()->Dictionary:return {'offers':offers,'active':active,'rep':rep,'completed':completed,'failed':failed,'refresh':refresh_at,'serial':serial}
+-func restore(d:Dictionary):
+-    offers=d.get('offers',[]);active=d.get('active',{});rep=int(d.get('rep',0));completed=int(d.get('completed',0));failed=int(d.get('failed',0));refresh_at=int(d.get('refresh',-1));serial=int(d.get('serial',0))
++func pos()->Vector2:
++    if is_instance_valid(game.city_streamer) and game.city_streamer.running():return game.city_streamer.logical_position()
++    return game.player.position+Vector2(preload("res://scripts/city_layout.gd").ORIGINS.get(game.current_location,Vector2.ZERO))
++func state()->Dictionary:
++    return {"schema":1 if legacy_payload else 2,"offers":offers.duplicate(true),"active":active.duplicate(true),"car_cargo":car_cargo.duplicate(true),"rep":rep,"completed":completed,"failed":failed,"debt":debt,"refresh":refresh_at,"serial":serial,"result":last_result.duplicate(true)}
++func restore(d):
++    legacy_payload=false;route_synced=false;route_target=Vector2.INF
++    offers.clear();active={};car_cargo.clear();last_result={};rep=0;completed=0;failed=0;debt=0;refresh_at=-1;serial=0
++    if not d is Dictionary:return
++    rep=clampi(Catalog.integer(d.get("rep")),0,10000)
++    completed=maxi(0,Catalog.integer(d.get("completed")));failed=maxi(0,Catalog.integer(d.get("failed")))
++    debt=clampi(Catalog.integer(d.get("debt")),0,100000)
++    refresh_at=Catalog.integer(d.get("refresh"),-1);serial=maxi(0,Catalog.integer(d.get("serial")))
++    if d.get("offers") is Array:
++        var used={}
++        for item in d.offers:
++            var job=Catalog.normalize(item)
++            if not job.is_empty() and not used.has(job.id) and offers.size()<4:
++                offers.append(job);used[job.id]=true;serial=maxi(serial,int(job.id))
++    active=Catalog.normalize(d.get("active"),true)
++    if not active.is_empty():
++        serial=maxi(serial,int(active.id));offers=offers.filter(func(o):return o.id!=active.id)
++    if d.get("car_cargo") is Array and str(active.get("kind",""))=="car":
++        for item in d.car_cargo:
++            if item is Dictionary and is_sealed(item) and Catalog.integer(item.get("cargo_job_id"),-1)==int(active.id) and str(item.get("cargo_vehicle",""))=="owned:car" and car_cargo.size()<4:car_cargo.append(item.duplicate(true))
++    legacy_payload=Catalog.integer(d.get("schema"))<2 and not active.is_empty()
++    if d.get("result") is Dictionary:
++        var r=d.result
++        if r.get("success") is bool:
++            last_result={"success":r.success,"pay":maxi(0,Catalog.integer(r.get("pay"))),"gross":maxi(0,Catalog.integer(r.get("gross"))),"damage":clampf(Catalog.number(r.get("damage")),0,100),"late":maxi(0,Catalog.integer(r.get("late"))),"reason":str(r.get("reason","")),"charged":maxi(0,Catalog.integer(r.get("charged")))}
+ func build():
+-    art=Sprite2D.new();art.texture=load("res://assets/cargo_terminal_103.webp");art.scale=Vector2.ONE*.75;art.z_index=2;game.world_root.add_child(art)
+-    solid=StaticBody2D.new();solid.collision_layer=2;solid.collision_mask=0;art.add_child(solid)
+-    var shape=CollisionShape2D.new();var rect=RectangleShape2D.new();rect.size=Vector2(620,300);shape.shape=rect;solid.add_child(shape)
+-    drop_marker=Polygon2D.new();drop_marker.polygon=PackedVector2Array([Vector2(-40,-40),Vector2(40,-40),Vector2(40,40),Vector2(-40,40)]);drop_marker.color=Color(1,.75,.1,.35);game.world_root.add_child(drop_marker)
+-    var layer=CanvasLayer.new();layer.layer=35;add_child(layer)
+-    hud=Label.new();hud.position=Vector2(16,150);hud.add_theme_font_size_override('font_size',18);layer.add_child(hud)
+-    panel=PanelContainer.new();panel.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT);panel.offset_left=36;panel.offset_top=24;panel.offset_right=-36;panel.offset_bottom=-24;layer.add_child(panel);panel.hide()
+-    var scroll=ScrollContainer.new();panel.add_child(scroll)
+-    list=VBoxContainer.new();list.size_flags_horizontal=Control.SIZE_EXPAND_FILL;scroll.add_child(list)
+-func button(text:String,action:Callable):
+-    var b=Button.new();b.text=text;b.custom_minimum_size.y=66;list.add_child(b);b.pressed.connect(action)
++    view=preload("res://scripts/cargo/cargo_panel.gd").new();view.jobs=self;game.ui_root.add_child(view);view.build()
++    world=preload("res://scripts/cargo/cargo_world.gd").new();world.jobs=self;add_child(world)
++    initialized=true
++    # Called after truck_cargo restoration. Only v103 manifests may be reconstructed.
++    if legacy_payload:
++        if not _load_payload():active={}
++        legacy_payload=false
++    _clean_orphans()
++    changed.emit()
++func has_active_job()->bool:return not active.is_empty()
++func is_sealed(item)->bool:return item is Dictionary and item.has("cargo_job_id")
++func _items_for(kind:String)->Array:return car_cargo if kind=="car" else game.truck_cargo
++func _clean_orphans():
++    var keep_id=int(active.get("id",-1))
++    for items in [game.truck_cargo,car_cargo]:
++        for i in range(items.size()-1,-1,-1):
++            var item=items[i]
++            if is_sealed(item) and int(item.get("cargo_job_id",-2))!=keep_id:items.remove_at(i)
++func _payload_count()->int:
++    var count=0
++    for item in _items_for(str(active.get("kind",""))):
++        if is_sealed(item) and int(item.get("cargo_job_id",-1))==int(active.get("id",-2)) and str(item.get("cargo_vehicle",""))==str(active.get("vehicle_id","")):count+=1
++    return count
++func _load_payload()->bool:
++    var slots=int(Catalog.TYPES[active.type].slots)
++    var items=_items_for(str(active.kind))
++    if items.size()+slots>(4 if active.kind=="car" else Catalog.CAPACITY):return false
++    for index in range(slots):
++        items.append({"id":"cargo_sealed","name":"Опечатанный груз","value":0,"cargo_job_id":int(active.id),"cargo_vehicle":str(active.vehicle_id),"cargo_unit":index,"cargo_health":100.0})
++    return true
++func _remove_payload():
++    for items in [game.truck_cargo,car_cargo]:
++        for i in range(items.size()-1,-1,-1):
++            if is_sealed(items[i]):items.remove_at(i)
++func save():
++    changed.emit()
++    if initialized:game._save_game()
++func notify(text:String):game._show_toast(text)
++func generate():
++    offers.clear();refresh_at=now()+Catalog.REFRESH_MINUTES
++    var pool=[]
++    for id in Catalog.TYPES:
++        if rep>=int(Catalog.TYPES[id].rep) and (id!="grey" or night()):pool.append(id)
++    for index in range(4):
++        # A starter always has a parcel run available for the owned sedan.
++        var type_id="parcel" if index==0 else str(pool.pick_random())
++        var type_info=Catalog.TYPES[type_id];var dest_id=str(Catalog.destinations(type_id).pick_random())
++        var dist=Catalog.TERMINAL.distance_to(Catalog.DROPS[dest_id].at)*1.25
++        var pay=(65.0+dist*.016)*float(type_info.mult)*(1.15 if night() else 1.0)
++        serial+=1
++        offers.append({"id":serial,"type":type_id,"dest_id":dest_id,"pay":clampi(roundi(pay),65,620),"duration":clampi(int(dist/120.0*1.5*(.7 if type_id=="food" else 1.0))+20,30,360)})
++    changed.emit()
++func take(id:int)->String:
++    if game.caught_lock:return _error("Рейс недоступен во время задержания")
++    if has_active_job():return _error("Сначала заверши текущий рейс")
++    if now()>=refresh_at:generate()
++    var chosen={}
++    for o in offers:
++        if int(o.id)==id:chosen=o;break
++    if chosen.is_empty():return _error("Предложение обновилось. Выбери новый рейс")
++    if not _at_terminal():return _error("Подъезжай к погрузочной площадке")
++    var kind=str(game.player.vehicle_mode);var info=Catalog.TYPES[chosen.type]
++    if kind not in ["car","truck"] or (kind=="car" and not info.car):return _error("Для этого груза нужна газель")
++    if not bool(game.vehicle_owned.get(kind,false)):return _error("Нужен личный транспорт")
++    if _rental_car(kind):return _error("Арендованное такси не подходит для грузов")
++    if game.impounded_vehicles.has(kind):return _error("Транспорт находится на штрафстоянке")
++    if absf(game.player.vehicle_speed)>15:return _error("Остановись для погрузки")
++    if game.contract_stage!="none":return _error("Сначала заверши другой контракт")
++    if _items_for(kind).size()+int(info.slots)>(4 if kind=="car" else Catalog.CAPACITY):return _error("Освободи места в багажнике")
++    if rep<int(info.rep):return _error("Недостаточно репутации для этого груза")
++    if chosen.type=="grey" and not night():return _error("Этот груз доступен только ночью при репутации 4")
++    active=chosen.duplicate(true);active.merge({"kind":kind,"vehicle_id":"owned:"+kind,"state":"loading","progress":0.0,"deadline":now()+int(chosen.duration),"damage":0.0})
++    offers.erase(chosen);last_result={};_reset_input();save();return ""
++func _rental_car(kind:String)->bool:
++    if kind!="car" or not is_instance_valid(game.features52):return false
++    var taxi=game.features52.taxi.depot if is_instance_valid(game.features52.taxi) else null
++    return is_instance_valid(taxi) and taxi.rental_active()
++func _error(message:String)->String:
++    var translated=I18n.text(message);notify(translated);return translated
++func _at_terminal()->bool:
++    return is_instance_valid(game.player) and game.current_location=="outskirts" and pos().distance_to(Catalog.TERMINAL)<165.0
++func offer_interaction()->bool:
++    if not initialized or not _at_terminal() or game.caught_lock or game.lockpick_active or game.player.is_hidden_from_guards:return false
++    game.interaction_kind="cargo_terminal";game.interaction_target=self
++    game.action_button.text=I18n.text("ГРУЗЫ");game.action_button.disabled=false;return true
+ func show_panel():
+-    for c in list.get_children():list.remove_child(c);c.queue_free()
+-    var label=Label.new();label.text='Грузовой терминал · Репутация %d · Доставлено %d'%[rep,completed];list.add_child(label)
+-    if not active.is_empty():button('Отказаться от заказа · неустойка 60 B',func():fail('Заказ отменён');show_panel())
+-    else:
+-        for o in offers:
+-            var id=int(o.id)
+-            button('%s → %s · %d B · %d мин'%[o.title,o.destination,int(o.pay),int(o.duration)],func():take(id))
+-    button('Закрыть',func():panel.hide())
+-    panel.show()
+-func offer_interaction()->bool:
+-    if game.current_location!='outskirts' or pos().distance_to(TERMINAL)>150:return false
+-    game.interaction_kind='cargo_terminal';game.interaction_target=self;game.action_button.text='ГРУЗЫ';game.action_button.disabled=false;return true
+-func generate():
+-    offers.clear();refresh_at=now()+180
+-    for i in range(4):
+-        var pool=[]
+-        for t in range(TYPES.size()):
+-            if rep>=TYPES[t][1] and (t!=5 or night()):pool.append(t)
+-        var t=int(pool.pick_random());var d=DROPS.pick_random()
+-        if t==3:d=DROPS[0]
+-        if t==2:d=DROPS[1+randi()%2]
+-        if t==5:d=DROPS[3]
+-        var distance=TERMINAL.distance_to(d[1]);serial+=1
+-        offers.append({'id':serial,'type':t,'title':TYPES[t][0],'destination':d[0],'x':d[1].x,'y':d[1].y,'pay':int((40+distance*.06)*TYPES[t][2]*(1.35 if night() else 1.0)),'duration':maxi(15,int(distance/90*1.6*(.7 if t==2 else 1.0))+10)})
+-func take(id:int):
+-    if not active.is_empty():return
+-    if game.current_location!='outskirts' or pos().distance_to(TERMINAL)>150:return
+-    for o in offers:
+-        if int(o.id)!=id:continue
+-        var kind=str(game.player.vehicle_mode);var t=int(o.type)
+-        if kind not in ['car','truck'] or (kind!='truck' and t not in [0,5]):game._show_toast('Подъезжай на подходящем грузовике');return
+-        if t==5 and not night():game._show_toast('Серый груз доступен только ночью');return
+-        active=o.duplicate(true);active.kind=kind;active.deadline=now()+int(o.duration);active.last_damage=float(game.owned_vehicle_damage.get(kind,0));active.damage=0.0
+-        offers.erase(o)
+-        if t==5:game.heat_level=mini(100,game.heat_level+15)
+-        if is_instance_valid(panel):panel.hide()
+-        game._save_game();return
+-func fail(reason:String,arrest=false):
+-    if active.is_empty():return
+-    var fine=60+(250 if arrest and int(active.type)==5 else 0)
+-    var charged=mini(game.babliki,fine);game.babliki-=charged;active={};rep=maxi(0,rep-1);failed+=1
+-    game._show_toast('%s · −%d B'%[reason,charged]);game._update_hud();game._save_game()
+-func _process(delta):
+-    if not is_instance_valid(hud) or not is_instance_valid(game.player) or not is_instance_valid(game.city_streamer):return
+-    if is_instance_valid(art):
+-        art.visible=game.current_location=="outskirts"
+-        solid.collision_layer=2 if art.visible else 0
+-        art.position=TERMINAL+Vector2(0,-230)-(pos()-game.player.position)
+-    if is_instance_valid(drop_marker):
+-        drop_marker.visible=not active.is_empty() and game.current_location=="outskirts"
+-        if not active.is_empty():drop_marker.position=Vector2(float(active.x),float(active.y))-(pos()-game.player.position)
++    if not _at_terminal() or game.caught_lock:return
++    if now()>=refresh_at:generate()
++    view.open();_reset_input()
++func _reset_input():
++    if is_instance_valid(game.joystick):game.joystick.reset_input()
++    if is_instance_valid(game.mobile_hud_input):game.mobile_hud_input.reset_input()
++    if is_instance_valid(game.player):game.player.joystick_vector=Vector2.ZERO;game.player.velocity=Vector2.ZERO;game.player.vehicle_speed=0.0
++func cancel():
++    if not has_active_job():return
++    if active.state=="loading":
++        active={};last_result={};save();return
++    fail("Рейс отменён")
++func fail(reason:String,arrest:bool=false,persist:bool=true):
++    if not has_active_job():return
++    var was_loading=active.state=="loading"
++    var fine=0 if was_loading else Catalog.FAIL_FINE+(Catalog.GREY_FINE if arrest and active.type=="grey" else 0)
++    var charged=mini(game.babliki,fine);game.babliki-=charged;debt+=fine-charged
++    if not was_loading:rep=maxi(0,rep-1);failed+=1
++    _remove_payload();active={};clear_gps()
++    last_result={"success":false,"reason":reason,"charged":charged,"pay":0,"gross":0,"late":0,"damage":0.0}
++    if is_instance_valid(view):view.close()
++    if initialized:
++        notify(I18n.text(reason));game._update_hud();changed.emit()
++        if persist:game.call_deferred("_save_game")
++func on_hospitalized():fail("Груз утрачен: больница",false,false)
++func on_arrested():fail("Груз конфискован",true,false)
++func on_impounded(kind:String):
++    if str(active.get("kind",""))==kind:fail("Машина с грузом эвакуирована",false,false)
++func record_damage(kind:String,amount:float):
++    if not has_active_job() or active.state!="loaded" or str(active.kind)!=kind or amount<=0 or _rental_car(kind):return
++    # Vehicle wear is 0..1. Cargo health is separate and cannot be repaired at a garage.
++    active.damage=clampf(float(active.damage)+amount*100.0*float(Catalog.TYPES[active.type].fragile)*2.0,0,100)
++    for item in _items_for(kind):
++        if is_sealed(item):item.cargo_health=100.0-float(active.damage)
++    changed.emit()
++    if float(active.damage)>=100.0:fail("Груз уничтожен")
++func check_deadline():
++    if has_active_job() and active.state=="loaded" and now()>int(active.deadline)+int(active.duration):fail("Срок доставки истёк")
++func sleep_warning(minutes:float)->String:
++    if has_active_job() and active.state=="loaded" and now()+minutes>int(active.deadline):return I18n.text("Сон не останавливает срок доставки")
++    return ""
++func _nav():
++    return game.features52.nav if is_instance_valid(game.features52) and is_instance_valid(game.features52.nav) else null
++func sync_gps(activate:bool=false):
++    var nav=_nav()
++    if nav==null:return
++    var target=Catalog.destination(active) if has_active_job() and active.state=="loaded" else Vector2.INF
++    if route_synced and target==route_target and not activate:return
++    route_target=target;route_synced=true
++    if target.is_finite():
++        if activate:nav.set_waypoint(target,"cargo")
++        else:nav.update_waypoint(target,"cargo")
++    else:nav.clear_waypoint("cargo")
++func clear_gps():
++    route_target=Vector2.INF
++    var nav=_nav()
++    if nav!=null:nav.clear_waypoint("cargo")
++func _process(delta:float):
++    if not initialized or not is_instance_valid(game.player):return
++    if not is_instance_valid(world):return
++    world.sync()
++    if not has_active_job():
++        timer-=delta
++        if timer<=0:timer=.5;sync_gps();_refresh_if_due()
++        return
++    if active.state=="loading":
++        if not _at_terminal() or str(game.player.vehicle_mode)!=str(active.kind) or absf(game.player.vehicle_speed)>15:
++            active={};notify(I18n.text("Погрузка прервана"));save();return
++        active.progress=float(active.progress)+minf(delta,.1)
++        changed.emit()
++        if float(active.progress)>=Catalog.LOAD_SECONDS:
++            if not _load_payload():active={};_error("Освободи места в багажнике");save();return
++            active.state="loaded";active.progress=0.0;active.deadline=now()+int(active.duration)
++            if active.type=="grey":game.heat_level=mini(100,game.heat_level+15)
++            sync_gps(true);notify(I18n.text("Груз загружен. Маршрут построен"));save()
++        return
++    # Always check expiry before allowing delivery after sleep / time jumps.
++    check_deadline()
++    if not has_active_job():return
++    if _payload_count()!=int(Catalog.TYPES[active.type].slots):fail("Опечатанный груз утрачен");return
++    var near=game.current_location in ["outskirts","private_sector","rich_sector"] and pos().distance_to(Catalog.destination(active))<110
++    var driving=str(game.player.vehicle_mode)==str(active.kind) and not _rental_car(str(active.kind))
++    if near and driving and absf(game.player.vehicle_speed)<15 and not game.caught_lock:
++        active.progress=float(active.progress)+minf(delta,.1)
++        if float(active.progress)>=Catalog.UNLOAD_SECONDS:complete();return
++    else:active.progress=0.0
+     timer-=delta
+-    if timer>0:return
+-    timer=.5
++    if timer<=0:timer=.5;sync_gps();_refresh_if_due();changed.emit()
++func _refresh_if_due():
+     if now()>=refresh_at:generate()
+-    hud.text=''
+-    if active.is_empty():return
+-    var damage=float(game.owned_vehicle_damage.get(str(active.kind),0))
+-    active.damage=float(active.damage)+maxf(0,damage-float(active.last_damage));active.last_damage=damage
+-    var left=int(active.deadline)-now()
+-    if left < -int(active.duration):fail('Срок доставки истёк');return
+-    hud.text='%s → %s · %d мин'%[active.title,active.destination,left]
+-    if game.current_location!='outskirts' or str(game.player.vehicle_mode)!=str(active.kind):return
+-    if pos().distance_to(Vector2(float(active.x),float(active.y)))>110 or absf(game.player.vehicle_speed)>20:return
+-    var base=float(active.pay);var pay=maxi(int(base*.2),int(base*clampf(1.0+float(mini(left,0))/float(active.duration),0,1)-float(active.damage)*1.5*TYPES[int(active.type)][3]))
+-    game.babliki+=pay;completed+=1
+-    if left>=0 and float(active.damage)<1:rep+=1
+-    active={};game._show_toast('Груз доставлен · +%d B'%pay);game._update_hud();game._save_game()
+-
++func complete():
++    if not has_active_job() or active.state!="loaded":return
++    var late=maxi(0,now()-int(active.deadline));var base=int(active.pay)
++    var gross=maxi(roundi(base*.2),roundi(base*clampf(1.0-float(late)/float(active.duration),0,1)*(1.0-float(active.damage)/100.0)))
++    var withheld=mini(debt,gross);debt-=withheld;var payout=gross-withheld
++    last_result={"success":true,"gross":gross,"pay":payout,"damage":float(active.damage),"late":late,"charged":withheld,"reason":""}
++    game.babliki+=payout;completed+=1
++    if late==0 and float(active.damage)<10:rep+=1
++    elif late>int(active.duration)/2:rep=maxi(0,rep-1)
++    _remove_payload();active={};clear_gps();_reset_input();game._update_hud();save()
++    view.open(true)
++func _notification(what:int):
++    if what==NOTIFICATION_WM_GO_BACK_REQUEST and is_instance_valid(view) and view.visible:view.close()
+ func _unhandled_input(event):
+-    if is_instance_valid(panel) and panel.visible and event.is_action_pressed("ui_cancel"):
+-        panel.hide();get_viewport().set_input_as_handled()
++    if is_instance_valid(view) and view.visible and event.is_action_pressed("ui_cancel"):
++        view.close();get_viewport().set_input_as_handled()
+--- a/scripts/expansion_v24.gd
++++ b/scripts/expansion_v24.gd
+@@ -276,7 +276,8 @@
+     for connection in slot.pressed.get_connections():
+         var connected: Callable = connection.callable
+         if slot.pressed.is_connected(connected):slot.pressed.disconnect(connected)
+-    var can_activate := not item.is_empty() and not blocked and callback.is_valid()
++    var sealed: bool=game.cargo_jobs.is_sealed(item)
++    var can_activate := not item.is_empty() and not blocked and not sealed and callback.is_valid()
+     slot.disabled = not can_activate
+     slot.tooltip_text = ""
+     slot.text = ""
+@@ -287,6 +288,10 @@
+         slot.add_theme_font_size_override("font_size",46)
+         slot.tooltip_text = "Багажник газельки заполнен! Контрактный груз занимает весь багажник."
+     elif not item.is_empty():
++        if sealed:
++            slot.text=game.I18n94.text("Опечатанный груз")
++            slot.tooltip_text=game.I18n94.text("Доставь груз заказчику")
++            return
+         var title := item_name(item)
+         var short_title: String = {"trash_phone":"Б/у\nсмартфон","cheap_clock":"Настол.\nчасы","treasure_silver_ring":"Серебр.\nкольцо"}.get(str(item.get("id","")),title.replace(" ","\n"))
+         slot.text = short_title+"\n%d B" % int(item.get("value",0))
+@@ -329,6 +334,7 @@
+     if revision>=0 and revision!=cargo_revision:return
+     if game.contract_stage=="loaded":return
+     if not cargo_panel.visible or index<0 or index>=game.truck_cargo.size() or game.valuables_inventory.size()>=game.valuable_capacity():return
++    if game.cargo_jobs.is_sealed(game.truck_cargo[index]):return
+     game.valuables_inventory.append(game.truck_cargo.pop_at(index))
+     game._save_game()
+     refresh_cargo()
+@@ -352,6 +358,9 @@
+     if not near_buyer:game._show_toast("Подвези газель к скупщику в Зареченском или богатом районе");return
+     var payment := 0
+     for item in game.truck_cargo:
++        if game.cargo_jobs.is_sealed(item):
++            game._show_toast(game.I18n94.text("Опечатанный груз нельзя продать"))
++            return
+         if str(item.get("id",""))=="bank_gold" or bool(item.get("bank_gold",false)):
+             game._show_toast("Слитки принимают только в богатом районе")
+             return
+@@ -389,6 +398,9 @@
+         return
+     if not game.vehicle_owned.get("truck",false):game._show_toast("Для контракта нужна своя газель с багажником");return
+     if not game.truck_cargo.is_empty():game._show_toast("Для контрактного груза нужен пустой багажник газели");return
++    if game.cargo_jobs.has_active_job():
++        game._show_toast(game.I18n94.text("Сначала заверши текущий рейс"))
++        return
+     game.contract_stage = "target"
+     game.contract_active = true
+     game.contract_delivery_time = 300.0
+--- a/scripts/game.gd
++++ b/scripts/game.gd
+@@ -793,6 +793,7 @@
+     _update_interaction()
+ 
+ func _clear_world() -> void:
++    if is_instance_valid(cargo_jobs.panel):cargo_jobs.panel.close()
+     if is_instance_valid(features52) and is_instance_valid(features52.market78) and features52.market78.inside:features52.market78.release()
+     if is_instance_valid(features52) and is_instance_valid(features52.station73) and features52.station73.inside:
+         var destination73:=current_location
+@@ -1127,6 +1128,7 @@
+     game_time_minutes = fposmod(wake_total,1440.0)
+     time_save_clock = 0.0
+     _update_time(0.0)
++    cargo_jobs.check_deadline()
+     _save_game()
+     var wake_text := "%02d:%02d" % [floori(game_time_minutes/60.0),int(game_time_minutes)%60]
+     caption.text = wake_text+" · ТЫ ПРОСНУЛСЯ"
+@@ -2516,6 +2518,7 @@
+ 
+ func _caught() -> void:
+     if capture_resolving or not is_instance_valid(player):return
++    cargo_jobs.on_arrested() if police_active else cargo_jobs.fail("Рейс прерван: задержание",false,false)
+     capture_resolving = true
+     caught_lock = true
+     expansion.close_panels()
+@@ -3803,142 +3806,14 @@
+         world_root.get_child(world_root.get_child_count()-1).name = "FurnitureBarrier"
+ 
+ func _read_save_file(path: String) -> Dictionary:
+-    if not FileAccess.file_exists(path):
+-        return {}
+-    var file := FileAccess.open(path,FileAccess.READ)
+-    if file == null:
+-        return {}
+-    var json := JSON.new()
+-    var parse_error := json.parse(file.get_as_text())
+-    file.close()
+-    if parse_error != OK:
+-        return {}
+-    return json.data if json.data is Dictionary else {}
++    return preload("res://scripts/save_store.gd").read_file(path)
+ 
+ func _save_payload() -> String:
+-    return JSON.stringify({
+-        "cargo_jobs":cargo_jobs.state(),
+-        "save_version": SAVE_VERSION,
+-        "wilderness51": wilderness_state,
+-        "babliki": babliki,
+-        "law_state":law_state,
+-        "ambulance_ambush_state":ambulance_ambush_state,
+-        "roulette_state":roulette_state,
+-        "blackjack_state":blackjack_state,
+-        "lockpicks": lockpicks,
+-        "vehicle_owned": vehicle_owned,
+-        "vehicle_positions": vehicle_positions,
+-        "private_vehicle_positions": private_vehicle_positions,
+-        "rich_vehicle_positions":rich_vehicle_positions,
+-        "vehicle_headings":vehicle_headings,
+-        "impounded_vehicles":impounded_vehicles,
+-        "vehicle_lights":vehicle_lights,
+-        "owned_vehicle_damage":owned_vehicle_damage,
+-        "owned_vehicle_paints":owned_vehicle_paints,
+-        "owned_vehicle_upgrades":owned_vehicle_upgrades,
+-        "truck_cargo":truck_cargo,
+-        "contract_stage":contract_stage,
+-        "contract_delivery_time":contract_delivery_time,
+-        "contract_cooldown_until_unix":contract_cooldown_until_unix,
+-        "contract_body_position":{"x":contract_body_position.x,"y":contract_body_position.y},
+-        "contract_hits":contract_hits,
+-        "contract_attempts":contract_attempts,
+-        "outskirts_jobs": outskirts_jobs,
+-        "active_npc_job": active_npc_job,
+-        "courier_cooldown_until": courier_cooldown_until,
+-        "outskirts_scrap_ready": outskirts_scrap_ready,
+-        "robbed_npcs_ready": robbed_npcs_ready,
+-        "health": health,
+-        "medkits": medkits,
+-        "vehicle_fuel": vehicle_fuel.levels.duplicate() if is_instance_valid(vehicle_fuel) else {},
+-        "fuel_cans": vehicle_fuel.cans if is_instance_valid(vehicle_fuel) else 0,
+-        "has_mask":has_mask,
+-        "mask_equipped":mask_equipped,
+-        "equipment_slots":equipment_slots,
+-        "has_flashlight":has_flashlight,
+-        "flashlight_on":flashlight_on,
+-        "house_refresh_at": house_refresh_at,
+-        "economy_version": ECONOMY_VERSION,
+-        "heat_level": heat_level,
+-        "backpack_level": backpack_level,
+-        "carried_loot": carried_loot,
+-        "collected_chip_ids": collected_chip_ids,
+-        "collected_premium_chip_ids": collected_premium_chip_ids,
+-        "restock_until_unix": _stock_deadline(restock_ready_at),
+-        "premium_restock_until_unix": _stock_deadline(premium_restock_ready_at),
+-        "valuables_inventory": valuables_inventory,
+-        "collected_home_loot_ids": collected_home_loot_ids,
+-        "home_loot_rolls": home_loot_rolls,
+-        "dumpster_used_spots": dumpster_used_spots,
+-        "dumpster_refresh_at": dumpster_refresh_at,
+-        "local_incidents70": preload("res://scripts/local_incidents_70.gd").serialize(self),
+-        "game_time_minutes": game_time_minutes,
+-        "day_index": day_index,
+-        "phone_level": phone_level,
+-        "tutorial_quest_stage": tutorial_quest_stage,
+-        "tutorial_intro_seen": tutorial_intro_seen,
+-        "tutorial_quest_accepted": tutorial_quest_accepted,
+-        "tutorial_gpu_found": tutorial_gpu_found,
+-        "tutorial_phone_coupon": tutorial_phone_coupon,
+-        "tutorial_bike_visual_seen": tutorial_bike_visual_seen,
+-        "bank_state": bank_state,
+-        "bank_account": bank_account,
+-        "graphics_quality": graphics_quality.level,
+-        "graphics_quality_schema": 1,
+-        "city_resume": city_streamer.snapshot(),
+-        "has_weapon": has_weapon,
+-        "has_knife": has_knife,
+-        "knife_equipped": knife_equipped,
+-        "music_enabled": music_enabled,
+-        "music_volume": music_volume,
+-        "effects_enabled":effects_enabled,
+-        "effects_volume":effects_volume,
+-        "audio_settings_version":2,
+-        "music_track": music_track,
+-        "spifai_track_schema": 1,
+-        "van_job_state": van_job_state,
+-        "van_job_day": van_job_day,
+-        "basic_house_owned": basic_house_owned,
+-        "treasure_shovel_durability": treasure_shovel_durability,
+-        "treasure_pending": treasure_pending,
+-        "treasure_dig_traces": treasure_dig_traces
+-    })
++    return preload("res://scripts/save_store.gd").payload(self)
+ 
+ func _save_game() -> void:
+-    if city_streamer.building:return
+-    if save_write_blocked:return
+-    var file := FileAccess.open(SAVE_TMP,FileAccess.WRITE)
+-    if file == null:
+-        push_error("Save: could not open temporary file (error %d)" % FileAccess.get_open_error())
+-        return
+-    file.store_string(_save_payload())
+-    file.close()
+-    if _read_save_file(SAVE_TMP).is_empty():
+-        push_error("Save: temporary file is invalid; existing save was preserved")
+-        return
+-    var dir := DirAccess.open("user://")
+-    if dir == null:
+-        push_error("Save: could not access user://")
+-        return
+-    if FileAccess.file_exists(SAVE_PATH):
+-        if not _read_save_file(SAVE_PATH).is_empty():
+-            if FileAccess.file_exists(SAVE_BAK):
+-                var remove_backup_error := dir.remove(SAVE_BAK.get_file())
+-                if remove_backup_error != OK:
+-                    push_error("Save: could not rotate backup (error %d)" % remove_backup_error)
+-                    return
+-            var backup_error := dir.rename(SAVE_PATH.get_file(),SAVE_BAK.get_file())
+-            if backup_error != OK:
+-                push_error("Save: could not preserve previous save (error %d)" % backup_error)
+-                return
+-        else:
+-            var remove_corrupt_error := dir.remove(SAVE_PATH.get_file())
+-            if remove_corrupt_error != OK:
+-                push_error("Save: could not replace corrupt save (error %d)" % remove_corrupt_error)
+-                return
+-    var promote_error := dir.rename(SAVE_TMP.get_file(),SAVE_PATH.get_file())
+-    if promote_error != OK:
+-        push_error("Save: could not promote temporary file (error %d)" % promote_error)
++    if city_streamer.building or save_write_blocked:return
++    preload("res://scripts/save_store.gd").write_atomic(_save_payload(),SAVE_PATH,SAVE_TMP,SAVE_BAK)
+ 
+ func _load_save() -> void:
+     save_write_blocked = false
+@@ -4660,7 +4535,7 @@
+ # v41: every knockout ends in the Город 7 hospital hall (seamless interior).
+ const HOSPITAL_RESPAWN := Vector2(13040,-405)
+ func _respawn_in_hospital() -> void:
+-    cargo_jobs.fail("Груз утрачен: больница")
++    cargo_jobs.on_hospitalized()
+     _clear_wanted_after_arrest()
+     if is_instance_valid(player) and player.vehicle_mode!="":player.set_vehicle("")
+     expansion.enter_rich("",HOSPITAL_RESPAWN-Vector2(preload("res://scripts/city_layout.gd").ORIGINS.rich_sector))
+@@ -4770,7 +4645,6 @@
+     _save_game()
+ 
+ func _park_arrest() -> void:
+-    cargo_jobs.fail("Груз конфискован",true)
+     if current_location not in ["outskirts","private_sector","rich_sector"] or not police_active or not is_instance_valid(player):
+         return
+     await get_tree().create_timer(0.9,false).timeout
+@@ -4902,7 +4776,7 @@
+     if not footprint.intersects(road):return false
+     var impound_position:=area.global_position
+     var heading:=area.global_rotation
+-    if not cargo_jobs.active.is_empty() and str(cargo_jobs.active.kind)==kind:cargo_jobs.fail("Машина с грузом эвакуирована")
++    cargo_jobs.on_impounded(kind)
+     impounded_vehicles[kind]={"kind":kind,"heading":heading,"x":impound_position.x,"y":impound_position.y,"source":str(current_location)}
+     var parent_node:=area.get_parent()
+     if is_instance_valid(parent_node) and "parked" in parent_node:parent_node.parked.erase(kind)
+@@ -4916,7 +4790,7 @@
+ 
+ func recover_vehicle_to_impound(kind: String) -> void:
+     vehicle_positions.erase(kind);private_vehicle_positions.erase(kind);rich_vehicle_positions.erase(kind)
+-    if not cargo_jobs.active.is_empty() and str(cargo_jobs.active.kind)==kind:cargo_jobs.fail("Машина с грузом эвакуирована")
++    cargo_jobs.on_impounded(kind)
+     impounded_vehicles[kind]={"kind":kind,"heading":-PI/2.0,"source":"recovery"}
+ 
+ func _clear_wanted_after_arrest() -> void:
+@@ -4961,6 +4835,7 @@
+     call_deferred("_resolve_hit_and_run")
+ 
+ func _resolve_hit_and_run() -> void:
++    cargo_jobs.on_arrested()
+     var fine := mini(150,babliki)
+     babliki -= fine
+     health = maxi(0,health-25)
+--- a/scripts/gps_waypoints.gd
++++ b/scripts/gps_waypoints.gd
+@@ -1,8 +1,8 @@
+ extends RefCounted
+ # Last explicitly selected owner wins; suspended owners survive task routes.
+ # Automatic checkpoint updates must not steal focus from a newer manual point.
+-const COLORS := {"player": Color("#cb8cff"), "taxi": Color("#ffd34e"), "delivery": Color("#ff5353"), "courier": Color("#ff5353")}
+-const LEGEND := [["player", "Своя метка"], ["taxi", "Такси"], ["delivery", "Груз / доставка"]]
++const COLORS := {"cargo": Color("#f4be68"),"player": Color("#cb8cff"), "taxi": Color("#ffd34e"), "delivery": Color("#ff5353"), "courier": Color("#ff5353")}
++const LEGEND := [["player", "Своя метка"], ["taxi", "Такси"], ["delivery", "Груз / доставка"], ["cargo", "Грузовой рейс"]]
+ var waypoints: Dictionary = {}
+ var order: Array[String] = []
+ 
+--- a/scripts/navigation_52.gd
++++ b/scripts/navigation_52.gd
+@@ -71,6 +71,15 @@
+     segments.append([Vector2(9520,1240),Vector2(G.AVENUES[0],1240)])
+     for y in G.STREETS:segments.append([Vector2(G.AVENUES[0],y),Vector2(G.AVENUES[-1],y)])
+     for x in G.AVENUES:segments.append([Vector2(x,G.STREETS[0]),Vector2(x,G.STREETS[-1])])
++    for drive in G.DRIVES:
++        var a=drive.get_center();var b=a
++        if drive.size.x>drive.size.y:a.x=drive.position.x;b.x=drive.end.x
++        else:a.y=drive.position.y;b.y=drive.end.y
++        segments.append([a,b])
++    # The north service lane joins each avenue at its nearest end.
++    for x in G.AVENUES:segments.append([Vector2(x,-4555),Vector2(x,-3500)])
++    for aisle in preload("res://scripts/cargo/cargo_catalog.gd").ACCESS:
++        for i in range(1,aisle.size()):segments.append([aisle[i-1],aisle[i]])
+     for trail in Forest.TRAILS:
+         for i in range(1,trail.size()):segments.append([trail[i-1],trail[i]])
+     segments.append([Vector2(5900,1240),Vector2(5900,455)])
+@@ -181,11 +190,12 @@
+ func draw_large(c:CanvasItem):
+     world_map55.draw(c,self)
+     draw_overlay(c,project,true)
++    if is_instance_valid(game.cargo_jobs):game.cargo_jobs.world.draw_map(c,Callable(self,"project"),true)
+     _scale_bar55(c)
+     _gps_legend(c)
+ func _gps_legend(c:CanvasItem):
+     var at:=Vector2(18,22)
+-    c.draw_rect(Rect2(at-Vector2(9,17),Vector2(530,29)),Color(.02,.05,.035,.85))
++    c.draw_rect(Rect2(at-Vector2(9,17),Vector2(720,29)),Color(.02,.05,.035,.85))
+     for entry in Waypoints.LEGEND:
+         c.draw_circle(at,4,Waypoints.color_for(entry[0]))
+         c.draw_string(ThemeDB.fallback_font,at+Vector2(10,5),preload("res://scripts/i18n_94.gd").text(str(entry[1])),HORIZONTAL_ALIGNMENT_LEFT,-1,13,Waypoints.color_for(entry[0]))
+@@ -201,6 +211,7 @@
+ func _landmarks55():
+     var O=preload("res://scripts/outskirts.gd");var P=preload("res://scripts/private_sector.gd");var C=preload("res://scripts/casino_quarter.gd")
+     landmarks55=[[host.GUN_STORE,"Оружейный",false],[G.HOSPITAL,"Больница",false],[G.GAS,"АЗС",false],[G.MARKET,"Рынок",false],[G.DEALER,"Авторынок",true],[G.CHECKPOINT,"КПП",false],[game.wilderness51.STORE,"Охота / рыбалка",true],[game.wilderness51.FISH_SPOT,"Рыбалка",false],[C.ROOM_POSITION+C.DOORS.right,"Казино",false],[preload("res://scripts/ghetto_workshop.gd").ZONE.get_center(),"Автосервис",false],[O.BANK_POSITION+Vector2(O.BANK_SIZE.x*.5,O.BANK_SIZE.y),"Банк",false],[O.SHOWROOM_POSITION+Vector2(O.SHOWROOM_SIZE.x*.5,O.SHOWROOM_SIZE.y),"Автосалон",false],[Layout.ORIGINS.private_sector+P.SHOP_DOOR,"Магазин",false],[O.IMPOUND_BOUNDS.get_center(),"Штрафстоянка",false],[Forest.CABIN_POSITION,"Дом в лесу",false]]
++    landmarks55.append([preload("res://scripts/cargo/cargo_catalog.gd").TERMINAL,"Грузовой терминал",true])
+     landmarks55.append([Rect2(2700,180,1750,890).get_center(),"Парк",true]);landmarks55.append([O.SCRAP_BOUNDS.get_center(),"Свалка",true])
+     for object in preload("res://scripts/east_city_plan_41.gd").get_plan().objects:
+         var title:String={"taxi":"Таксопарк","depot":"Автобусный парк","hall":"Мэрия","police73":"Полиция"}.get(str(object.get("name","")),"")
+--- a/scripts/outskirts_minimap.gd
++++ b/scripts/outskirts_minimap.gd
+@@ -146,6 +146,7 @@
+ 		player_position += Layout.ORIGINS.get(game.current_location,Vector2.ZERO)
+ 	if is_instance_valid(game.features52):
+ 		game.features52.nav.draw_overlay(self,Callable(self,"_map_point"),false)
++	if is_instance_valid(game.cargo_jobs.world):game.cargo_jobs.world.draw_map(self,Callable(self,"_map_point"),false)
+ 	draw_circle(_map_point(player_position),4.5,Color("#173f48"))
+ 	draw_circle(_map_point(player_position),2.8,Color("#b7f2e8"))
+ 	draw_status_markers59(self,Callable(self,"_map_point"),false)
+--- a/scripts/police_custody_73.gd
++++ b/scripts/police_custody_73.gd
+@@ -225,6 +225,7 @@
+ 	fade = null
+ 
+ func _apply_penalties() -> Dictionary:
++	game.cargo_jobs.on_arrested()
+ 	if game.contract_stage != "none":
+ 		game.expansion.fail_contract("Контракт провален: задержание")
+ 	var fine := 0
+--- a/scripts/save_store.gd
++++ b/scripts/save_store.gd
+@@ -0,0 +1,139 @@
++extends RefCounted
++# Atomic persistence and schema snapshot, isolated from world/UI lifecycle.
++static func read_file(path: String) -> Dictionary:
++    if not FileAccess.file_exists(path):
++        return {}
++    var file := FileAccess.open(path,FileAccess.READ)
++    if file == null:
++        return {}
++    var json := JSON.new()
++    var parse_error := json.parse(file.get_as_text())
++    file.close()
++    if parse_error != OK:
++        return {}
++    return json.data if json.data is Dictionary else {}
++
++static func payload(g) -> String:
++    return JSON.stringify({
++        "cargo_jobs":g.cargo_jobs.state(),
++        "save_version": g.SAVE_VERSION,
++        "wilderness51": g.wilderness_state,
++        "babliki": g.babliki,
++        "law_state":g.law_state,
++        "ambulance_ambush_state":g.ambulance_ambush_state,
++        "roulette_state":g.roulette_state,
++        "blackjack_state":g.blackjack_state,
++        "lockpicks": g.lockpicks,
++        "vehicle_owned": g.vehicle_owned,
++        "vehicle_positions": g.vehicle_positions,
++        "private_vehicle_positions": g.private_vehicle_positions,
++        "rich_vehicle_positions":g.rich_vehicle_positions,
++        "vehicle_headings":g.vehicle_headings,
++        "impounded_vehicles":g.impounded_vehicles,
++        "vehicle_lights":g.vehicle_lights,
++        "owned_vehicle_damage":g.owned_vehicle_damage,
++        "owned_vehicle_paints":g.owned_vehicle_paints,
++        "owned_vehicle_upgrades":g.owned_vehicle_upgrades,
++        "truck_cargo":g.truck_cargo,
++        "contract_stage":g.contract_stage,
++        "contract_delivery_time":g.contract_delivery_time,
++        "contract_cooldown_until_unix":g.contract_cooldown_until_unix,
++        "contract_body_position":{"x":g.contract_body_position.x,"y":g.contract_body_position.y},
++        "contract_hits":g.contract_hits,
++        "contract_attempts":g.contract_attempts,
++        "outskirts_jobs": g.outskirts_jobs,
++        "active_npc_job": g.active_npc_job,
++        "courier_cooldown_until": g.courier_cooldown_until,
++        "outskirts_scrap_ready": g.outskirts_scrap_ready,
++        "robbed_npcs_ready": g.robbed_npcs_ready,
++        "health": g.health,
++        "medkits": g.medkits,
++        "vehicle_fuel": g.vehicle_fuel.levels.duplicate() if is_instance_valid(g.vehicle_fuel) else {},
++        "fuel_cans": g.vehicle_fuel.cans if is_instance_valid(g.vehicle_fuel) else 0,
++        "has_mask":g.has_mask,
++        "mask_equipped":g.mask_equipped,
++        "equipment_slots":g.equipment_slots,
++        "has_flashlight":g.has_flashlight,
++        "flashlight_on":g.flashlight_on,
++        "house_refresh_at": g.house_refresh_at,
++        "economy_version": g.ECONOMY_VERSION,
++        "heat_level": g.heat_level,
++        "backpack_level": g.backpack_level,
++        "carried_loot": g.carried_loot,
++        "collected_chip_ids": g.collected_chip_ids,
++        "collected_premium_chip_ids": g.collected_premium_chip_ids,
++        "restock_until_unix": g._stock_deadline(g.restock_ready_at),
++        "premium_restock_until_unix": g._stock_deadline(g.premium_restock_ready_at),
++        "valuables_inventory": g.valuables_inventory,
++        "collected_home_loot_ids": g.collected_home_loot_ids,
++        "home_loot_rolls": g.home_loot_rolls,
++        "dumpster_used_spots": g.dumpster_used_spots,
++        "dumpster_refresh_at": g.dumpster_refresh_at,
++        "local_incidents70": preload("res://scripts/local_incidents_70.gd").serialize(g),
++        "game_time_minutes": g.game_time_minutes,
++        "day_index": g.day_index,
++        "phone_level": g.phone_level,
++        "tutorial_quest_stage": g.tutorial_quest_stage,
++        "tutorial_intro_seen": g.tutorial_intro_seen,
++        "tutorial_quest_accepted": g.tutorial_quest_accepted,
++        "tutorial_gpu_found": g.tutorial_gpu_found,
++        "tutorial_phone_coupon": g.tutorial_phone_coupon,
++        "tutorial_bike_visual_seen": g.tutorial_bike_visual_seen,
++        "bank_state": g.bank_state,
++        "bank_account": g.bank_account,
++        "graphics_quality": g.graphics_quality.level,
++        "graphics_quality_schema": 1,
++        "city_resume": g.city_streamer.snapshot() if is_instance_valid(g.player) else g.city_streamer.resume.duplicate(true),
++        "has_weapon": g.has_weapon,
++        "has_knife": g.has_knife,
++        "knife_equipped": g.knife_equipped,
++        "music_enabled": g.music_enabled,
++        "music_volume": g.music_volume,
++        "effects_enabled":g.effects_enabled,
++        "effects_volume":g.effects_volume,
++        "audio_settings_version":2,
++        "music_track": g.music_track,
++        "spifai_track_schema": 1,
++        "van_job_state": g.van_job_state,
++        "van_job_day": g.van_job_day,
++        "basic_house_owned": g.basic_house_owned,
++        "treasure_shovel_durability": g.treasure_shovel_durability,
++        "treasure_pending": g.treasure_pending,
++        "treasure_dig_traces": g.treasure_dig_traces
++    })
++
++
++static func write_atomic(payload:String,primary:String,temporary:String,backup:String) -> void:
++    var file := FileAccess.open(temporary,FileAccess.WRITE)
++    if file == null:
++        push_error("Save: could not open temporary file (error %d)" % FileAccess.get_open_error())
++        return
++    file.store_string(payload)
++    file.close()
++    if read_file(temporary).is_empty():
++        push_error("Save: temporary file is invalid; existing save was preserved")
++        return
++    var dir := DirAccess.open("user://")
++    if dir == null:
++        push_error("Save: could not access user://")
++        return
++    if FileAccess.file_exists(primary):
++        if not read_file(primary).is_empty():
++            if FileAccess.file_exists(backup):
++                var remove_backup_error := dir.remove(backup.get_file())
++                if remove_backup_error != OK:
++                    push_error("Save: could not rotate backup (error %d)" % remove_backup_error)
++                    return
++            var backup_error := dir.rename(primary.get_file(),backup.get_file())
++            if backup_error != OK:
++                push_error("Save: could not preserve previous save (error %d)" % backup_error)
++                return
++        else:
++            var remove_corrupt_error := dir.remove(primary.get_file())
++            if remove_corrupt_error != OK:
++                push_error("Save: could not replace corrupt save (error %d)" % remove_corrupt_error)
++                return
++    var promote_error := dir.rename(temporary.get_file(),primary.get_file())
++    if promote_error != OK:
++        push_error("Save: could not promote temporary file (error %d)" % promote_error)
++
+--- a/scripts/sleep_menu.gd
++++ b/scripts/sleep_menu.gd
+@@ -128,6 +128,10 @@
+         var rounded:=ceili(minutes)
+         summary.text="Отдых: %d ч %02d мин  •  Подъём %02d:%02d" % [int(float(rounded) / (60)),rounded%60,int(hour.value),int(minute.value)]
+         summary.modulate=Color("#a6dfc7")
++        var warning=game.cargo_jobs.sleep_warning(minutes)
++        if not warning.is_empty():
++            summary.text+="\n"+warning
++            summary.modulate=Color("#ffad95")
+ 
+ func close() -> void:
+     hide()
+--- a/scripts/vehicle_visual.gd
++++ b/scripts/vehicle_visual.gd
+@@ -229,6 +229,7 @@
+         car_sprite.material.set_shader_parameter("headlights_on",on)
+ 
+ func add_damage(amount: float) -> void:
++    if is_instance_valid(game) and is_instance_valid(game.cargo_jobs):game.cargo_jobs.record_damage(kind,maxf(0.0,amount))
+     damage_level=clampf(damage_level+amount,0.0,1.0)
+     if is_instance_valid(game) and kind in ["car","truck"]:
+         game.owned_vehicle_damage[kind]=damage_level
+--- a/tests/cargo_103_probe.gd
++++ b/tests/cargo_103_probe.gd
+@@ -1,32 +1,2 @@
+-extends SceneTree
+-class Driver extends Node:
+-    var vehicle_mode='truck'
+-    var vehicle_speed=0.0
+-class Stream extends Node:
+-    var point=Vector2(15600,-4300)
+-    func logical_position():return point
+-class World extends Node:
+-    var day_index=0
+-    var game_time_minutes=1320.0
+-    var current_location='outskirts'
+-    var babliki=1000
+-    var heat_level=0
+-    var owned_vehicle_damage={'truck':0.0,'car':0.0}
+-    var player=Driver.new()
+-    var city_streamer=Stream.new()
+-    func _save_game():pass
+-    func _show_toast(_s):pass
+-    func _update_hud():pass
+-func _initialize():
+-    var g=World.new();root.add_child(g)
+-    var jobs=load('res://scripts/cargo_jobs_103.gd').new();root.add_child(jobs);jobs.setup(g)
+-    jobs.generate();assert(jobs.offers.size()==4)
+-    var id=int(jobs.offers[0].id);jobs.take(id);assert(not jobs.active.is_empty());assert(jobs.offers.size()==3)
+-    var restored=load('res://scripts/cargo_jobs_103.gd').new();root.add_child(restored);restored.setup(g)
+-    restored.restore(JSON.parse_string(JSON.stringify(jobs.state())));assert(int(restored.active.id)==id)
+-    restored.fail('test');assert(restored.active.is_empty());assert(g.babliki==940)
+-    restored.restore({});assert(restored.rep==0);assert(restored.active.is_empty())
+-    restored.rep=4;restored.generate();assert(restored.offers.size()==4)
+-    jobs.free();restored.free();g.player.free();g.city_streamer.free();g.free()
+-    print('CARGO_103_PASS: offers, pickup, JSON roundtrip, cancellation, old-save defaults')
+-    quit()
++extends "res://tests/test_cargo_104.gd"
++# Legacy command forwards to the real-scene integration suite.
+--- a/tests/preview_cargo_104.gd
++++ b/tests/preview_cargo_104.gd
+@@ -0,0 +1,22 @@
++extends SceneTree
++var game
++func _initialize():call_deferred("run")
++func run():
++    game=load("res://scripts/game.gd").new();root.add_child(game)
++    for i in range(8):await process_frame
++    game.save_write_blocked=true;game.music_enabled=false;game.vehicle_owned.truck=true
++    game._enter_outskirts("",preload("res://scripts/cargo/cargo_catalog.gd").TERMINAL)
++    for i in range(8):await process_frame
++    game.impounded_vehicles.clear()
++    game.player.set_vehicle("truck");game.player.set_physics_process(false)
++    game.game_time_minutes=720;game.cargo_jobs.rep=4;game.cargo_jobs.generate();game.cargo_jobs.show_panel()
++    var commands=Commands.new();commands.game=game;root.add_child(commands)
++class Commands extends Node:
++    var game
++    func _unhandled_key_input(event):
++        if not event.is_pressed():return
++        if event.keycode==KEY_F6:game.I18n94.apply("en" if game.I18n94.current_language()=="ru" else "ru")
++        if event.keycode==KEY_F7 and game.cargo_jobs.has_active_job():
++            var dest=preload("res://scripts/cargo/cargo_catalog.gd").destination(game.cargo_jobs.active)
++            game.cargo_jobs.view.close();game.player.position=dest-game.patrol_awareness.world_origin();game.player.get_node("Camera2D").reset_smoothing();game.player.vehicle_speed=0
++        if event.keycode==KEY_F8:game.cargo_jobs.view.open()
+--- a/tests/test_cargo_104.gd
++++ b/tests/test_cargo_104.gd
+@@ -0,0 +1,106 @@
++extends SceneTree
++const C=preload("res://scripts/cargo/cargo_catalog.gd")
++const L=preload("res://scripts/i18n_94.gd")
++var game
++var jobs
++var failures:Array=[]
++var checks:=0
++func check(ok:bool,message:String):
++    checks+=1
++    if not ok:failures.append(message);print("FAIL104 ",message)
++func _initialize():call_deferred("run")
++func run():
++    game=load("res://scripts/game.gd").new();root.add_child(game)
++    for i in range(4):await process_frame
++    game.save_write_blocked=true;game.music_enabled=false
++    game.vehicle_owned.truck=true;game.vehicle_owned.car=true
++    game._enter_outskirts("",C.TERMINAL)
++    for i in range(4):await process_frame
++    game.set_process(false);game.player.set_physics_process(false)
++    game.impounded_vehicles.clear()
++    game.player.set_vehicle("truck");game.player.position=C.TERMINAL
++    game.game_time_minutes=1320;game.day_index=3
++    jobs=game.cargo_jobs;jobs.set_process(false);jobs.restore({});game.truck_cargo.clear()
++    check(not jobs.has_active_job(),"old save defaults")
++    for bad in [null,[],42,{"active":{"id":1}},{"offers":[{},null,4],"rep":"bad","debt":[]},{"active":{"id":1,"type":99,"duration":0}}]:
++        jobs.restore(bad);check(not jobs.has_active_job(),"malformed save safe")
++    jobs.rep=4;jobs.generate();check(jobs.offers.size()==4,"four offers")
++    for o in jobs.offers:check(o.dest_id in C.destinations(o.type),"destination tags")
++    var old=int(jobs.offers[0].id);jobs.generate();check(not jobs.take(old).is_empty() and not jobs.has_active_job(),"stale id explained")
++    game.player.position=C.TERMINAL
++    var take_error=jobs.take(int(jobs.offers[0].id))
++    print("TAKE104 ",take_error," pos=",jobs.pos()," location=",game.current_location," kind=",game.player.vehicle_mode," owned=",game.vehicle_owned," contract=",game.contract_stage)
++    check(take_error.is_empty(),"real scene accepts offer")
++    if not jobs.has_active_job():quit(1);return
++    check(jobs.active.get("state")=="loading","loading is a phase")
++    for i in range(42):jobs._process(.1)
++    check(jobs.active.get("state")=="loaded","loading completes")
++    check(game.truck_cargo.size()==int(C.TYPES[jobs.active.type].slots),"physical sealed slots")
++    check(game.features52.nav.waypoint_state.waypoints.has("cargo"),"cargo GPS installed")
++    var expected=C.destination(jobs.active)
++    check(game.features52.nav.waypoint.is_equal_approx(expected),"correct route target")
++    game.features52.nav.set_waypoint(Vector2(14500,1240),"player");jobs.sync_gps()
++    check(game.features52.nav.waypoint_source=="player","automatic GPS preserves manual point")
++    game.expansion.cargo_panel.show();var before=game.truck_cargo.size();game.expansion.take_item(0)
++    check(game.truck_cargo.size()==before,"sealed item cannot be transferred")
++    game.expansion.cargo_panel.hide()
++    var saved=JSON.parse_string(game._save_payload())
++    check(saved.save_version==94 and saved.has("cargo_jobs") and saved.has("truck_cargo"),"full serializer preserves schema")
++    jobs.restore(saved.cargo_jobs);check(jobs.has_active_job(),"active JSON roundtrip")
++    jobs.record_damage("truck",.1);var damage=float(jobs.active.damage)
++    game.owned_vehicle_damage.truck=0.0
++    check(float(jobs.active.damage)==damage and damage>0,"repair cannot heal cargo")
++    var wallet=game.babliki;var pay=int(jobs.active.pay)
++    game.player.position=C.destination(jobs.active);game.player.vehicle_speed=0
++    for i in range(32):jobs._process(.1)
++    check(not jobs.has_active_job() and jobs.completed==1,"real delivery completes")
++    check(game.babliki>wallet and game.babliki<=wallet+pay,"payout and damage penalty")
++    var after=game.babliki
++    for i in range(40):jobs._process(.1)
++    check(game.babliki==after,"delivery pays once")
++    check(game.truck_cargo.is_empty(),"delivered slots removed")
++    jobs.view.close();game.player.position=C.TERMINAL;jobs.generate();jobs.take(int(jobs.offers[0].id))
++    for i in range(42):jobs._process(.1)
++    check(not jobs.sleep_warning(600).is_empty(),"sleep warning")
++    game.game_time_minutes+=600;jobs.check_deadline()
++    check(not jobs.has_active_job(),"time skip expires active run")
++    game.game_time_minutes=1320;game.player.position=C.TERMINAL;jobs.generate();jobs.take(int(jobs.offers[0].id))
++    for i in range(42):jobs._process(.1)
++    game.babliki=0;jobs.cancel();check(jobs.debt==60,"unpaid fine retained")
++    jobs.on_arrested();check(jobs.debt==60,"second event does not double fine")
++    check(game.truck_cargo.is_empty(),"failed slots removed")
++    jobs.view.close();jobs.generate();jobs.take(int(jobs.offers[0].id))
++    for i in range(42):jobs._process(.1)
++    game.truck_cargo.pop_back();jobs._process(.1)
++    check(not jobs.has_active_job(),"missing physical cargo fails run")
++    for type_id in C.TYPES:
++        for dest in C.destinations(type_id):check(dest in C.DROPS,"valid catalog route")
++    # Collision footprints must never overlap the original roads or service drives.
++    for rect in jobs.world.solid_rects():
++        for road in preload("res://scripts/east_region_geometry_40.gd").ROADS:check(not rect.intersects(road),"terminal off traffic road")
++        for drive in preload("res://scripts/east_region_geometry_40.gd").DRIVES:check(not rect.intersects(drive),"terminal off service drive")
++    for dest in C.DROPS:
++        var path=game.features52.nav.calculate(C.TERMINAL,C.DROPS[dest].at)
++        check(not path.is_empty() and path[-1].distance_to(C.DROPS[dest].at)<5,"GPS reaches bay: "+dest)
++    # The sedan has its own sealed compartment; a full parked van must not block it.
++    jobs.view.close();game.player.position=C.TERMINAL;game.player.set_vehicle("car");game.player.set_physics_process(false);game.impounded_vehicles.erase("car")
++    game.truck_cargo.clear()
++    for i in range(24):game.truck_cargo.append({"id":"ordinary","value":1})
++    jobs.generate();check(jobs.take(int(jobs.offers[0].id)).is_empty(),"sedan accepts parcels with full van")
++    for i in range(42):jobs._process(.1)
++    check(jobs.car_cargo.size()==2 and game.truck_cargo.size()==24,"separate physical sedan compartment")
++    jobs.restore(JSON.parse_string(JSON.stringify(jobs.state())))
++    check(jobs.car_cargo.size()==2,"sedan manifest survives JSON reload")
++    game.player.position=C.destination(jobs.active)
++    for i in range(32):jobs._process(.1)
++    check(not jobs.has_active_job() and jobs.car_cargo.is_empty() and game.truck_cargo.size()==24,"sedan delivery preserves van contents")
++    # Every cargo key is looked up in the real shared RU/EN table.
++    var keys=JSON.parse_string(FileAccess.get_file_as_string("res://tests/cargo_translation_keys.json"))
++    L.apply("en")
++    for key in keys:check(not preload("res://scripts/runtime_translation_97.gd").has_cyrillic(L.text(key)),"English cargo key: "+key)
++    L.apply("ru")
++    print("CARGO104 checks=",checks," failures=",failures.size())
++    FileAccess.open("user://cargo104_results.json",FileAccess.WRITE).store_string(JSON.stringify({"checks":checks,"failures":failures,"engine":Engine.get_version_info().string},"  "))
++    game.queue_free()
++    for i in range(3):await process_frame
++    quit(1 if not failures.is_empty() else 0)
+--- a/tests/test_cargo_bays_104.gd
++++ b/tests/test_cargo_bays_104.gd
+@@ -0,0 +1,28 @@
++extends SceneTree
++const C=preload("res://scripts/cargo/cargo_catalog.gd")
++var game
++var failures:=0
++func _initialize():call_deferred("run")
++func run():
++    game=load("res://scripts/game.gd").new();root.add_child(game)
++    for i in range(5):await process_frame
++    game.save_write_blocked=true;game._enter_outskirts("",C.TERMINAL)
++    for i in range(5):await process_frame
++    game.player.set_physics_process(false)
++    for id in C.DROPS:
++        var point:Vector2=C.DROPS[id].at
++        game.player.position=point-game.patrol_awareness.world_origin()
++        var camera=game.player.get_node("Camera2D");camera.reset_smoothing();camera.force_update_scroll()
++        for i in range(22):await physics_frame
++        var query=PhysicsShapeQueryParameters2D.new();var shape=RectangleShape2D.new();shape.size=Vector2(92,174);query.shape=shape
++        query.collision_mask=2|preload("res://scripts/bridge_geometry.gd").VEHICLE_LAYER;query.collide_with_areas=false
++        query.transform=Transform2D(0,game.player.global_position)
++        var hits=game.world_root.get_world_2d().direct_space_state.intersect_shape(query)
++        var names=[]
++        for hit in hits:names.append(str(hit.collider.name))
++        if not hits.is_empty():failures+=1
++        print("CARGO_BAY104 ",id," static_hits=",names)
++    print("CARGO_BAYS104 failures=",failures)
++    game.queue_free()
++    for i in range(3):await process_frame
++    quit(1 if failures else 0)
+--- a/tests/test_cargo_events_104.gd
++++ b/tests/test_cargo_events_104.gd
+@@ -0,0 +1,68 @@
++extends SceneTree
++const C=preload("res://scripts/cargo/cargo_catalog.gd")
++var game
++var jobs
++var failures:Array=[]
++var checks:=0
++func check(ok:bool,message:String):
++    checks+=1
++    if not ok:failures.append(message);print("FAIL_EVENTS104 ",message)
++func _initialize():call_deferred("run")
++func prepare(type_id:String="parcel"):
++    jobs.view.close();jobs.active={};jobs.debt=0;game.truck_cargo.clear();game.impounded_vehicles.clear()
++    game.current_location="outskirts";game.player.position=C.TERMINAL;game.player.set_vehicle("truck");game.player.set_physics_process(false)
++    game.vehicle_positions.truck={"x":C.TERMINAL.x,"y":C.TERMINAL.y};game.vehicle_positions.car={"x":1100,"y":900}
++    game.babliki=1000;game.health=100;game.game_time_minutes=1320;game.contract_stage="none";jobs.rep=4
++    jobs.serial+=1;jobs.offers=[{"id":jobs.serial,"type":type_id,"dest_id":str(C.destinations(type_id)[0]),"pay":200,"duration":100}];jobs.refresh_at=jobs.now()+180
++func load_run(type_id:String="parcel"):
++    prepare(type_id);check(jobs.take(jobs.serial).is_empty(),"accept "+type_id)
++    for i in range(42):jobs._process(.1)
++    check(jobs.active.get("state")=="loaded","load "+type_id)
++func run():
++    game=load("res://scripts/game.gd").new();root.add_child(game)
++    for i in range(5):await process_frame
++    game.save_write_blocked=true;game.vehicle_owned.truck=true;game.vehicle_owned.car=true
++    game._enter_outskirts("",C.TERMINAL)
++    for i in range(5):await process_frame
++    game.set_process(false);jobs=game.cargo_jobs;jobs.set_process(false)
++    prepare("building");game.player.set_vehicle("car")
++    check(not jobs.take(jobs.serial).is_empty() and not jobs.has_active_job(),"sedan cannot carry building materials")
++    prepare();game.truck_cargo.resize(23)
++    for i in range(23):game.truck_cargo[i]={"id":"test","value":1}
++    check(not jobs.take(jobs.serial).is_empty(),"capacity cannot overflow")
++    prepare("grey");game.game_time_minutes=720
++    check(not jobs.take(jobs.serial).is_empty(),"stale grey offer blocked in daylight")
++    load_run("glass")
++    game.player.vehicle_visual.add_damage(.2)
++    check(is_equal_approx(float(jobs.active.damage),40.0),"actual collision hook uses normalized wear")
++    game.owned_vehicle_damage.truck=0
++    check(float(jobs.active.damage)==40.0,"garage does not heal package")
++    game.police_active=false;game._park_arrest()
++    check(jobs.has_active_job(),"patrol spawn is not arrest")
++    var failed_before=jobs.failed;var custody=game.features52.custody73
++    custody.kind="street";custody._apply_penalties()
++    check(not jobs.has_active_job() and jobs.failed==failed_before+1,"actual custody penalty fails run once")
++    check(game.babliki==790,"cargo 60 plus existing police 150")
++    jobs.on_hospitalized();check(jobs.failed==failed_before+1,"hospital after arrest cannot fail twice")
++    load_run("grey");custody._apply_penalties()
++    check(game.babliki==540,"grey cargo 250 extra fine plus existing fees")
++    load_run();game.recover_vehicle_to_impound("car")
++    check(jobs.has_active_job(),"other vehicle tow keeps run")
++    game.recover_vehicle_to_impound("truck")
++    check(not jobs.has_active_job(),"loaded vehicle recovery fails run")
++    load_run();var id=int(jobs.active.id)
++    game._enter_outskirts("",C.TERMINAL)
++    for i in range(5):await process_frame
++    game.player.set_vehicle("truck");game.player.set_physics_process(false)
++    check(is_instance_valid(jobs.world) and jobs.world.is_inside_tree() and int(jobs.active.get("id",0))==id,"world rebuild preserves cargo view and manifest")
++    game._respawn_in_hospital()
++    check(not jobs.has_active_job() and game.truck_cargo.is_empty(),"actual hospital path removes cargo")
++    for i in range(5):await process_frame
++    # Restore legacy v103 manifests without inventing a new job identifier.
++    jobs.restore({"active":{"id":9,"type":0,"x":13200,"y":2184,"pay":160,"duration":80,"kind":"truck","deadline":jobs.now()+80},"rep":2})
++    check(jobs.has_active_job() and jobs.legacy_payload,"v103 active contract recognized")
++    check(int(jobs.active.get("id",0))==9,"legacy identity preserved")
++    print("CARGO_EVENTS104 checks=",checks," failures=",failures.size())
++    game.queue_free()
++    for i in range(3):await process_frame
++    quit(1 if not failures.is_empty() else 0)
+--- a/tests/test_cargo_reload_104.gd
++++ b/tests/test_cargo_reload_104.gd
+@@ -0,0 +1,32 @@
++extends SceneTree
++const C=preload("res://scripts/cargo/cargo_catalog.gd")
++var failures:=0
++func check(ok:bool,message:String):
++    if not ok:failures+=1;print("FAIL_RELOAD104 ",message)
++func _initialize():call_deferred("run")
++func settle():
++    for i in range(6):await process_frame;await physics_frame
++func run():
++    var game=load("res://scripts/game.gd").new();root.add_child(game);await settle()
++    game.save_write_blocked=true;game.vehicle_owned.truck=true;game.vehicle_positions.truck={"x":C.TERMINAL.x,"y":C.TERMINAL.y};game.impounded_vehicles.erase("truck")
++    game._enter_outskirts("truck",C.TERMINAL);await settle();game.player.set_physics_process(false)
++    check(game.player.vehicle_mode=="truck","fixture uses actual district mounting")
++    var jobs=game.cargo_jobs;jobs.set_process(false);jobs.restore({});game.truck_cargo.clear();jobs.generate()
++    check(jobs.take(int(jobs.offers[0].id)).is_empty(),"accept before full save")
++    for i in range(42):jobs._process(.1)
++    check(jobs.active.get("state")=="loaded","load before full save")
++    jobs.record_damage("truck",.05)
++    var id=int(jobs.active.id);var damage=float(jobs.active.damage);var deadline=int(jobs.active.deadline)
++    game.save_write_blocked=false;game._save_game();game.save_write_blocked=true
++    var stored=JSON.parse_string(FileAccess.get_file_as_string(game.SAVE_PATH))
++    check(int(stored.cargo_jobs.active.id)==id and stored.truck_cargo.size()==2,"both records reach actual file")
++    game.queue_free();await settle()
++    game=load("res://scripts/game.gd").new();root.add_child(game);await settle();game.save_write_blocked=true
++    jobs=game.cargo_jobs;jobs.set_process(false)
++    check(jobs.has_active_job() and int(jobs.active.get("id",0))==id,"new real game instance restores job")
++    check(game.truck_cargo.size()==2,"new real game instance restores physical units")
++    check(is_equal_approx(float(jobs.active.get("damage",-1)),damage),"cargo condition survives reload")
++    check(int(jobs.active.get("deadline",-1))==deadline,"absolute deadline survives reload")
++    check(game.features52.nav.waypoint_state.waypoints.has("cargo"),"GPS provenance survives reload")
++    print("CARGO_RELOAD104 failures=",failures)
++    game.queue_free();await settle();quit(1 if failures else 0)
+--- a/tests/test_cargo_ui_104.gd
++++ b/tests/test_cargo_ui_104.gd
+@@ -0,0 +1,51 @@
++extends SceneTree
++const C=preload("res://scripts/cargo/cargo_catalog.gd")
++var game
++var failures:Array=[]
++var checks:=0
++func check(ok:bool,message:String):
++    checks+=1
++    if not ok:failures.append(message);print("FAIL_UI104 ",message)
++func _initialize():call_deferred("run")
++func settle():
++    for i in range(4):await process_frame;await physics_frame
++func touch(at:Vector2,down:bool):
++    var e=InputEventScreenTouch.new();e.position=at;e.pressed=down;e.index=0;root.push_input(e,true)
++func run():
++    root.size=Vector2i(1280,720)
++    game=load("res://scripts/game.gd").new();root.add_child(game);await settle()
++    game.save_write_blocked=true;game._enter_outskirts("",C.TERMINAL);await settle()
++    game.vehicle_owned.truck=true;game.vehicle_positions.truck={"x":C.TERMINAL.x,"y":C.TERMINAL.y};game.impounded_vehicles.clear();game.truck_cargo.clear()
++    game.player.set_vehicle("truck");game.player.position=C.TERMINAL;game.player.set_physics_process(false)
++    var jobs=game.cargo_jobs;jobs.set_process(false);jobs.generate();jobs.show_panel();await settle()
++    check(jobs.view.visible and game._is_modal_open(),"real terminal is a modal")
++    check(not quit_on_go_back,"Android Back is owned by the panel")
++    check(jobs.view.cards.get_child_count()==4,"four visible offer cards")
++    # Clear of the mounting notification overlay.
++    var card=jobs.view.cards.get_child(2)
++    var button=card.find_children("*","Button",true,false)[0]
++    var at=button.get_global_transform_with_canvas()*(button.size*.5)
++    touch(at,true);await settle()
++    var drag=InputEventScreenDrag.new();drag.index=0;drag.position=at-Vector2(0,60);drag.relative=Vector2(0,-60);root.push_input(drag,true)
++    touch(at-Vector2(0,60),false);await settle()
++    check(not jobs.has_active_job(),"swipe over accept cannot start a job")
++    at=button.get_global_transform_with_canvas()*(button.size*.5)
++    touch(at,true);await settle()
++    touch(at,false);await settle()
++    check(jobs.has_active_job(),"real screen touch accepts a job")
++    for i in range(42):jobs._process(.1)
++    check(jobs.active.get("state")=="loaded","touch order loads exactly once")
++    for locale in ["en","ru"]:
++        game.I18n94.apply(locale);await settle()
++        var labels=jobs.view.cards.find_children("*","Label",true,false)
++        for label in labels:
++            check(label.get_global_rect().position.x>=jobs.view.cards.get_global_rect().position.x-1,"label inside card: "+locale)
++    jobs._notification(Node.NOTIFICATION_WM_GO_BACK_REQUEST);await settle()
++    check(quit_on_go_back,"closing restores the prior Android Back behavior")
++    check(not jobs.view.visible and not game._is_modal_open(),"closing restores gameplay modal state")
++    check(not jobs.view.hud.get_global_rect().intersects(Rect2(100,20,390,138)),"cargo HUD does not cover player status")
++    jobs._remove_payload();jobs.active={};jobs.last_result={"success":true,"gross":150,"pay":150,"damage":0,"late":0,"charged":0,"reason":""}
++    jobs.view.open(true);await settle()
++    check(jobs.view.cards.get_child(0).size.x>=jobs.view.cards.size.x*.9,"settlement card fills the available width")
++    print("CARGO_UI104 checks=",checks," failures=",failures.size())
++    game.queue_free();await settle();quit(1 if not failures.is_empty() else 0)
+--- a/tests/test_nc_flow_100.gd
++++ b/tests/test_nc_flow_100.gd
+@@ -82,4 +82,9 @@
+         check(truck.lp==truck.position and truck in game.traffic_events.nearby_vehicles(truck.global_position,1.0),"retarget refreshes route pose and spatial membership")
+     traffic._clear_all();game.queue_free();await settle()
+     print("NC_FLOW100 ",checks-failures,"/",checks)
++    # Let the coroutine release its local lane/shape fixtures before shutdown.
++    call_deferred("finish_flow100")
++
++func finish_flow100():
++    traffic=null;game=null
+     quit(1 if failures else 0)
+--- a/tests/test_nc_overlap_100.gd
++++ b/tests/test_nc_overlap_100.gd
+@@ -191,4 +191,9 @@
+     # Release local Resource refs before SceneTree shutdown (the test coroutine
+     # otherwise retains these two synthetic shapes until the process exits).
+     a=null;b=null;terms.clear()
+-    game.queue_free();await settle();quit()
++    game.queue_free();await settle()
++    lane=null;traffic=null;game=null
++    # Shutdown only after run() has released the remaining local fixtures.
++    call_deferred("finish_overlap100")
++
++func finish_overlap100():quit()
+--- a/tests/test_save_store_104.gd
++++ b/tests/test_save_store_104.gd
+@@ -0,0 +1,22 @@
++extends SceneTree
++const Store=preload("res://scripts/save_store.gd")
++var failures:=0
++func check(ok:bool,message:String):
++    if not ok:failures+=1;print("FAIL_SAVE104 ",message)
++func _initialize():
++    var primary="user://store104.json";var temporary="user://store104.tmp";var backup="user://store104.bak"
++    for path in [primary,temporary,backup]:
++        if FileAccess.file_exists(path):DirAccess.remove_absolute(path)
++    check(Store.read_file(primary).is_empty(),"missing file defaults")
++    Store.write_atomic(JSON.stringify({"save_version":94,"cargo_jobs":{"rep":3}}),primary,temporary,backup)
++    check(Store.read_file(primary).cargo_jobs.rep==3,"first promotion")
++    Store.write_atomic(JSON.stringify({"save_version":94,"cargo_jobs":{"rep":4}}),primary,temporary,backup)
++    check(Store.read_file(primary).cargo_jobs.rep==4,"second promotion")
++    check(Store.read_file(backup).cargo_jobs.rep==3,"backup preserved")
++    FileAccess.open(primary,FileAccess.WRITE).store_string("invalid")
++    check(Store.read_file(primary).is_empty(),"invalid JSON rejected")
++    check(Store.read_file(backup).cargo_jobs.rep==3,"valid backup remains readable")
++    Store.write_atomic(JSON.stringify({"save_version":94,"cargo_jobs":{"rep":5}}),primary,temporary,backup)
++    check(Store.read_file(primary).cargo_jobs.rep==5 and Store.read_file(backup).cargo_jobs.rep==3,"corrupt primary replaced without overwriting valid backup")
++    print("SAVE_STORE104 failures=",failures)
++    quit(1 if failures else 0)
+--- a/tools/run_checks_97.py
++++ b/tools/run_checks_97.py
+@@ -4,7 +4,7 @@
+ from pathlib import Path
+ p=argparse.ArgumentParser();p.add_argument('--godot',required=True);args=p.parse_args()
+ root=Path(__file__).resolve().parents[1];engine=str(Path(args.godot).resolve())
+-names=['test_localization_97.gd','test_scenes_combat_97.gd','test_market_78.gd','test_traffic_hulls_69.gd','test_v96_regressions.gd','test_v95_fixes.gd','test_local_incidents_70.gd','test_incident_save_70.gd','test_traffic_flow_v41.gd','test_combat_player_99.gd','test_speech_market_99.gd','test_market_life_89.gd','test_visuals_79.gd','test_bins_77.gd','test_bin_inventory_ui.gd','test_bin_service.gd','test_bin_fireflies_991.gd','test_nc_junction_100.gd','test_nc_flow_100.gd','test_nc_overlap_100.gd','test_traffic_safety_68.gd','test_traffic_spatial_68.gd','test_traffic_adjacent_live_69.gd','test_traffic_lifecycle_68.gd','test_nc_maneuvers_101.gd','test_nc_turns_101.gd','test_traffic_62.gd','test_traffic_scene_63.gd','test_cleanup_v86.gd','test_service_streaming_102.gd','test_nc_wake_reservation_102.gd']
++names=['test_cargo_bays_104.gd','test_cargo_ui_104.gd','test_cargo_reload_104.gd','test_cargo_104.gd','test_cargo_events_104.gd','test_save_store_104.gd','test_localization_97.gd','test_scenes_combat_97.gd','test_market_78.gd','test_traffic_hulls_69.gd','test_v96_regressions.gd','test_v95_fixes.gd','test_local_incidents_70.gd','test_incident_save_70.gd','test_traffic_flow_v41.gd','test_combat_player_99.gd','test_speech_market_99.gd','test_market_life_89.gd','test_visuals_79.gd','test_bins_77.gd','test_bin_inventory_ui.gd','test_bin_service.gd','test_bin_fireflies_991.gd','test_nc_junction_100.gd','test_nc_flow_100.gd','test_nc_overlap_100.gd','test_traffic_safety_68.gd','test_traffic_spatial_68.gd','test_traffic_adjacent_live_69.gd','test_traffic_lifecycle_68.gd','test_nc_maneuvers_101.gd','test_nc_turns_101.gd','test_traffic_62.gd','test_traffic_scene_63.gd','test_cleanup_v86.gd','test_service_streaming_102.gd','test_nc_wake_reservation_102.gd']
+ results=[]
+ with tempfile.TemporaryDirectory(prefix='snucky97-qa-') as temp:
+     base=Path(temp)
+@@ -19,7 +19,7 @@
+         try:
+             result=subprocess.run([engine,'--headless','--audio-driver','Dummy','--fixed-fps','60','--max-fps','0','--path',str(root),'--script','res://tests/'+name],env=env,capture_output=True,text=True,timeout=240)
+             text=result.stdout+result.stderr
+-            passed=result.returncode==0 and 'SCRIPT ERROR:' not in text
++            passed=result.returncode==0 and 'SCRIPT ERROR:' not in text and 'ERROR:' not in text
+             results.append({'test':name,'passed':passed,'exit_code':result.returncode})
+             print(('PASS ' if passed else 'FAIL ')+name,flush=True)
+             if not passed:print(text)
