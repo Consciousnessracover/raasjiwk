@@ -1,0 +1,74 @@
+{
+  "base": "Snucky_99_1_Big_Bins_Fireflies_RU.zip",
+  "release": "100",
+  "changed": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "6a121ee3287af08aae9cfafde8e309bfbde0c2e60d2f48dc03e83fb4f0b8e043"
+    },
+    {
+      "path": "README_RU.md",
+      "sha256": "1707ce6d0169bb8236506917ee31c45484aed29f7724632aa34e47ecbdb78235"
+    },
+    {
+      "path": "scripts/garbage_service_82.gd",
+      "sha256": "4339acafafacd667647383b0def411ccb2179f69066c3f87661a5717b1bc9f96"
+    },
+    {
+      "path": "scripts/nc_traffic_41.gd",
+      "sha256": "14fb8514027162687a26b220a9f6ec3af9b33bb035af1a493d69b2761d01e925"
+    },
+    {
+      "path": "tools/run_checks_97.py",
+      "sha256": "10e667b5edf437f01aa118118875a2723da86ba7242bdc8c6b1f0629110c5992"
+    }
+  ],
+  "added": [
+    {
+      "path": "QA_100_RESULTS.json",
+      "sha256": "a60d83e09d549e9fd6562073ab6c4fb7770b78546681fe9c8b86247287757f27"
+    },
+    {
+      "path": "QA_100_RU.md",
+      "sha256": "1131fac997a230f6f8388eb76079c00e095be0437c98e900f47fe35f7e81a0fd"
+    },
+    {
+      "path": "UPDATE_100_RU.md",
+      "sha256": "79b661092edbbf9fb1063520f61aba72a5b43dfd4ecbca561965536377fe9ccb"
+    },
+    {
+      "path": "scripts/nc_junction_reservations_100.gd",
+      "sha256": "e2b7f123959136e47d7c1d5f0f6aea55794991857319ae32e2327b6fa30ab5f7"
+    },
+    {
+      "path": "scripts/nc_junction_reservations_100.gd.uid",
+      "sha256": "af322e282ae76b40d88d6fb07f968ee90b64de13fd8a0b34f5b49e873945bcf2"
+    },
+    {
+      "path": "scripts/nc_overlap_100.gd",
+      "sha256": "fcf0d3c339da5e3a0ba53fc6d478b0850ddeb44c6d3e791e770a3608d9951614"
+    },
+    {
+      "path": "scripts/nc_overlap_100.gd.uid",
+      "sha256": "66be0af37ea5593070c6901b723b3d34a52a99f4324a7843e68f9af347ea08d7"
+    },
+    {
+      "path": "tests/test_nc_flow_100.gd",
+      "sha256": "04f7186700dae8551d95e5dc35cb2a8c0b3b54cea613bfaf62183d741f75b27d"
+    },
+    {
+      "path": "tests/test_nc_junction_100.gd",
+      "sha256": "fb22896df738c0a777776ec0d958ba2d8bf0b80cb1cb4d13383d9c4945d82704"
+    },
+    {
+      "path": "tests/test_nc_live_100.gd",
+      "sha256": "445b54b72c3afdba8e7036f3ada873bb09142d452fef1d9041eec868e4c04599"
+    },
+    {
+      "path": "tests/test_nc_overlap_100.gd",
+      "sha256": "da87ae4f04bfea2463b30b5a20560c1d42bea55b19f25576572d86442855aa1f"
+    }
+  ],
+  "removed": [],
+  "qa": "QA_100_RESULTS.json"
+}
