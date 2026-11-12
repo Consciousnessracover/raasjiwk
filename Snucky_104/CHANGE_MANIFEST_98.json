@@ -1,0 +1,101 @@
+{
+  "base": "Snucky_97",
+  "game_gd_unchanged": true,
+  "changes": [
+    {
+      "path": "CHANGELOG.md",
+      "before_sha256": "9b578f3644d3f66e63f5cf02b0be67a0e7e2e8e93cae457d43ac069cd6331ef6",
+      "sha256": "a864151764aab3ec995e66da4d0755d409fc99416c46ee6e402a498aa937b4f4"
+    },
+    {
+      "path": "README_RU.md",
+      "before_sha256": "3ac8a2e47c7e678ef26485ff58a3731b5b2e538981a44584b9a44e0c1a0f9286",
+      "sha256": "ab8fa4f45838d84f22e6cdf114decd9bf263d81419fa43b5b1f52c8b3bd61cfa"
+    },
+    {
+      "path": "UPDATE_98_RU.md",
+      "before_sha256": null,
+      "sha256": "4f61f55b7213df88f13677bacf1e969c8d21e9f111019830786f52f7987114fa"
+    },
+    {
+      "path": "scripts/nc_traffic_41.gd",
+      "before_sha256": "fbac62bc585113204fe7e3dbd8dea22d609925172f5fcb5bf5d50ccacbf0938b",
+      "sha256": "d4ff2787a9005b70b5719c948a8d7fe0b7e914d60d03f4a959a6c130417631f5"
+    },
+    {
+      "path": "scripts/traffic_car.gd",
+      "before_sha256": "2394fd96c45d258940996abcd1076a9f9594708d233f407a947fa4d2ff1844c5",
+      "sha256": "91757b02dbb22afce119517e6a4e662afeb033a99fc714cbfbb2de8b1ae9e9c0"
+    },
+    {
+      "path": "scripts/traffic_events.gd",
+      "before_sha256": "1c6ba2fe26ee224aa713660c42ec38b2a7ddf773f2901adec98a6ec5fdfae082",
+      "sha256": "55402d4f8bd40cc0be7f23108036df641c198956f1ab02ab271db13bc36628ae"
+    },
+    {
+      "path": "tests/QA_98.json",
+      "before_sha256": null,
+      "sha256": "f19aedec265c0b0faaa01d8757e123043bba07d12eaa3165b4f6b2f29bf62c83"
+    },
+    {
+      "path": "tests/qa98/adjacent.log",
+      "before_sha256": null,
+      "sha256": "bc9e2f3dbf103c655db907ca520b4ba0e8ec0c14aa6da9f614877786de8bb51c"
+    },
+    {
+      "path": "tests/qa98/corner.log",
+      "before_sha256": null,
+      "sha256": "0f8933df0879b5228332686cf9d926db0243e8b273b167ce495f7469d917360a"
+    },
+    {
+      "path": "tests/qa98/flow.log",
+      "before_sha256": null,
+      "sha256": "6a72520ee7d48b9a1baaeac3378547e517f0b4a1ebf86a5c7b8dca54691d06fa"
+    },
+    {
+      "path": "tests/qa98/hulls.log",
+      "before_sha256": null,
+      "sha256": "37a0ae693680fe2eb5065b7007bfcd737c2d3807780c668e7fa02764358ba7bb"
+    },
+    {
+      "path": "tests/qa98/language.log",
+      "before_sha256": null,
+      "sha256": "e9be32cb83439dfc010225b355651e9beaab46cf94aed25c58f3743013442bb3"
+    },
+    {
+      "path": "tests/qa98/safety.log",
+      "before_sha256": null,
+      "sha256": "c42b31786a6b46f365fb8de67a56ac785b6dde755c44848ddac5610d6a5e762b"
+    },
+    {
+      "path": "tests/qa98/scenes.log",
+      "before_sha256": null,
+      "sha256": "ea19f7a0c17817a2e84026767fd45b14d78d37f5d8a3e91ebe52dad3b2c74751"
+    },
+    {
+      "path": "tests/qa98/signals.log",
+      "before_sha256": null,
+      "sha256": "d07c0880d49c62fdc6ac14ecfa4fc62c78be8b5571dfe94bd130d5622356a98f"
+    },
+    {
+      "path": "tests/qa98/unit.log",
+      "before_sha256": null,
+      "sha256": "2959aea0725d105b6453c65a34c668b9e1cc4d1ebeb931843cfc558dc478ffc7"
+    },
+    {
+      "path": "tests/test_corner_drain_98.gd",
+      "before_sha256": null,
+      "sha256": "25a0e1d019de8b296360cd8dcba0630cba43af078fd285dc6cf43b314b2abe8b"
+    },
+    {
+      "path": "tests/test_junction_queue_98.gd",
+      "before_sha256": null,
+      "sha256": "4e3ca5247c9861c889b894b1b0fd0ab61ae3240d1d7ea7a3d900aaa3155e282f"
+    },
+    {
+      "path": "tests/test_traffic_flow_v41.gd",
+      "before_sha256": "d5624f190e099fa930b77526ad51ecbdddc64392afb66249f0fd04b459c163b5",
+      "sha256": "479f3b80e990cb6bae2cd1d235dde212486a1ed4d1944dacc8ad91604e808f20"
+    }
+  ]
+}

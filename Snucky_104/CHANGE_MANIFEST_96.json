@@ -1,0 +1,135 @@
+{
+  "base_archive": "Snucky_95_Scale_Exit_RU.zip",
+  "base_sha256": "c9ba27c9b13ce80206318f573bd2448dd4dce2da03b63dd91647945f9b9330ac",
+  "changes": [
+    {
+      "path": "CHANGELOG.md",
+      "status": "modified",
+      "original_sha256": "7eabd9ca1ebda91fa612644b1199f4a3dade83c5b8a24d4bfdbb9a4153751d09",
+      "sha256": "18aa4f4873f3b2a591a2951606c9f32e45a1939ca279bd74ab77d2b06e46d251"
+    },
+    {
+      "path": "README_RU.md",
+      "status": "modified",
+      "original_sha256": "d6a4682249af2698f9dd7113ecd4db539233dbedfc1efd572afc9c0629b627e4",
+      "sha256": "40f1382b55f134b42cf93a3a609d4be06592ad815402f2f59ef28e388621b554"
+    },
+    {
+      "path": "UPDATE_96_RU.md",
+      "status": "added",
+      "original_sha256": null,
+      "sha256": "f23c85c3c9a1da166a9e4445dc88a7bfc1a2899f0a6f957d24d5b26a18d14a79"
+    },
+    {
+      "path": "docs/LOCALIZATION_94.md",
+      "status": "modified",
+      "original_sha256": "f7e17057db63bc638980be851bce7341a520b7b6204e3743c8f74380b1c1f224",
+      "sha256": "f661d40b1fbb3f4f1aba97d23582bf91ade51d3b132277fe008f83dec271d61c"
+    },
+    {
+      "path": "docs/LOCALIZATION_TODO_96.csv",
+      "status": "added",
+      "original_sha256": null,
+      "sha256": "cf469ef3a9b55a4f98813be9e9ed9c5a571ce34aed46b3cb1eeb0acb9a5f645d"
+    },
+    {
+      "path": "docs/strings_sources.csv",
+      "status": "modified",
+      "original_sha256": "f3a2a870ea62f178ef6fb74aca5658384c9df49ee2d8320ff09045a7d4055012",
+      "sha256": "755a56d258461e231fdb3be0d9227309d305c6cf17ef5d7b478761849655b7e6"
+    },
+    {
+      "path": "localization/strings.csv",
+      "status": "modified",
+      "original_sha256": "2a25c45200c318a352ff6ee1f1b4c3bc28794b2147f73b2ca92e0ac48a7f8543",
+      "sha256": "4276aec2459548065162bad641b1ef467abb7ab3f20d8ece36f8fe2f9071a4c4"
+    },
+    {
+      "path": "project.godot",
+      "status": "modified",
+      "original_sha256": "6fc5ea8b2c855220372ce9c8f3c893621c9ee8dbb6ce934b2bdc0a76f45a5f5f",
+      "sha256": "31f5c249ee0f82bb8ca9a793e7cdb491a389bb52611d837af3f96dcb06f52f7d"
+    },
+    {
+      "path": "scripts/blackjack_game.gd",
+      "status": "modified",
+      "original_sha256": "c3b0ba656a55888dbee14bc47d172baddebab8966021e12056613a5951a914f8",
+      "sha256": "d494e1bbdef9331a8dfc41e0557836ba1a4c79cceecd3f18a9d4fe92fc98f7c8"
+    },
+    {
+      "path": "scripts/blackjack_ui.gd",
+      "status": "modified",
+      "original_sha256": "4db1964b328295a8db177bb2a1f0a0cf6ca75f9d7d0bbcbc6e1db323b2db5db9",
+      "sha256": "bc5c5fc4e85cbe849f2ba3c6f0fbf5e4d2fff739cb98fcebe1c9b4f10424e274"
+    },
+    {
+      "path": "scripts/city_traffic.gd",
+      "status": "modified",
+      "original_sha256": "b279103c281f642f7f6eeb84818afe5d88e227faaf2f4834696cd12d775459be",
+      "sha256": "fab9e054158caa58fffd1431497bb3a0a474c63a7f8f1a09ba959395d48e9323"
+    },
+    {
+      "path": "scripts/game.gd",
+      "status": "modified",
+      "original_sha256": "8af580b22a2b8b85b0488d3702bad3969d5f22468324245e40cea06a062ba464",
+      "sha256": "12c922c2836ba7b80ddf5a334c2e4910d33acca224898e4f847b3bf0f4904dc9"
+    },
+    {
+      "path": "scripts/i18n_94.gd",
+      "status": "modified",
+      "original_sha256": "093e0159d519aae4b3ba77c36a95f59f27c23ae03da0e83798ae006930c09bb6",
+      "sha256": "7015990948b8f817bf4c9139e27ee7ee06cac0e1c9dc3137874bcb047c9bace1"
+    },
+    {
+      "path": "scripts/npc_body_state.gd",
+      "status": "modified",
+      "original_sha256": "6547de704ec53f16a31761ba3c37ab5c0a7aa5dcc76e87f3300520241fa569e5",
+      "sha256": "7cb0e8b4b467a9780638ee8c4eb9dbb2cc424aed6945df8d8db47866c4c0c508"
+    },
+    {
+      "path": "scripts/phone_ui.gd",
+      "status": "modified",
+      "original_sha256": "a8ae3c917d0efb889cc473401a0fafc6b91e8061a9e37c2ad4319fc7e2a4a5f2",
+      "sha256": "a2d1d862fa56261037205130580cec653627708061963691df166f6d01f9680d"
+    },
+    {
+      "path": "scripts/traffic_car.gd",
+      "status": "modified",
+      "original_sha256": "f26a414cdb296cc0bd9265e5fbda9d180a69981d9ef3ed2686a7e73c8efb6201",
+      "sha256": "2394fd96c45d258940996abcd1076a9f9594708d233f407a947fa4d2ff1844c5"
+    },
+    {
+      "path": "scripts/traffic_hull_clearance.gd",
+      "status": "modified",
+      "original_sha256": "450a0edee5c4ee476bc4480440fb63e5beea1cdf3fa24e61cae4b7cbe5b74a6a",
+      "sha256": "c3e1773651a52dfd8f8f5afbd83595c9badd8ecaf4856dd9282ad9c6b84297fa"
+    },
+    {
+      "path": "tests/QA_96.json",
+      "status": "added",
+      "original_sha256": null,
+      "sha256": "72e07d9fea32ab34de2b3c228218f863016c369fa13ce9615c42ae16925d6601"
+    },
+    {
+      "path": "tests/test_v96_regressions.gd",
+      "status": "added",
+      "original_sha256": null,
+      "sha256": "45829ac72faab24f21a614711885bf6398c38d877cabe0bdb00d3136d3f9edb6"
+    },
+    {
+      "path": "tools/extract_strings_94.py",
+      "status": "modified",
+      "original_sha256": "5a143bf4ea8c34f1a035984b63cfd09c310897f5e15d24c781b265ce5f7521fd",
+      "sha256": "e249a214c0d34afc0e88a822b275f97628ef556af0509cbc93067666ab1e75d2"
+    },
+    {
+      "path": "tools/validate_v96.py",
+      "status": "added",
+      "original_sha256": null,
+      "sha256": "794af808c3a6613c7c37bb6eccb87f5b70b5d5b5833b2d724187b49a50dbdff5"
+    }
+  ],
+  "deleted": [],
+  "validation": "tests/QA_96.json",
+  "runtime_test_executed": false
+}
