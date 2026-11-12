@@ -1,0 +1,305 @@
+{
+  "version": 94,
+  "date": "2026-11-08",
+  "base": "Snucky_93_Police_AntiStuck.zip",
+  "engine": "Godot 4.7",
+  "checks": "static only: GDScript syntax/indentation, res:// paths, member names (no Godot binary in the build environment)",
+  "changed": [
+    {
+      "path": ".gitignore",
+      "sha256": "6e08eb3b3635f67bfcc1718bc83d418df0a98d341f9177b7f7f7816490ff8135"
+    },
+    {
+      "path": "scripts/game.gd",
+      "sha256": "e5ad4b6bf0ff344489b36cc9071295a81f0b2b4dece6b5241f54de92d053df63"
+    },
+    {
+      "path": "scripts/guard.gd",
+      "sha256": "b174598e8ca50a5dc693d6f6c3a41d9cbb03c6387f1707ac0f6c1ae3a670a8a1"
+    },
+    {
+      "path": "scripts/outdoor_police.gd",
+      "sha256": "f2b136227b0e1e68b763999e4af63f5b259d4941d5c81c6d76723dee3e671cd5"
+    },
+    {
+      "path": "scripts/phone_ui.gd",
+      "sha256": "d2f9899fe1c04419da998e950bdf60d0104220c74366aca0d9d2f67ea902ad0d"
+    },
+    {
+      "path": "scripts/police_antistuck_93.gd",
+      "sha256": "8f032d89719a71e80be46fc11efb9e9d0ca2a3cc293e17665256732d93ea8e2c"
+    },
+    {
+      "path": "scripts/police_car.gd",
+      "sha256": "a0a8d96bdf383d2909988d2ac4d74db7eae317d670ec686d4978fbfff4bcde84"
+    },
+    {
+      "path": "scripts/police_fire_73.gd",
+      "sha256": "0dc21ed3d0a3578ce86ca07e9d8a6876fef5eef50533fdd81bdfcdb98b01e37c"
+    },
+    {
+      "path": "scripts/police_reinforce_72.gd",
+      "sha256": "e5ad0b39bed51a4c7a8a79ea68494317854762baa0d4635f7b70d835cf2c5994"
+    },
+    {
+      "path": "scripts/pursuit_support_57.gd",
+      "sha256": "bdba8bd67d4427283ffd8eb2e9fd580fc1b66e5af354e797fa21b786875d64d4"
+    },
+    {
+      "path": "scripts/territory_navigation.gd",
+      "sha256": "56ff063f1da56c53c28c9542773856fedb53f3d40463aa15e484e2646a9b16fc"
+    },
+    {
+      "path": "tests/test_bins_77.gd",
+      "sha256": "436fb586ede07ed4f318f03997262869f897a31328161cc70fa86805629be472"
+    },
+    {
+      "path": "tests/test_traffic_flow_v41.gd",
+      "sha256": "d5624f190e099fa930b77526ad51ecbdddc64392afb66249f0fd04b459c163b5"
+    },
+    {
+      "path": "tests/test_v73_6_police.gd",
+      "sha256": "5082f467c94274b6149e3d14ab6a34be2182a38add243722837cc3152514bdcf"
+    }
+  ],
+  "added": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "e52ffee200df30c1696549a24a89e41aa6f5aab8410b9bf689a850c10058911a"
+    },
+    {
+      "path": "UPDATE_94_RU.md",
+      "sha256": "c599f499bcab722fa0a4fab6ae290784df98ca3f1b23062ddebea33ae678993d"
+    },
+    {
+      "path": "docs/.gdignore",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/ARCHITECTURE_94.md",
+      "sha256": "4b81c71cc9858f781f8536a9c2be509628693a17b73a825a5d9df385c69bdfc4"
+    },
+    {
+      "path": "docs/LOCALIZATION_94.md",
+      "sha256": "13c94e9309142d24514342c4520825782d33ba406f75feae12cf811392b9103c"
+    },
+    {
+      "path": "docs/META_KEYS.md",
+      "sha256": "123efe390d463564013c75fe581f9e23d48b47d86dee7b2b138bbfd4bd131d58"
+    },
+    {
+      "path": "docs/TESTS_94.md",
+      "sha256": "c38ef5f48101545c90fddb87e4ba79625ab3fab1f228637bd7ca08818a1ccc50"
+    },
+    {
+      "path": "docs/strings_sources.csv",
+      "sha256": "f3a2a870ea62f178ef6fb74aca5658384c9df49ee2d8320ff09045a7d4055012"
+    },
+    {
+      "path": "localization/strings.csv",
+      "sha256": "02f86bacc8383852b9d0858df1211fc936ea4fe360f18f6678658d5f33d4abbe"
+    },
+    {
+      "path": "localization/strings.csv.import",
+      "sha256": "c7d129df259feb5addb132a77ded322a6d94840a35e6112510cf7ff731f474bb"
+    },
+    {
+      "path": "scripts/i18n_94.gd",
+      "sha256": "3e28f37f8a372b34149bd7f9d0b74c9fe5755e9abd483d6c3cea720724669520"
+    },
+    {
+      "path": "scripts/save_migrations_94.gd",
+      "sha256": "5582acb1c22d9e5c09b309ecb035382b5cc076031e4e5ecf96eb472a9e4c1231"
+    },
+    {
+      "path": "tests/test_save_version_94.gd",
+      "sha256": "5a082a99b0c506ef3393676ee89307c540b79aa97d3342dfa6619fb9022d1a22"
+    },
+    {
+      "path": "tools/extract_strings_94.py",
+      "sha256": "5a143bf4ea8c34f1a035984b63cfd09c310897f5e15d24c781b265ce5f7521fd"
+    },
+    {
+      "path": "tools/tech_debt_report_94.py",
+      "sha256": "9d25069f1b9790431d4a633ce74206aff3b71c76c390518777f7d167babfac8d"
+    }
+  ],
+  "removed": [
+    "assets/shaders/player_stride_77.gdshader",
+    "assets/shaders/player_stride_77.gdshader.uid",
+    "scripts/player_visual_77.gd",
+    "scripts/player_visual_77.gd.uid"
+  ],
+  "moved_to_docs_history": [
+    "AGENTS.md",
+    "ASSETS_49.md",
+    "ASSETS_50.md",
+    "ASSETS_51.md",
+    "ASSETS_52.md",
+    "ASSETS_54.md",
+    "ASSETS_67.md",
+    "ASSETS_75.md",
+    "ASSETS_76.md",
+    "ASSETS_78.md",
+    "CHANGED_V81.txt",
+    "CHANGED_V82.txt",
+    "CHANGED_V83.txt",
+    "CHANGED_V84.txt",
+    "CHANGED_v79.txt",
+    "CHANGED_v80.txt",
+    "CHANGELOG_52.md",
+    "CHANGELOG_53.md",
+    "CHANGELOG_54.md",
+    "CHANGELOG_55.md",
+    "CHANGELOG_56.md",
+    "CHANGELOG_57.md",
+    "CHANGELOG_58.md",
+    "CHANGELOG_59.md",
+    "CHANGELOG_60.md",
+    "CHANGELOG_61.md",
+    "CHANGE_MANIFEST_62.json",
+    "CHANGE_MANIFEST_63.json",
+    "CHANGE_MANIFEST_63_1.json",
+    "CHANGE_MANIFEST_68.json",
+    "CHANGE_MANIFEST_69.json",
+    "CHANGE_MANIFEST_70.json",
+    "CHANGE_MANIFEST_71.json",
+    "CHANGE_MANIFEST_88.json",
+    "CHANGE_MANIFEST_89.json",
+    "CHANGE_MANIFEST_90.json",
+    "CHANGE_MANIFEST_91.json",
+    "CHANGE_MANIFEST_92.json",
+    "CHANGE_MANIFEST_93.json",
+    "FIXES_39_RU.md",
+    "GENERATED_ASSETS.md",
+    "GENERATED_ASSETS_42.md",
+    "GENERATED_ASSETS_43.md",
+    "HANDOFF_v79.md",
+    "MAP_SOURCES_55.md",
+    "OPTIMIZATION_MANIFEST.json",
+    "OPTIMIZATION_RU.md",
+    "PERF_38_RU.md",
+    "PROJECT_NOTES_RU.md",
+    "QA_31.json",
+    "QA_32.json",
+    "QA_33.json",
+    "QA_43.json",
+    "QA_44.json",
+    "QA_46.json",
+    "QA_47.json",
+    "QA_48.json",
+    "QA_49.json",
+    "QA_50.json",
+    "QA_51.json",
+    "QA_52.json",
+    "QA_53.json",
+    "QA_54.json",
+    "QA_55.json",
+    "QA_56.json",
+    "QA_57.json",
+    "QA_58.json",
+    "QA_59.json",
+    "QA_60.json",
+    "QA_61.json",
+    "QA_62.json",
+    "QA_63.json",
+    "QA_63_1.json",
+    "QA_65.json",
+    "QA_66.json",
+    "QA_68.json",
+    "QA_69.json",
+    "QA_69_1.json",
+    "QA_70.json",
+    "QA_71.json",
+    "QA_74_RU.md",
+    "QA_75.json",
+    "QA_76.json",
+    "QA_77.json",
+    "QA_78.json",
+    "QA_81.json",
+    "QA_81_RU.md",
+    "QA_82_RU.md",
+    "QA_89.json",
+    "QA_90.json",
+    "QA_91.json",
+    "QA_92.json",
+    "QA_V83_RU.md",
+    "QA_V84_RU.md",
+    "README_GHETTO_12_RU.md",
+    "README_V80.md",
+    "README_V81.md",
+    "README_V82_RU.md",
+    "README_V83_RU.md",
+    "README_V84_RU.md",
+    "REMOVED_PLACEHOLDERS_43.json",
+    "STATUS_81.md",
+    "STATUS_V82.md",
+    "STATUS_V83.md",
+    "STATUS_V84.md",
+    "STATUS_V85.md",
+    "STATUS_V86.md",
+    "STATUS_V87.md",
+    "STATUS_V89.md",
+    "STATUS_V90.md",
+    "STATUS_V91.md",
+    "STATUS_V92.md",
+    "UPDATE_27.txt",
+    "UPDATE_28.txt",
+    "UPDATE_29.txt",
+    "UPDATE_30.txt",
+    "UPDATE_31.txt",
+    "UPDATE_32.txt",
+    "UPDATE_33.txt",
+    "UPDATE_34_RU.md",
+    "UPDATE_35_RU.md",
+    "UPDATE_36_RU.md",
+    "UPDATE_37_RU.md",
+    "UPDATE_40.md",
+    "UPDATE_41_RU.md",
+    "UPDATE_42.md",
+    "UPDATE_43_RU.md",
+    "UPDATE_44_RU.md",
+    "UPDATE_45_RU.md",
+    "UPDATE_46_RU.md",
+    "UPDATE_47_RU.md",
+    "UPDATE_48_RU.md",
+    "UPDATE_49_RU.md",
+    "UPDATE_50_RU.md",
+    "UPDATE_51_RU.md",
+    "UPDATE_62_RU.md",
+    "UPDATE_63_1_RU.md",
+    "UPDATE_63_RU.md",
+    "UPDATE_64_RU.md",
+    "UPDATE_65_RU.md",
+    "UPDATE_66_RU.md",
+    "UPDATE_67_RU.md",
+    "UPDATE_68_RU.md",
+    "UPDATE_69_1_RU.md",
+    "UPDATE_69_RU.md",
+    "UPDATE_70_RU.md",
+    "UPDATE_71_RU.md",
+    "UPDATE_72_RU.md",
+    "UPDATE_73_RU.md",
+    "UPDATE_74_RU.md",
+    "UPDATE_75_RU.md",
+    "UPDATE_76_RU.md",
+    "UPDATE_77_RU.md",
+    "UPDATE_78_RU.md",
+    "UPDATE_88_RU.md",
+    "UPDATE_89_RU.md",
+    "UPDATE_90_RU.md",
+    "UPDATE_91_RU.md",
+    "UPDATE_92_RU.md",
+    "UPDATE_93_RU.md",
+    "VALIDATION.json",
+    "controls60.txt"
+  ],
+  "not_in_archive": {
+    "patterns": [
+      "tests/*.log",
+      "tests/evidence*/",
+      ".godot/"
+    ],
+    "files_dropped_vs_v93_archive": 350
+  }
+}
