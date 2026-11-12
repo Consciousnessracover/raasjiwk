@@ -1,0 +1,51 @@
+{
+  "base": "Snucky_100_New_City_Traffic_Fix_RU.zip",
+  "release": "101",
+  "changed": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "95af67cda672998fff3fcb1ee5454c65aaece969efcca4361b200bb0fdc1a742"
+    },
+    {
+      "path": "README_RU.md",
+      "sha256": "721df4f624c82806a688692c4c8d3342cedc4d7ca62fb59cbb8ede3822cc67a2"
+    },
+    {
+      "path": "scripts/nc_traffic_41.gd",
+      "sha256": "b26cfb50e887c7db67004b572a5fee5ac84771726b24b1e2e460af2d0f5361dd"
+    },
+    {
+      "path": "tools/run_checks_97.py",
+      "sha256": "a3f87e3a22714c0979431988bcd4bff691dd4885dccb071cf6c771cabd8df40d"
+    }
+  ],
+  "added": [
+    {
+      "path": "QA_101_RESULTS.json",
+      "sha256": "9d3b7b99e7cc8fb5bcf99e86c0bce034ec14d117dcbdd3a8b1b7a62e87ae5cbe"
+    },
+    {
+      "path": "QA_101_RU.md",
+      "sha256": "84e3b0642349180705749c39d505937659d45727ee7b7bf021208349ebaa27ea"
+    },
+    {
+      "path": "UPDATE_101_RU.md",
+      "sha256": "59dd55ed4cf7d33a190ea6a5761dabaef92487cdeb91251e952b26aca5916959"
+    },
+    {
+      "path": "tests/test_nc_live_101.gd",
+      "sha256": "ea08de3e7ad0667320ab4965b6673850d86becb30de6b7a3d7266d089aec5f4c"
+    },
+    {
+      "path": "tests/test_nc_maneuvers_101.gd",
+      "sha256": "8aef1912a661f174d4185551b529f929f43b52175b49a73dbe9cac7bae005af4"
+    },
+    {
+      "path": "tests/test_nc_turns_101.gd",
+      "sha256": "f7b2cacab3a3d76f988063591657c7e403bd8747bd7a14e3df04cc62d6018fbb"
+    }
+  ],
+  "removed": [],
+  "qa": "QA_101_RESULTS.json",
+  "known_remaining_diagnostics": "QA_101_RU.md"
+}
