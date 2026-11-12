@@ -1,0 +1,1485 @@
+{
+  "source": "https://liberatedpixelcup.github.io/Universal-LPC-Spritesheet-Character-Generator/",
+  "animation": "walk",
+  "frame_size": 64,
+  "columns": 9,
+  "rows": [
+    "up",
+    "left",
+    "down",
+    "right"
+  ],
+  "looks": [
+    {
+      "id": 0,
+      "file": "park_00.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/male/walk.png",
+          "palette": "teal",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "hair_parted3",
+          "file": "hair/parted3/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "file": "park_01.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/female/walk.png",
+          "palette": "maroon",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "hair_parted3",
+          "file": "hair/parted3/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "file": "park_02.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/male/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "hair_cowlick",
+          "file": "hair/cowlick/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "file": "park_03.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/female/walk.png",
+          "palette": "sky",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "hair_cowlick",
+          "file": "hair/cowlick/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "file": "park_04.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/male/walk.png",
+          "palette": "orange",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "hair_idol",
+          "file": "hair/idol/adult/walk.png",
+          "palette": "blonde",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "file": "park_05.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/female/walk.png",
+          "palette": "purple",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "hair_idol",
+          "file": "hair/idol/adult/walk.png",
+          "palette": "blonde",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "file": "park_06.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/male/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "hair_page2",
+          "file": "hair/page2/adult/walk.png",
+          "palette": "blonde",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "file": "park_07.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/female/walk.png",
+          "palette": "white",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "hair_page2",
+          "file": "hair/page2/adult/walk.png",
+          "palette": "blonde",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "file": "park_08.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "leather",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/male/walk.png",
+          "palette": "red",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob",
+          "file": "hair/bob/adult/walk.png",
+          "palette": "black",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "file": "park_09.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "leather",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/female/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob",
+          "file": "hair/bob/adult/walk.png",
+          "palette": "black",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "file": "park_10.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/male/walk.png",
+          "palette": "teal",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob_side_part",
+          "file": "hair/bob_side_part/adult/walk.png",
+          "palette": "black",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "file": "park_11.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/female/walk.png",
+          "palette": "maroon",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob_side_part",
+          "file": "hair/bob_side_part/adult/walk.png",
+          "palette": "black",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "file": "park_12.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/male/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "hair_parted3",
+          "file": "hair/parted3/adult/walk.png",
+          "palette": "ginger",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "file": "park_13.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/female/walk.png",
+          "palette": "sky",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "hair_parted3",
+          "file": "hair/parted3/adult/walk.png",
+          "palette": "ginger",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "file": "park_14.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/male/walk.png",
+          "palette": "orange",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "hair_cowlick",
+          "file": "hair/cowlick/adult/walk.png",
+          "palette": "ginger",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "file": "park_15.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/female/walk.png",
+          "palette": "purple",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "hair_cowlick",
+          "file": "hair/cowlick/adult/walk.png",
+          "palette": "ginger",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "file": "park_16.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/male/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "hair_idol",
+          "file": "hair/idol/adult/walk.png",
+          "palette": "gray",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "file": "park_17.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/female/walk.png",
+          "palette": "white",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "light",
+          "material": "body"
+        },
+        {
+          "definition": "hair_idol",
+          "file": "hair/idol/adult/walk.png",
+          "palette": "gray",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "file": "park_18.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "leather",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/male/walk.png",
+          "palette": "red",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "hair_page2",
+          "file": "hair/page2/adult/walk.png",
+          "palette": "gray",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "file": "park_19.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "leather",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt",
+          "file": "torso/clothes/shortsleeve/tshirt/female/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "hair_page2",
+          "file": "hair/page2/adult/walk.png",
+          "palette": "gray",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "file": "park_20.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/male/walk.png",
+          "palette": "teal",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "olive",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob",
+          "file": "hair/bob/adult/walk.png",
+          "palette": "chestnut",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "file": "park_21.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/female/walk.png",
+          "palette": "maroon",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob",
+          "file": "hair/bob/adult/walk.png",
+          "palette": "chestnut",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "file": "park_22.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/male/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob_side_part",
+          "file": "hair/bob_side_part/adult/walk.png",
+          "palette": "chestnut",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "file": "park_23.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/female/walk.png",
+          "palette": "sky",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "taupe",
+          "material": "body"
+        },
+        {
+          "definition": "hair_bob_side_part",
+          "file": "hair/bob_side_part/adult/walk.png",
+          "palette": "chestnut",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "file": "park_24.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_scoop",
+          "file": "torso/clothes/shortsleeve/tshirt_scoop/male/walk.png",
+          "palette": "orange",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "hair_parted3",
+          "file": "hair/parted3/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "file": "park_25.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/female/walk.png",
+          "palette": "purple",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "hair_parted3",
+          "file": "hair/parted3/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "file": "park_26.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/male/walk.png",
+          "palette": "navy",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "bronze",
+          "material": "body"
+        },
+        {
+          "definition": "hair_cowlick",
+          "file": "hair/cowlick/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "file": "park_27.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "forest",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/female/walk.png",
+          "palette": "white",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "hair_cowlick",
+          "file": "hair/cowlick/adult/walk.png",
+          "palette": "dark_brown",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "file": "park_28.png",
+      "body": "male",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/male/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/male/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/male/walk.png",
+          "palette": "leather",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/male/walk.png",
+          "palette": "red",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_male",
+          "file": "head/heads/human/male/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/male/neutral/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "hair_idol",
+          "file": "hair/idol/adult/walk.png",
+          "palette": "blonde",
+          "material": "hair"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "file": "park_29.png",
+      "body": "female",
+      "layers": [
+        {
+          "definition": "body",
+          "file": "body/bodies/female/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "feet_shoes_revised",
+          "file": "feet/shoes/revised/thin/walk.png",
+          "palette": "charcoal",
+          "material": "cloth"
+        },
+        {
+          "definition": "legs_cuffed",
+          "file": "legs/cuffed/thin/walk.png",
+          "palette": "leather",
+          "material": "cloth"
+        },
+        {
+          "definition": "torso_clothes_tshirt_vneck",
+          "file": "torso/clothes/shortsleeve/tshirt_vneck/female/walk.png",
+          "palette": "slate",
+          "material": "cloth"
+        },
+        {
+          "definition": "heads_human_female",
+          "file": "head/heads/human/female/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "face_neutral",
+          "file": "head/faces/female/neutral/walk.png",
+          "palette": "amber",
+          "material": "body"
+        },
+        {
+          "definition": "hair_idol",
+          "file": "hair/idol/adult/walk.png",
+          "palette": "blonde",
+          "material": "hair"
+        }
+      ]
+    }
+  ],
+  "source_commit": "9bf06be193b053db256b2536824af426de046aa2"
+}
