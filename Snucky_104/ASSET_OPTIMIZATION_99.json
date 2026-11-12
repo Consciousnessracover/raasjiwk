@@ -1,0 +1,1927 @@
+{
+  "changed_images": 137,
+  "source_bytes_saved": 12156717,
+  "rgba_source_estimate_before": 207757864,
+  "rgba_source_estimate_after": 121222848,
+  "note": "RGBA estimates cover changed, retained images only; not measured runtime RAM/VRAM. Removed obsolete files are in CLEANUP_99.json.",
+  "changes": [
+    {
+      "path": "assets/bank/tablet/account.webp",
+      "before_bytes": 998186,
+      "after_bytes": 90456,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/deposit.webp",
+      "before_bytes": 1426582,
+      "after_bytes": 79410,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/history.webp",
+      "before_bytes": 193430,
+      "after_bytes": 100260,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/home.webp",
+      "before_bytes": 197452,
+      "after_bytes": 96884,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/home2.webp",
+      "before_bytes": 197550,
+      "after_bytes": 82772,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/issue.webp",
+      "before_bytes": 1094702,
+      "after_bytes": 100088,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/payments.webp",
+      "before_bytes": 1045652,
+      "after_bytes": 89090,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/savings.png",
+      "before_bytes": 1139386,
+      "after_bytes": 555010,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/toast.webp",
+      "before_bytes": 83454,
+      "after_bytes": 22942,
+      "before_size": [
+        2964,
+        540
+      ],
+      "after_size": [
+        1120,
+        204
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/bank/tablet/withdraw.webp",
+      "before_bytes": 1001312,
+      "after_bytes": 85618,
+      "before_size": [
+        1870,
+        1310
+      ],
+      "after_size": [
+        1120,
+        785
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/city42/garbage_truck.png",
+      "before_bytes": 1778487,
+      "after_bytes": 1663969,
+      "before_size": [
+        2048,
+        768
+      ],
+      "after_size": [
+        2048,
+        768
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/city42/garbage_truck_arm.png",
+      "before_bytes": 1210475,
+      "after_bytes": 1155109,
+      "before_size": [
+        2172,
+        724
+      ],
+      "after_size": [
+        2172,
+        724
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/city42/police_station.png",
+      "before_bytes": 97443,
+      "after_bytes": 90387,
+      "before_size": [
+        800,
+        550
+      ],
+      "after_size": [
+        800,
+        550
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_down_0.png",
+      "before_bytes": 36145,
+      "after_bytes": 35423,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_down_1.png",
+      "before_bytes": 35760,
+      "after_bytes": 35179,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_down_2.png",
+      "before_bytes": 36157,
+      "after_bytes": 35492,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_left_0.png",
+      "before_bytes": 44367,
+      "after_bytes": 43545,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_left_1.png",
+      "before_bytes": 42048,
+      "after_bytes": 41410,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_left_2.png",
+      "before_bytes": 44347,
+      "after_bytes": 43379,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_up_0.png",
+      "before_bytes": 33356,
+      "after_bytes": 32747,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_up_1.png",
+      "before_bytes": 34176,
+      "after_bytes": 33580,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/fixes79/walk_up_2.png",
+      "before_bytes": 33708,
+      "after_bytes": 33114,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/generated/contract_body_pixel.png",
+      "before_bytes": 50750,
+      "after_bytes": 48913,
+      "before_size": [
+        256,
+        148
+      ],
+      "after_size": [
+        256,
+        148
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/generated/sign_hypermarket.webp",
+      "before_bytes": 980622,
+      "after_bytes": 69878,
+      "before_size": [
+        1920,
+        819
+      ],
+      "after_size": [
+        1024,
+        437
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/generated/sign_night_tech.webp",
+      "before_bytes": 912332,
+      "after_bytes": 45368,
+      "before_size": [
+        2172,
+        724
+      ],
+      "after_size": [
+        1024,
+        341
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/generated/v30/reference_props.png",
+      "before_bytes": 2543630,
+      "after_bytes": 2453410,
+      "before_size": [
+        1536,
+        1024
+      ],
+      "after_size": [
+        1536,
+        1024
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/generated/v32/village_shop.png",
+      "before_bytes": 1745622,
+      "after_bytes": 1686934,
+      "before_size": [
+        1254,
+        1254
+      ],
+      "after_size": [
+        1254,
+        1254
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/generated/v60/road.webp",
+      "before_bytes": 1904512,
+      "after_bytes": 168738,
+      "before_size": [
+        1851,
+        850
+      ],
+      "after_size": [
+        1024,
+        470
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/generated/v72/windshield_crack.png",
+      "before_bytes": 14074,
+      "after_bytes": 13890,
+      "before_size": [
+        128,
+        128
+      ],
+      "after_size": [
+        128,
+        128
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/ghetto/extra_0_day.png",
+      "before_bytes": 486176,
+      "after_bytes": 483341,
+      "before_size": [
+        604,
+        635
+      ],
+      "after_size": [
+        604,
+        635
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/ghetto/extra_1_day.png",
+      "before_bytes": 467455,
+      "after_bytes": 465430,
+      "before_size": [
+        572,
+        626
+      ],
+      "after_size": [
+        572,
+        626
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/ghetto/extra_2_day.png",
+      "before_bytes": 496376,
+      "after_bytes": 494496,
+      "before_size": [
+        608,
+        548
+      ],
+      "after_size": [
+        608,
+        548
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/ghetto/extra_3_day.png",
+      "before_bytes": 382844,
+      "after_bytes": 381180,
+      "before_size": [
+        554,
+        562
+      ],
+      "after_size": [
+        554,
+        562
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/items/city_bin_85.png",
+      "before_bytes": 1057793,
+      "after_bytes": 925587,
+      "before_size": [
+        1106,
+        1422
+      ],
+      "after_size": [
+        1106,
+        1422
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/items/garbage_bag.png",
+      "before_bytes": 950067,
+      "after_bytes": 844888,
+      "before_size": [
+        1536,
+        1024
+      ],
+      "after_size": [
+        1536,
+        1024
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_down_left_1.png",
+      "before_bytes": 36328,
+      "after_bytes": 35489,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_down_left_2.png",
+      "before_bytes": 32690,
+      "after_bytes": 31903,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_down_left_3.png",
+      "before_bytes": 35128,
+      "after_bytes": 34314,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_idle_down.png",
+      "before_bytes": 31099,
+      "after_bytes": 30558,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_idle_down_left.png",
+      "before_bytes": 35475,
+      "after_bytes": 34703,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_idle_left.png",
+      "before_bytes": 29087,
+      "after_bytes": 28618,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_idle_up.png",
+      "before_bytes": 30276,
+      "after_bytes": 29730,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_idle_up_left.png",
+      "before_bytes": 31622,
+      "after_bytes": 30891,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_up_left_1.png",
+      "before_bytes": 36395,
+      "after_bytes": 35589,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_up_left_2.png",
+      "before_bytes": 33278,
+      "after_bytes": 32535,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/player/player_up_left_3.png",
+      "before_bytes": 35582,
+      "after_bytes": 34760,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police73/station_counter_front.png",
+      "before_bytes": 46594,
+      "after_bytes": 43948,
+      "before_size": [
+        1100,
+        700
+      ],
+      "after_size": [
+        1100,
+        700
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police73/station_interior.png",
+      "before_bytes": 235053,
+      "after_bytes": 215771,
+      "before_size": [
+        1100,
+        700
+      ],
+      "after_size": [
+        1100,
+        700
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/armored.png",
+      "before_bytes": 192296,
+      "after_bytes": 189433,
+      "before_size": [
+        228,
+        512
+      ],
+      "after_size": [
+        228,
+        512
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/carrier.png",
+      "before_bytes": 159002,
+      "after_bytes": 155129,
+      "before_size": [
+        222,
+        512
+      ],
+      "after_size": [
+        222,
+        512
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_down_1.png",
+      "before_bytes": 35193,
+      "after_bytes": 34587,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_down_2.png",
+      "before_bytes": 33037,
+      "after_bytes": 32490,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_down_3.png",
+      "before_bytes": 34348,
+      "after_bytes": 33735,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_left_1.png",
+      "before_bytes": 36116,
+      "after_bytes": 35434,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_left_2.png",
+      "before_bytes": 34196,
+      "after_bytes": 33484,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_left_3.png",
+      "before_bytes": 35871,
+      "after_bytes": 35138,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_right_1.png",
+      "before_bytes": 33044,
+      "after_bytes": 32372,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_right_2.png",
+      "before_bytes": 32906,
+      "after_bytes": 32218,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_right_3.png",
+      "before_bytes": 32800,
+      "after_bytes": 32111,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_up_1.png",
+      "before_bytes": 31750,
+      "after_bytes": 31168,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_up_2.png",
+      "before_bytes": 31920,
+      "after_bytes": 31337,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/heavy_up_3.png",
+      "before_bytes": 32436,
+      "after_bytes": 31838,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/rifle.png",
+      "before_bytes": 528,
+      "after_bytes": 459,
+      "before_size": [
+        160,
+        48
+      ],
+      "after_size": [
+        160,
+        48
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_down_1.png",
+      "before_bytes": 33452,
+      "after_bytes": 32797,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_down_2.png",
+      "before_bytes": 32577,
+      "after_bytes": 32011,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_down_3.png",
+      "before_bytes": 33770,
+      "after_bytes": 33124,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_left_1.png",
+      "before_bytes": 36782,
+      "after_bytes": 36078,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_left_2.png",
+      "before_bytes": 33098,
+      "after_bytes": 32418,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_left_3.png",
+      "before_bytes": 36040,
+      "after_bytes": 35287,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_right_1.png",
+      "before_bytes": 34941,
+      "after_bytes": 34212,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_right_2.png",
+      "before_bytes": 33778,
+      "after_bytes": 33029,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_right_3.png",
+      "before_bytes": 32219,
+      "after_bytes": 31466,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_up_1.png",
+      "before_bytes": 31324,
+      "after_bytes": 30705,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_up_2.png",
+      "before_bytes": 31789,
+      "after_bytes": 31191,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/riot_up_3.png",
+      "before_bytes": 31355,
+      "after_bytes": 30730,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_down_1.png",
+      "before_bytes": 33187,
+      "after_bytes": 32607,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_down_2.png",
+      "before_bytes": 31769,
+      "after_bytes": 31149,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_down_3.png",
+      "before_bytes": 31778,
+      "after_bytes": 31174,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_left_1.png",
+      "before_bytes": 34537,
+      "after_bytes": 33835,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_left_2.png",
+      "before_bytes": 33333,
+      "after_bytes": 32594,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_left_3.png",
+      "before_bytes": 34622,
+      "after_bytes": 33909,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_right_1.png",
+      "before_bytes": 32885,
+      "after_bytes": 32214,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_right_2.png",
+      "before_bytes": 31629,
+      "after_bytes": 30991,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_right_3.png",
+      "before_bytes": 32523,
+      "after_bytes": 31869,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_up_1.png",
+      "before_bytes": 30343,
+      "after_bytes": 29740,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_up_2.png",
+      "before_bytes": 33005,
+      "after_bytes": 32356,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police74/tactical_up_3.png",
+      "before_bytes": 30746,
+      "after_bytes": 30140,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_down_1.png",
+      "before_bytes": 36836,
+      "after_bytes": 36174,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_down_2.png",
+      "before_bytes": 36135,
+      "after_bytes": 35512,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_left_1.png",
+      "before_bytes": 29059,
+      "after_bytes": 28467,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_left_2.png",
+      "before_bytes": 29027,
+      "after_bytes": 28474,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_right_1.png",
+      "before_bytes": 29253,
+      "after_bytes": 28629,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_right_2.png",
+      "before_bytes": 28746,
+      "after_bytes": 28180,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_up_1.png",
+      "before_bytes": 34836,
+      "after_bytes": 34165,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_idle_up_2.png",
+      "before_bytes": 34835,
+      "after_bytes": 34142,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_down_1.png",
+      "before_bytes": 37157,
+      "after_bytes": 36516,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_down_2.png",
+      "before_bytes": 36956,
+      "after_bytes": 36312,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_left_1.png",
+      "before_bytes": 34963,
+      "after_bytes": 34298,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_left_2.png",
+      "before_bytes": 35384,
+      "after_bytes": 34718,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_right_1.png",
+      "before_bytes": 35853,
+      "after_bytes": 35187,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_right_2.png",
+      "before_bytes": 35310,
+      "after_bytes": 34686,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_up_1.png",
+      "before_bytes": 36026,
+      "after_bytes": 35367,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/heavy_ready_up_2.png",
+      "before_bytes": 35811,
+      "after_bytes": 35160,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_down_1.png",
+      "before_bytes": 35945,
+      "after_bytes": 35250,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_down_2.png",
+      "before_bytes": 35616,
+      "after_bytes": 34959,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_left_1.png",
+      "before_bytes": 27835,
+      "after_bytes": 27261,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_left_2.png",
+      "before_bytes": 27385,
+      "after_bytes": 26812,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_right_1.png",
+      "before_bytes": 27131,
+      "after_bytes": 26520,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_right_2.png",
+      "before_bytes": 27228,
+      "after_bytes": 26607,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_up_1.png",
+      "before_bytes": 33034,
+      "after_bytes": 32419,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_idle_up_2.png",
+      "before_bytes": 33205,
+      "after_bytes": 32539,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_down_1.png",
+      "before_bytes": 35873,
+      "after_bytes": 35194,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_down_2.png",
+      "before_bytes": 35812,
+      "after_bytes": 35142,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_left_1.png",
+      "before_bytes": 33793,
+      "after_bytes": 33136,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_left_2.png",
+      "before_bytes": 34051,
+      "after_bytes": 33390,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_right_1.png",
+      "before_bytes": 34354,
+      "after_bytes": 33681,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_right_2.png",
+      "before_bytes": 33852,
+      "after_bytes": 33206,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_up_1.png",
+      "before_bytes": 32992,
+      "after_bytes": 32321,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/riot_ready_up_2.png",
+      "before_bytes": 33001,
+      "after_bytes": 32319,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_down_1.png",
+      "before_bytes": 35060,
+      "after_bytes": 34382,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_down_2.png",
+      "before_bytes": 34644,
+      "after_bytes": 33955,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_left_1.png",
+      "before_bytes": 27220,
+      "after_bytes": 26682,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_left_2.png",
+      "before_bytes": 27057,
+      "after_bytes": 26511,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_right_1.png",
+      "before_bytes": 26917,
+      "after_bytes": 26332,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_right_2.png",
+      "before_bytes": 26551,
+      "after_bytes": 26008,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_up_1.png",
+      "before_bytes": 33759,
+      "after_bytes": 33100,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_idle_up_2.png",
+      "before_bytes": 33371,
+      "after_bytes": 32716,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_down_1.png",
+      "before_bytes": 34864,
+      "after_bytes": 34202,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_down_2.png",
+      "before_bytes": 35102,
+      "after_bytes": 34427,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_left_1.png",
+      "before_bytes": 32726,
+      "after_bytes": 32078,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_left_2.png",
+      "before_bytes": 32179,
+      "after_bytes": 31538,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_right_1.png",
+      "before_bytes": 32281,
+      "after_bytes": 31602,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_right_2.png",
+      "before_bytes": 31966,
+      "after_bytes": 31285,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_up_1.png",
+      "before_bytes": 32703,
+      "after_bytes": 32052,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/police76/tactical_ready_up_2.png",
+      "before_bytes": 32256,
+      "after_bytes": 31599,
+      "before_size": [
+        256,
+        256
+      ],
+      "after_size": [
+        256,
+        256
+      ],
+      "resized": false
+    },
+    {
+      "path": "assets/vehicles/city_bus.png",
+      "before_bytes": 1698250,
+      "after_bytes": 453300,
+      "before_size": [
+        2056,
+        765
+      ],
+      "after_size": [
+        1024,
+        381
+      ],
+      "resized": true
+    },
+    {
+      "path": "assets/world/dealership_sign.webp",
+      "before_bytes": 719756,
+      "after_bytes": 67402,
+      "before_size": [
+        1935,
+        1080
+      ],
+      "after_size": [
+        1024,
+        572
+      ],
+      "resized": true
+    }
+  ]
+}
