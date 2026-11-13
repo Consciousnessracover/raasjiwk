@@ -1,0 +1,84 @@
+{
+  "version": 95,
+  "date": "2026-11-08",
+  "base": "Snucky_94_Police_Balance_L10n.zip",
+  "engine": "Godot 4.7",
+  "checks": "static only: GDScript syntax/indentation, res:// paths, member names (no Godot binary in the build environment)",
+  "changed": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "7eabd9ca1ebda91fa612644b1199f4a3dade83c5b8a24d4bfdbb9a4153751d09"
+    },
+    {
+      "path": "docs/LOCALIZATION_94.md",
+      "sha256": "f7e17057db63bc638980be851bce7341a520b7b6204e3743c8f74380b1c1f224"
+    },
+    {
+      "path": "localization/strings.csv",
+      "sha256": "2a25c45200c318a352ff6ee1f1b4c3bc28794b2147f73b2ca92e0ac48a7f8543"
+    },
+    {
+      "path": "scripts/blackjack_table.gd",
+      "sha256": "c3146d7b5af6031daee9721a46998b3eb9ad0c80b65928d2a17840c509cb56c9"
+    },
+    {
+      "path": "scripts/blackjack_ui.gd",
+      "sha256": "4db1964b328295a8db177bb2a1f0a0cf6ca75f9d7d0bbcbc6e1db323b2db5db9"
+    },
+    {
+      "path": "scripts/game.gd",
+      "sha256": "8af580b22a2b8b85b0488d3702bad3969d5f22468324245e40cea06a062ba464"
+    },
+    {
+      "path": "scripts/i18n_94.gd",
+      "sha256": "093e0159d519aae4b3ba77c36a95f59f27c23ae03da0e83798ae006930c09bb6"
+    },
+    {
+      "path": "scripts/npc_body_state.gd",
+      "sha256": "6547de704ec53f16a31761ba3c37ab5c0a7aa5dcc76e87f3300520241fa569e5"
+    },
+    {
+      "path": "scripts/npc_scale_89.gd",
+      "sha256": "8f4a55dd845a987fb3d3f9d4d9e5323a6bea625a5f03fd120b5a546dc947e9a6"
+    },
+    {
+      "path": "scripts/phone_ui.gd",
+      "sha256": "a8ae3c917d0efb889cc473401a0fafc6b91e8061a9e37c2ad4319fc7e2a4a5f2"
+    },
+    {
+      "path": "scripts/player.gd",
+      "sha256": "19db59c070a33579c77bf99f2ed324d39a75c864fe5fabc4b477744b43b87901"
+    },
+    {
+      "path": "scripts/player_visual_79.gd",
+      "sha256": "ae42e62561fe647278119b042a0098e31afbe25305d23b4292bbd1762b4c6b10"
+    },
+    {
+      "path": "scripts/police_station_73.gd",
+      "sha256": "2aed2df13e72581cd898c48419953a19bc481d9072706e6ace2417cb685f0e85"
+    },
+    {
+      "path": "scripts/rich_sector.gd",
+      "sha256": "da58b3d8a0ab2c294f60f8ce15fc3cdbb3e7abe928908bbe20eaea7f89586eaa"
+    },
+    {
+      "path": "tests/test_revision_12.gd",
+      "sha256": "0f3fc7e91f5c7194b6063432dc6fce688e29eb98ed7fe3bd1e4c5adad11305a4"
+    }
+  ],
+  "added": [
+    {
+      "path": "UPDATE_95_RU.md",
+      "sha256": "92f988f8142c1bced5b6781a1ac9beffc055f7880ee67a9af098a5884e4740b6"
+    },
+    {
+      "path": "assets/generated/police_body_pixel_95.png",
+      "sha256": "5bd9175fab63403abec93afaab0acceae435fe7c115830b4ed2d0cd697ec028a"
+    },
+    {
+      "path": "tests/test_v95_fixes.gd",
+      "sha256": "c1875a507a6e5dc770e9f1892d316248a2c4ccbcdd449c0a25da38ec1553ba45"
+    }
+  ],
+  "removed": []
+}
