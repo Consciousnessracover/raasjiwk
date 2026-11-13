@@ -1,0 +1,7 @@
+Built-in image generation; two reusable transparent sprite atlases, not a complete landscape. Source prompts:
+
+Forest parts: square transparent atlas; separate broad oak, dark green pine, irregular blue woodland pond with shoreline rocks/reeds, seamless dirt footpath. Crisp pixel-art RPG perspective; no characters, buildings, whole landscape, UI or text. Objects contained separately. Atlas mechanically split into individual alpha-preserving lossless WebP assets, with game-appropriate pixel sizes. Path rotated for horizontal Line2D tiling.
+
+Camp parts: transparent sprite atlas; abandoned wooden cabin with damaged mossy roof and dark south doorway; long-extinguished cold charcoal firepit without flame/smoke; horizontal mossy log suitable as seat with tiny dark beetles; compact metal flashlight pointing upper-right. Consistent pixel-art RPG perspective, no ground rectangle, no characters, no UI/text. Atlas mechanically split and saved as separate lossless WebP sprites. Same flashlight artwork used both in catalogue/inventory and at the player's wrist.
+
+Full generation prompts and originals are retained in the conversation. Original full-landscape PNG is not used by this project.
