@@ -1,0 +1,845 @@
+{
+  "base": "Snucky_98_Intersection_Fix_RU.zip",
+  "release": "Snucky_99",
+  "added": [
+    {
+      "path": "ASSET_OPTIMIZATION_99.json",
+      "sha256": "6debc34c307e555a469c9bbadcec63957f0d105a44931cc0bad7782d66e665e7"
+    },
+    {
+      "path": "CLEANUP_99.json",
+      "sha256": "6598af1e66963af7b273061acef937e52a0b8bf128a48b6e167f37857df48b1f"
+    },
+    {
+      "path": "QA_99_RU.md",
+      "sha256": "2cf08017aa45a4f8cbf0de80b6a67e2b3d43cc1dce0147132660ff236ce9ba93"
+    },
+    {
+      "path": "UPDATE_99_RU.md",
+      "sha256": "e03ddb5c1b0d487fe68e9f14d8252f723334e43b2eef25f6f0b101f391dd1048"
+    },
+    {
+      "path": "scripts/bin_inventory_ui.gd",
+      "sha256": "88e63c45b42dad2336913f24496fd0e03acce7d15d779a36d368798bec3d7cc5"
+    },
+    {
+      "path": "scripts/bin_inventory_ui.gd.uid",
+      "sha256": "3da15e7a614d1cdf04871c5aecfa7096e60b1bc380cf8db6b2b85dbeff9db716"
+    },
+    {
+      "path": "scripts/combat_knockback_99.gd",
+      "sha256": "10f3cac8d3fd107a9526a7e5ad1a229da40e585af12e00dc3655ceaa15533b30"
+    },
+    {
+      "path": "scripts/combat_knockback_99.gd.uid",
+      "sha256": "7f617d3d172251d7c4a4d2d706da8e92c0fd83a9f19b71ebe4f951b8d06ea3c4"
+    },
+    {
+      "path": "scripts/speech_tail_99.gd",
+      "sha256": "d3fe13e2deaaee35f958ca5c622caee1590d8eb319a0fa28220071c0ac7c6dac"
+    },
+    {
+      "path": "scripts/speech_tail_99.gd.uid",
+      "sha256": "c4046c51f10dc217e1b83a25f5e44fabb4b88fec9792d98d64c0e4d9081b3be7"
+    },
+    {
+      "path": "tests/SPEECH_MARKET_99_VERIFICATION.md",
+      "sha256": "61f682d872294026f5ee94ca4a8c7b1fa8c3f9f6c127bbe9173ab98b545313ec"
+    },
+    {
+      "path": "tests/test_assets_99.py",
+      "sha256": "1ce2816d9ac88e0dd5f4170e27e4d16440ad3f984cab6c8a35fd5bd0c111e905"
+    },
+    {
+      "path": "tests/test_bin_inventory_ui.gd",
+      "sha256": "f8845587fc61efda8ef5153edc05027513c3ebc2e8e2af79b6b283d1be0401ef"
+    },
+    {
+      "path": "tests/test_bin_service.gd",
+      "sha256": "89e6985e8c218d93757c41e5c0e73c1f5859634c292cdc87f3cf98992fae5630"
+    },
+    {
+      "path": "tests/test_combat_player_99.gd",
+      "sha256": "3d74c28a3df39ad9c9cda4ae4860b7aefc8692117d0f4852fc9d63cf71f31d76"
+    },
+    {
+      "path": "tests/test_speech_market_99.gd",
+      "sha256": "77b9e7ba4d15e94ccb94978d25a078260b9a29558de1baceff3ab5d3f9c66bbc"
+    },
+    {
+      "path": "tools/optimize_assets_99.py",
+      "sha256": "5cca35feb6a321315d418ac25913ab17904e332a636f317745a6bded669709df"
+    }
+  ],
+  "changed": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "6ee1c6790ef5f9e6fa2bf99a3357a33e1d0ec3e0ebaf12e6899d5b7c0f265d84"
+    },
+    {
+      "path": "assets/bank/tablet/account.webp",
+      "sha256": "a2035b8f9a4bcffa1ca66b78502341bf7c08726ee123fafefacc1a28962ec6cc"
+    },
+    {
+      "path": "assets/bank/tablet/deposit.webp",
+      "sha256": "a694546038a4b3b950cef193efc675dc9fe4a1b72f5ed936a83b1c9353185a66"
+    },
+    {
+      "path": "assets/bank/tablet/history.webp",
+      "sha256": "01e82643b7a1ce225e65652b0dc5f661cbb8887abe8778f0a67c0fc267e3ff34"
+    },
+    {
+      "path": "assets/bank/tablet/home.webp",
+      "sha256": "ab80be32390ca4122f7a22ed146065881087f2861811d05bae9bc951b3736454"
+    },
+    {
+      "path": "assets/bank/tablet/home2.webp",
+      "sha256": "5c493c0392b8b5ea855655c525bce6c64c2080be865f03abbaad1afd59db0546"
+    },
+    {
+      "path": "assets/bank/tablet/issue.webp",
+      "sha256": "025c896a644320f67ad388698cce1952c1b1c7d066049c4dd9635e65a403b268"
+    },
+    {
+      "path": "assets/bank/tablet/payments.webp",
+      "sha256": "2b7e50487b0b56944b3cfad7a9ca56c3b6e37034a8f8c6e636cabc044aac4d78"
+    },
+    {
+      "path": "assets/bank/tablet/savings.png",
+      "sha256": "ce177843e29447a8638de207f819b4954d2ea83b16f50f10a76d7569aad5717b"
+    },
+    {
+      "path": "assets/bank/tablet/toast.webp",
+      "sha256": "911e7f07b885f00ae3668974fbac695725bb878f4bfc255c81744cc20fa15f71"
+    },
+    {
+      "path": "assets/bank/tablet/withdraw.webp",
+      "sha256": "86d6e6f385a9b1a4f239a2fa2693fbe169c2d8f593845ccfb310f75266e0776e"
+    },
+    {
+      "path": "assets/characters/lpc_park/CREDITS.authors.translation",
+      "sha256": "008c938b94f35aabeca0f8a8bb1a0f98798fbc62579c6a797354be1f327b5810"
+    },
+    {
+      "path": "assets/characters/lpc_park/CREDITS.csv.import",
+      "sha256": "0cfa8b64db1e164dbf7e5adfc25e9fc3e209f07d2bd2db1a6a5102d6a8548682"
+    },
+    {
+      "path": "assets/characters/lpc_park/CREDITS.licenses.translation",
+      "sha256": "6216fd7699d58d351bf19af781f9ec3de76f6aabeda669d4ac7f4316c2ce79bf"
+    },
+    {
+      "path": "assets/characters/lpc_park/CREDITS.notes.translation",
+      "sha256": "24c772575b5fb06dda0d7cb0d3eb28967071e2bc94c84b841b64f29e6e40765c"
+    },
+    {
+      "path": "assets/characters/lpc_park/CREDITS.urls.translation",
+      "sha256": "4397d302c35afeb12ef7de023d04bbeab333c4f365da70b56473da0e21078404"
+    },
+    {
+      "path": "assets/city42/garbage_truck.png",
+      "sha256": "00170a5b2bd0e980a3f28628d55dfad1caca4790d0d584c8f92231f254d5395d"
+    },
+    {
+      "path": "assets/city42/garbage_truck_arm.png",
+      "sha256": "0faf3de944a23c07e3d8b79c3a314c7827bb3ea8497a8ad0e0f798d803660466"
+    },
+    {
+      "path": "assets/city42/police_station.png",
+      "sha256": "33a2e0a7f4aa96e6f5f7d08005cc68021f94be854069f47e2045e21399f8779c"
+    },
+    {
+      "path": "assets/fixes79/walk_down_0.png",
+      "sha256": "9731e9ff5c2621f9a1eff83a0dce3cbbb088158d3c2c66d6d9e619cc6d4299dc"
+    },
+    {
+      "path": "assets/fixes79/walk_down_1.png",
+      "sha256": "8af788fc6fd7d4213ec216e120380ae05f7019ad6939bc376237d0f1480bc9a8"
+    },
+    {
+      "path": "assets/fixes79/walk_down_2.png",
+      "sha256": "afaa9833c63157f0ae7fb40bf8a7e25c3e3b4f9f83e0ef5c05e32eedad14300e"
+    },
+    {
+      "path": "assets/fixes79/walk_left_0.png",
+      "sha256": "8ff4a84fb702f00920a51a8d32ed3f82ce14d577e2682ef17fdedbd03f17d639"
+    },
+    {
+      "path": "assets/fixes79/walk_left_1.png",
+      "sha256": "f4d30fa79991a306063f4cdff8e387882a89a2c3b12586c1370546053eeef546"
+    },
+    {
+      "path": "assets/fixes79/walk_left_2.png",
+      "sha256": "bdab219b6d7bf952cc1b646667e6c1d2ae0b3f1c8ec1734ab376738c81a7a8cf"
+    },
+    {
+      "path": "assets/fixes79/walk_up_0.png",
+      "sha256": "95d1e0e1af9f3ea1971281666ae5fec0c0cfbe1253fb1914ec4ed1e4ee010f41"
+    },
+    {
+      "path": "assets/fixes79/walk_up_1.png",
+      "sha256": "1e9d724c0076eb68438d8bb955a22178065b67e76e38af7497460ed41d167df2"
+    },
+    {
+      "path": "assets/fixes79/walk_up_2.png",
+      "sha256": "87954db24900a910e286974c21b39ac80692f183fbf9208b0bdec9b837fdaf2f"
+    },
+    {
+      "path": "assets/generated/contract_body_pixel.png",
+      "sha256": "4e0e1acb7b58d0ebb2bc44a90c3724ca467afbfb68edad4171aeee0dd3043989"
+    },
+    {
+      "path": "assets/generated/sign_hypermarket.webp",
+      "sha256": "b213f27fa30abc440ff0f030561ab7e0b5c9f6fda7072c625587c3e47b49019d"
+    },
+    {
+      "path": "assets/generated/sign_night_tech.webp",
+      "sha256": "78bad84a8024bb475dd09ac42f713bed112c211fe6999b94c6d3ecc3daca8d08"
+    },
+    {
+      "path": "assets/generated/v30/reference_props.png",
+      "sha256": "9f1d5bb2a7126f33b1f69b39e416c6f9f42ccbeb285e933b3704ebafc9137a99"
+    },
+    {
+      "path": "assets/generated/v32/village_shop.png",
+      "sha256": "e2758f11218a666ee092b2e8cc2cdb8e54cc3f8c498e78aa3a0d423e759718d0"
+    },
+    {
+      "path": "assets/generated/v60/road.webp",
+      "sha256": "c64f6d3ccd79ff0e1f786a538566da2fbfb3122fafbc0afe69d5d08ba9e196be"
+    },
+    {
+      "path": "assets/generated/v72/windshield_crack.png",
+      "sha256": "5ca795884bb53b48e3a447a4285f229c78ad34a528a31d11682d9f0bdff1d6e5"
+    },
+    {
+      "path": "assets/ghetto/extra_0_day.png",
+      "sha256": "2234c4c8f3abc13262a38816ccd61330d26cbc5fd698143013ca0997f4475c43"
+    },
+    {
+      "path": "assets/ghetto/extra_1_day.png",
+      "sha256": "268ebd30f42797c1a27fe2d525ac9345088366625c4c95d21502012767d802fe"
+    },
+    {
+      "path": "assets/ghetto/extra_2_day.png",
+      "sha256": "752bcab3d8123dfe4603e5b63ab37482eb0f2b679cb8fe9bffb9a182b73c9a20"
+    },
+    {
+      "path": "assets/ghetto/extra_3_day.png",
+      "sha256": "ea8dcaf7e9b7989a3983a4bc035d1b284eca4b38dfc59257428cd5851a162c2f"
+    },
+    {
+      "path": "assets/items/city_bin_85.png",
+      "sha256": "589f47fafc4c48dbd24b4976c0b433ad01477263957bb2d3306b1602eceab78f"
+    },
+    {
+      "path": "assets/items/garbage_bag.png",
+      "sha256": "b72c99c42db13d3545d3b31091254291b49307646f48fe63d330b7c7ce7d2979"
+    },
+    {
+      "path": "assets/player/player_down_left_1.png",
+      "sha256": "bf58114f56037da74971fe351447d1366ab6f874acf38cb979b28a3f73b99fb7"
+    },
+    {
+      "path": "assets/player/player_down_left_2.png",
+      "sha256": "a49ac61bd33e4c5e39d9e742f4ad32a3e0f92dcd777fe4f6ed4b05a088453c7a"
+    },
+    {
+      "path": "assets/player/player_down_left_3.png",
+      "sha256": "9c4780edf5697c46b2b24f6dc453609a8fe3863829e15336b001d5313fff91da"
+    },
+    {
+      "path": "assets/player/player_idle_down.png",
+      "sha256": "2a9699f6159fb2bf7ea46fbab55cbe001c551967963ebd97ba92ca2b34427221"
+    },
+    {
+      "path": "assets/player/player_idle_down_left.png",
+      "sha256": "0b279202d339424984ede4d9e2f7f8e29e6aa3bd71d834614efe2886c79709af"
+    },
+    {
+      "path": "assets/player/player_idle_left.png",
+      "sha256": "c511f271e1864117a66ff4ef7c42e681a0dc9dea33e49a3341a9983f2150253e"
+    },
+    {
+      "path": "assets/player/player_idle_up.png",
+      "sha256": "7adc166a461c7f0491f7bc379a918a0bcaba1cde86f1e5ea56b302114ed597ed"
+    },
+    {
+      "path": "assets/player/player_idle_up_left.png",
+      "sha256": "81cd275c33b467148bdc9220f51ce4d426c6e310b3fffa8572e9918b78135261"
+    },
+    {
+      "path": "assets/player/player_up_left_1.png",
+      "sha256": "c5a69427f05a7ac1290e889ec929e8bc5c99fd382c496f2d35650fa3b9a27adc"
+    },
+    {
+      "path": "assets/player/player_up_left_2.png",
+      "sha256": "fffda2ef0bee9882e5d4466b854e0c78c8789b6d7c050ce4ad58a0d812e0ee5e"
+    },
+    {
+      "path": "assets/player/player_up_left_3.png",
+      "sha256": "244c22e544de658c568557816b414867eec2ab47676ab8a4e2ef3ecdb79d56df"
+    },
+    {
+      "path": "assets/police73/station_counter_front.png",
+      "sha256": "3315c16ef9cbcdb79b497930bc0e3ad74249140c3f492323c6100fa49c1f6a54"
+    },
+    {
+      "path": "assets/police73/station_interior.png",
+      "sha256": "2187e2dc570972999bf2766e2d27b9a8a78656b355aece8cfe2fe1166d9b0d3a"
+    },
+    {
+      "path": "assets/police74/armored.png",
+      "sha256": "8c565a8d2ab28a1d85ab717744296bd400c74bdfcf16f04bc0daa854e53a5967"
+    },
+    {
+      "path": "assets/police74/carrier.png",
+      "sha256": "8266d543b234e1168af3dcb971e5e0b9ebb15fc7e51cbe8de2725d4d8326bc2b"
+    },
+    {
+      "path": "assets/police74/heavy_down_1.png",
+      "sha256": "cb4cfd448fc05ecd1855899bc6282d723095605047dce5e5de0e3f0bdb34a704"
+    },
+    {
+      "path": "assets/police74/heavy_down_2.png",
+      "sha256": "26f0808d96698914f0fe99e0b2afe4acf8f1a00a5abb49ea0266c21630168f08"
+    },
+    {
+      "path": "assets/police74/heavy_down_3.png",
+      "sha256": "c0c8d6678a6456b96f4272c2de2b1fc02cb30158876b7c0cddcf4bcd8be21c98"
+    },
+    {
+      "path": "assets/police74/heavy_left_1.png",
+      "sha256": "be3bd20b6e4f0fe5e1cec59fcd50c8b925898e949a25dd4a9f8e97d794138d9f"
+    },
+    {
+      "path": "assets/police74/heavy_left_2.png",
+      "sha256": "e2247844921e68ce59f9d4c12fb7da49f8eb9e7e9780f17a7b3c3c3dd381f7c4"
+    },
+    {
+      "path": "assets/police74/heavy_left_3.png",
+      "sha256": "f59dee2a8d5af78a9e06b88c985ebb304a4c497bb20ced46c25a3f517402680f"
+    },
+    {
+      "path": "assets/police74/heavy_right_1.png",
+      "sha256": "254f677530bbfee61e4819d8213b095103ac0d50961bb8b4b83a102245bf2733"
+    },
+    {
+      "path": "assets/police74/heavy_right_2.png",
+      "sha256": "12f877984e113d2183e0569c836dbc7fb0f6da3044107b6ee31564314d828232"
+    },
+    {
+      "path": "assets/police74/heavy_right_3.png",
+      "sha256": "ebb9cc43be61aaca14c520c26711adfdaba268b03ae9ee774685cb272c474207"
+    },
+    {
+      "path": "assets/police74/heavy_up_1.png",
+      "sha256": "cb2dff2f4504d8125b17ed3fe49eeb9c00af39b7301f49a100d8de80e1852234"
+    },
+    {
+      "path": "assets/police74/heavy_up_2.png",
+      "sha256": "45046b6836a7f4d0885dbc12bb738c574fed7f3e8db5db7ccf395eca3cfd59b9"
+    },
+    {
+      "path": "assets/police74/heavy_up_3.png",
+      "sha256": "4cd93f4512f03d751fb533e9e1e3a7035ff09bffdd306dd10a69121dcaa2c9cd"
+    },
+    {
+      "path": "assets/police74/rifle.png",
+      "sha256": "619dab4c5be3c50907499dc1f73a7307c681e49e94121f79367c87defe5be3e5"
+    },
+    {
+      "path": "assets/police74/riot_down_1.png",
+      "sha256": "7d8bd88e5300401a07e8a01484ef53a85b93d545aea0f6b932046fa88297c620"
+    },
+    {
+      "path": "assets/police74/riot_down_2.png",
+      "sha256": "1f200a41d10a713dea698855c7edc43e370a70c110f7f47f288e9911d8e86906"
+    },
+    {
+      "path": "assets/police74/riot_down_3.png",
+      "sha256": "19c1f0fba75c7ab21119e45868d5aa361838922ae3d80a3c2db5c310abf1822c"
+    },
+    {
+      "path": "assets/police74/riot_left_1.png",
+      "sha256": "b63c4f73dd5a5939a6bd2eaa6f71bb812914d59ead522eb2e70e40eec6ff83c2"
+    },
+    {
+      "path": "assets/police74/riot_left_2.png",
+      "sha256": "962c16afb838c576a919c983e8ee4251f1a17dd88df8032d1101b03c5a625da4"
+    },
+    {
+      "path": "assets/police74/riot_left_3.png",
+      "sha256": "05e5fd4708ddff2b5073645535523458c890fbb408adc2be6c8b2f0cbaca99c0"
+    },
+    {
+      "path": "assets/police74/riot_right_1.png",
+      "sha256": "e17dbbab7f6cf1ddb35d71dbbe83b7720d1e40ee2b6f1a04e56d719c8b823069"
+    },
+    {
+      "path": "assets/police74/riot_right_2.png",
+      "sha256": "be0dc152b756b9e0272bd6ab9dacd55588cb8ef42703ba170de39ce466714625"
+    },
+    {
+      "path": "assets/police74/riot_right_3.png",
+      "sha256": "284570eed91d14dcaf783b01aa15df0a10abdfa7ebb1c5aabdcac98d70429041"
+    },
+    {
+      "path": "assets/police74/riot_up_1.png",
+      "sha256": "47115175409a5425ad0bec0472d208eedb23f8fe0b6207a72f7c0e3675dba41e"
+    },
+    {
+      "path": "assets/police74/riot_up_2.png",
+      "sha256": "1b12c25cfae7796e2858321a660b1adcace3cd2a9d678d56369c641f7fb84082"
+    },
+    {
+      "path": "assets/police74/riot_up_3.png",
+      "sha256": "cf6a64cdabe104f3e2cc52f8cb55cd382f73acea390c6410fa70a67489e596aa"
+    },
+    {
+      "path": "assets/police74/tactical_down_1.png",
+      "sha256": "84dd8d79fae3a4565f0f67325adabed27841cdec7b4651eedc7cc52198952c72"
+    },
+    {
+      "path": "assets/police74/tactical_down_2.png",
+      "sha256": "95de5d007ab14730069160381a81a95cc71b8d472f8eaa5cf0c9be874e13ac95"
+    },
+    {
+      "path": "assets/police74/tactical_down_3.png",
+      "sha256": "db64ecb4f30c62f726e9dfb153b9f4ef77f228342d63d2bb9908620973ae7788"
+    },
+    {
+      "path": "assets/police74/tactical_left_1.png",
+      "sha256": "f3b76606e253654b4e39111944e536e22d94c76bbeea856c153f0b9d88c1fe41"
+    },
+    {
+      "path": "assets/police74/tactical_left_2.png",
+      "sha256": "fb18a3c95e30a3f46f5e7e06f7413bef82e53d6cc48ad8dea19d862c1d8a1d1e"
+    },
+    {
+      "path": "assets/police74/tactical_left_3.png",
+      "sha256": "e999a1bde71070f25154e259eaf27a5893a64c96039cba8ea271af5440524d06"
+    },
+    {
+      "path": "assets/police74/tactical_right_1.png",
+      "sha256": "ac84a6f23e79b07eb6e9224740046d1d23eade1d346061a5ae15c606d172af06"
+    },
+    {
+      "path": "assets/police74/tactical_right_2.png",
+      "sha256": "f26f76a3308ef9f1ec2b84aef28352929272fd2fc505d5bb29055ce067737836"
+    },
+    {
+      "path": "assets/police74/tactical_right_3.png",
+      "sha256": "badf8ba1356caca139f0690a4587b984c5fc35ddd754777aa93a981b03d5a10f"
+    },
+    {
+      "path": "assets/police74/tactical_up_1.png",
+      "sha256": "3b6689c22d8b987d0e80bf4878c4972ba2db9f9db0433caec60dfcf5640ec096"
+    },
+    {
+      "path": "assets/police74/tactical_up_2.png",
+      "sha256": "5f224592922c741dce286a7dc483ef46c67da780ef64ca63b7488ffdf11c3522"
+    },
+    {
+      "path": "assets/police74/tactical_up_3.png",
+      "sha256": "761db746227b8866acdc99b2a1742756a6bc9abea83730fccae27a1c6eb74b83"
+    },
+    {
+      "path": "assets/police76/heavy_idle_down_1.png",
+      "sha256": "45eae5c4af7473366a430efd8ee9881a6c11fb855f80fbb94bd738636120d41a"
+    },
+    {
+      "path": "assets/police76/heavy_idle_down_2.png",
+      "sha256": "f4a76717f14a68f0a41581f79918ec064a23b18d3eb1ff216fb38b58b0d09a1a"
+    },
+    {
+      "path": "assets/police76/heavy_idle_left_1.png",
+      "sha256": "2bd0dcc22a48713058034fb2d4d76233193481f15840cbc8b61b6f07e9406327"
+    },
+    {
+      "path": "assets/police76/heavy_idle_left_2.png",
+      "sha256": "47a5761bdc2c3862613a641c78b95398aa7c3893c19e60fc55ab89843a2ebfc4"
+    },
+    {
+      "path": "assets/police76/heavy_idle_right_1.png",
+      "sha256": "ab870fc4d1c1cf1e4176a7fd75cb65dfe2e6152b00d7b90f91ae4882eb7b9625"
+    },
+    {
+      "path": "assets/police76/heavy_idle_right_2.png",
+      "sha256": "313ebb91901a6fe290b808db92b980927822f0142d1ac16d8f32b6e531859175"
+    },
+    {
+      "path": "assets/police76/heavy_idle_up_1.png",
+      "sha256": "167674b8fc237102b07833ed7e113236904eea9a402acf3b25375841cfb34360"
+    },
+    {
+      "path": "assets/police76/heavy_idle_up_2.png",
+      "sha256": "66b922f293b375ec4e1b1e45845812ae5c27b5b7c7db11d3aacb6cd4593d05c9"
+    },
+    {
+      "path": "assets/police76/heavy_ready_down_1.png",
+      "sha256": "61ea681bed617e84f2fe42197871f1e1099f980118392322067048d305ed1d68"
+    },
+    {
+      "path": "assets/police76/heavy_ready_down_2.png",
+      "sha256": "9639d3289a80e22f61efc4161a1ff47290bb25a26a72f91c75ddf9f81ab59282"
+    },
+    {
+      "path": "assets/police76/heavy_ready_left_1.png",
+      "sha256": "34cbbd278e22ba1a227f1289eda5d3d889b8fdff7e0ca80cf5e4eb57a4c2b690"
+    },
+    {
+      "path": "assets/police76/heavy_ready_left_2.png",
+      "sha256": "6375f432dea6d452a21cf2952df64533a217c59920ff7b5522c7898e26339e0c"
+    },
+    {
+      "path": "assets/police76/heavy_ready_right_1.png",
+      "sha256": "86093d17fca90b4827403971be647153ac62214d8f132bf0465670e7cff7a6b7"
+    },
+    {
+      "path": "assets/police76/heavy_ready_right_2.png",
+      "sha256": "db13924e7a0a2f653e3709576fdcb008fb483f74eb73b02db095ea62d7ce7c4e"
+    },
+    {
+      "path": "assets/police76/heavy_ready_up_1.png",
+      "sha256": "c93a367bc8c67679dc228972981a52302c263f46ead47073cac7fa52aeeabdbc"
+    },
+    {
+      "path": "assets/police76/heavy_ready_up_2.png",
+      "sha256": "a416aadc6fc686b4b9816dcb4148c26e395f715dd10e5d8781b9f5667ceb3e5d"
+    },
+    {
+      "path": "assets/police76/riot_idle_down_1.png",
+      "sha256": "94cc14032f2951351792f6c8a73ccacd1074f5e376e943034e57d5af37c584d3"
+    },
+    {
+      "path": "assets/police76/riot_idle_down_2.png",
+      "sha256": "a64e986ca2658b2564a2a76774478f92fab548f3e95a21ef3bcbe4674162964b"
+    },
+    {
+      "path": "assets/police76/riot_idle_left_1.png",
+      "sha256": "63857556e1c5f06c6c0c8976f62bbbfef5d040db0c2c5357dc72fe16886b862e"
+    },
+    {
+      "path": "assets/police76/riot_idle_left_2.png",
+      "sha256": "2f4833915f60c085d3a04024760e1f081862d2eafee02cd2d1e0b86892a692ec"
+    },
+    {
+      "path": "assets/police76/riot_idle_right_1.png",
+      "sha256": "c17476945ecb0cb00a9398515bbc007ecf12a762f4dd72649b8a7776b254fde5"
+    },
+    {
+      "path": "assets/police76/riot_idle_right_2.png",
+      "sha256": "5b094bad95de5b5dae1dd9ab057412edf5b289de25783f5736f06a335e52bc31"
+    },
+    {
+      "path": "assets/police76/riot_idle_up_1.png",
+      "sha256": "40806ab063891539a8d7f4af66bb1f4660a793d1a49866ed456d7833c698cb38"
+    },
+    {
+      "path": "assets/police76/riot_idle_up_2.png",
+      "sha256": "a0b0c6e19b8db9e75743e6eab145bcae6b90a79eb0e54bc9920bfe22529fd301"
+    },
+    {
+      "path": "assets/police76/riot_ready_down_1.png",
+      "sha256": "44f3e29a43ae95414a7e6679421e9154f37b5569ab7201aae4377c38bb4f139d"
+    },
+    {
+      "path": "assets/police76/riot_ready_down_2.png",
+      "sha256": "45eac24efa09d1ae9c354074864c4912647c0bb4698afb639e4065a4ae44432b"
+    },
+    {
+      "path": "assets/police76/riot_ready_left_1.png",
+      "sha256": "3f4e1086547a85969c25d79c8d43499cf63d3c0afede1c2e0f0012f69cf878cb"
+    },
+    {
+      "path": "assets/police76/riot_ready_left_2.png",
+      "sha256": "c9d9cdb89680b35bf7e985da3d266fa711b1c76ade3caa486818cac4cdd7f8a4"
+    },
+    {
+      "path": "assets/police76/riot_ready_right_1.png",
+      "sha256": "d93f66a57ed4fb6815459becd1e10cfd345a07159050d0860a41a6f61ef254e4"
+    },
+    {
+      "path": "assets/police76/riot_ready_right_2.png",
+      "sha256": "9e21673d87d9d5e1ab20d179b78cc819bf50a890ba6639308d9a6d755e833869"
+    },
+    {
+      "path": "assets/police76/riot_ready_up_1.png",
+      "sha256": "e62c585cd9f0fa73ef34f93331fe254d173dbfb73732164c2c4dd6295f23ca0d"
+    },
+    {
+      "path": "assets/police76/riot_ready_up_2.png",
+      "sha256": "6c86f81a1c743df65050e660284013af50396b62861eff1dde85c5f1243e2a2a"
+    },
+    {
+      "path": "assets/police76/tactical_idle_down_1.png",
+      "sha256": "fb55cf8653e7d67703f6447b91e9f4585365eef7d2109c1d1c3ef5356f3cd4e0"
+    },
+    {
+      "path": "assets/police76/tactical_idle_down_2.png",
+      "sha256": "a58b0aef3edf4941774b53bdb9cba2fa3711df58fd534f841ccaaf7a8eb71ec3"
+    },
+    {
+      "path": "assets/police76/tactical_idle_left_1.png",
+      "sha256": "5cc4f9a754fbf24a7776c798d429b1ffad76525db8480bbabb6cf2a9a44d82af"
+    },
+    {
+      "path": "assets/police76/tactical_idle_left_2.png",
+      "sha256": "eb9b3373f694e57541e19abc4f9c799a4e37b3e4fdc2f04e73aaafdc395b98fc"
+    },
+    {
+      "path": "assets/police76/tactical_idle_right_1.png",
+      "sha256": "0b4dda597ba53f93e4d7e58e97d2ddfe168e544ce5153110b44c38ea35cef612"
+    },
+    {
+      "path": "assets/police76/tactical_idle_right_2.png",
+      "sha256": "2701a6d2e2e70ed486641737e6ff2774cf546608eb9c146be80a5f7cb53cf7f5"
+    },
+    {
+      "path": "assets/police76/tactical_idle_up_1.png",
+      "sha256": "cb9c84cb5a5afe47cf69284890270bb17560b3c0d459afabe8e6fccbea6513ae"
+    },
+    {
+      "path": "assets/police76/tactical_idle_up_2.png",
+      "sha256": "01591e9caf34c26a6615bbc4ea80ba721676d0e30a52ef875a840d62d6ef2fcc"
+    },
+    {
+      "path": "assets/police76/tactical_ready_down_1.png",
+      "sha256": "9a606089514faafb8e76688229b97cceda0c25fa0c20dc54a0409e1d4821da8b"
+    },
+    {
+      "path": "assets/police76/tactical_ready_down_2.png",
+      "sha256": "318c11db6331fa3696c90b173a6ba807d1c83d3d687e0666f980c223d203dbff"
+    },
+    {
+      "path": "assets/police76/tactical_ready_left_1.png",
+      "sha256": "534ffa85bc3011a429e9b4afbcfb940f2b04b44212fd9033a485020dff91651a"
+    },
+    {
+      "path": "assets/police76/tactical_ready_left_2.png",
+      "sha256": "82aa2627051790c7199dafda5864ef7feaf28dcfda2cd4522c538efa0afd0c9a"
+    },
+    {
+      "path": "assets/police76/tactical_ready_right_1.png",
+      "sha256": "e98f39ac86ac951789dcf40992129161182cac435e11d40b740aa073b9d56a1e"
+    },
+    {
+      "path": "assets/police76/tactical_ready_right_2.png",
+      "sha256": "9c566dc612c8ade1e0eb6987f99a14d8f1c978810d93d99d8061064e051521fa"
+    },
+    {
+      "path": "assets/police76/tactical_ready_up_1.png",
+      "sha256": "9faf3e73e5aba523d5767a63bd909a63c158870b434653f16ce3e442522614e3"
+    },
+    {
+      "path": "assets/police76/tactical_ready_up_2.png",
+      "sha256": "5da5bd88c08fc91a58957265faba12981aba9a3570565bf775902fbd5a04a779"
+    },
+    {
+      "path": "assets/vehicles/city_bus.png",
+      "sha256": "d4a05a02502911a3b8642a2e8a0ddd95396456abbeb24c67764ee1f25ebf0279"
+    },
+    {
+      "path": "assets/world/dealership_sign.webp",
+      "sha256": "3f824a40afd225cc9b2aa4533a4a0965446e36abdd5596ef814266ad95acb05f"
+    },
+    {
+      "path": "scripts/casino_security_guard.gd",
+      "sha256": "cb042ec8295ffd6989a7ca1973c599543e81722d61132c69a0a5fba869bc87e9"
+    },
+    {
+      "path": "scripts/city_bins_77.gd",
+      "sha256": "8be838d8d96011e28a00a553c099ac190370d4d2a7c335e9a49a7876aa048041"
+    },
+    {
+      "path": "scripts/city_npc.gd",
+      "sha256": "2cb66dbffa91abda1084eb76a158eafbfe75b7ee26959f0972a9fc89cc2a97e8"
+    },
+    {
+      "path": "scripts/combat_health_bar.gd",
+      "sha256": "9d2c49b6bd83961cfc5f448d2b4677382f3d6a0b75b311084480d97f8402d450"
+    },
+    {
+      "path": "scripts/garbage_service_82.gd",
+      "sha256": "30dc16503301be0c8eff82fed4ee605e29ffb170ccad26827136797178a6132a"
+    },
+    {
+      "path": "scripts/garbage_truck_82.gd",
+      "sha256": "cbb8b34351690d5b06c5608462658e5b43480120c02436b1f26a3ab1a186fa5f"
+    },
+    {
+      "path": "scripts/ghetto_medic.gd",
+      "sha256": "ba9668934ac1325a74a57cd50835fdd5805367ff6fe4eb14719189c64b4ecd75"
+    },
+    {
+      "path": "scripts/guard.gd",
+      "sha256": "f73c684c817c50306bc01e74a29817b6ee904ba2161a37e07feac2f11b6acf56"
+    },
+    {
+      "path": "scripts/market_chatter_89.gd",
+      "sha256": "b75f39093edaf03c1a9f4d9bff2cd3aed63f1c5b7b32a6e2fc091c6296f0d9d4"
+    },
+    {
+      "path": "scripts/market_people_88.gd",
+      "sha256": "9b25eabca9cfaa6c9e742fb66e61bcb563676dd10c03e8d045a01924d4410fc1"
+    },
+    {
+      "path": "scripts/nc_traffic_41.gd",
+      "sha256": "d25d8d3f62faae63e574b6cb93d7707c5258597fda69f4087785725421ef70c0"
+    },
+    {
+      "path": "scripts/player.gd",
+      "sha256": "a060dd27dc418e036c384d7939e473f7daafe754a1396a600cab0bbc2274d312"
+    },
+    {
+      "path": "scripts/player_visual_79.gd",
+      "sha256": "ed65cbd3b1f0e0573bed1339d8da28d7c86b99fb6425515da86f818aacd3e361"
+    },
+    {
+      "path": "scripts/street_combat.gd",
+      "sha256": "a567f87df7e554df6166920eb97de6d82a8bce772d884f405bd9c6749632edad"
+    },
+    {
+      "path": "scripts/traffic_car.gd",
+      "sha256": "d20349925348a1fa076309e09901ebc1c229dc7a95c008cc453b96625d23178b"
+    },
+    {
+      "path": "scripts/traffic_events.gd",
+      "sha256": "548e012ce0a89002d0b2c590d3fbf1b5ced8d689fe3db45b5b1dcc908a416dbd"
+    },
+    {
+      "path": "scripts/traffic_incidents_58.gd",
+      "sha256": "4aef7082f391b0471219706e3ef37fb90715203543b4b9518d668cd58661cb1c"
+    },
+    {
+      "path": "scripts/used_rects_64.gd",
+      "sha256": "b960cd9f7811a807fdfb4b1b6c2d38f995c39a62cc83e185314a6c33ffefa067"
+    },
+    {
+      "path": "tests/test_v95_fixes.gd",
+      "sha256": "36d004dcea14188d6dac876ad8e05ccfd17f41a5c57baa52099b8db41c0465b6"
+    },
+    {
+      "path": "tools/run_checks_97.py",
+      "sha256": "538f209256363bd41230978e1799bd9fd2a7d66a4718fee3b7694547e98a4131"
+    }
+  ],
+  "removed": [
+    "assets/ghetto/building_0.png",
+    "assets/ghetto/building_0.png.import",
+    "assets/ghetto/building_0_night.png",
+    "assets/ghetto/building_0_night.png.import",
+    "assets/ghetto/building_1.png",
+    "assets/ghetto/building_1.png.import",
+    "assets/ghetto/building_1_night.png",
+    "assets/ghetto/building_1_night.png.import",
+    "assets/ghetto/building_2.png",
+    "assets/ghetto/building_2.png.import",
+    "assets/ghetto/building_2_night.png",
+    "assets/ghetto/building_2_night.png.import",
+    "assets/ghetto/building_3.png",
+    "assets/ghetto/building_3.png.import",
+    "assets/ghetto/building_3_night.png",
+    "assets/ghetto/building_3_night.png.import",
+    "assets/ghetto/building_4.png",
+    "assets/ghetto/building_4.png.import",
+    "assets/ghetto/building_4_night.png",
+    "assets/ghetto/building_4_night.png.import",
+    "assets/ghetto/building_5.png",
+    "assets/ghetto/building_5.png.import",
+    "assets/ghetto/building_5_night.png",
+    "assets/ghetto/building_5_night.png.import",
+    "assets/ghetto/building_6.png",
+    "assets/ghetto/building_6.png.import",
+    "assets/ghetto/building_6_night.png",
+    "assets/ghetto/building_6_night.png.import",
+    "assets/ghetto/building_7.png",
+    "assets/ghetto/building_7.png.import",
+    "assets/ghetto/building_7_day.png",
+    "assets/ghetto/building_7_day.png.import",
+    "assets/ghetto/building_7_night.png",
+    "assets/ghetto/building_7_night.png.import",
+    "assets/ghetto/extra_0.png",
+    "assets/ghetto/extra_0.png.import",
+    "assets/ghetto/extra_1.png",
+    "assets/ghetto/extra_1.png.import",
+    "assets/ghetto/extra_2.png",
+    "assets/ghetto/extra_2.png.import",
+    "assets/ghetto/extra_3.png",
+    "assets/ghetto/extra_3.png.import",
+    "assets/ghetto/wanted_levels.webp",
+    "assets/ghetto/wanted_levels.webp.import",
+    "assets/ghetto/workshop_diagnostics.png",
+    "assets/ghetto/workshop_diagnostics.png.import",
+    "assets/ghetto/workshop_paint.png",
+    "assets/ghetto/workshop_paint.png.import",
+    "assets/ghetto/workshop_tuning.png",
+    "assets/ghetto/workshop_tuning.png.import",
+    "assets/player/player_right_1.png",
+    "assets/player/player_right_1.png.import",
+    "tests/qa34/forest_night.log",
+    "tests/qa34/inventory_trade.log",
+    "tests/qa34/mask_equipment.log",
+    "tests/qa34/patrol_drive.log",
+    "tests/qa35/editor_import.log",
+    "tests/qa35/environment.log",
+    "tests/qa35/forest_bike_mount.log",
+    "tests/qa35/forest_night.log",
+    "tests/qa35/forest_shop.log",
+    "tests/qa35/notifications_phone.log",
+    "tests/qa35/pedestrian_vehicle.log",
+    "tests/qa35/render.log",
+    "tests/qa35/traffic_incidents.log",
+    "tests/qa35/vehicle_contact.log",
+    "tests/qa35/vehicle_delivery.log",
+    "tests/qa36/editor_import.log",
+    "tests/qa36/environment.log",
+    "tests/qa36/forest_bike_mount.log",
+    "tests/qa36/forest_night.log",
+    "tests/qa36/known_medical_baseline35.log",
+    "tests/qa36/phone_notifications.log",
+    "tests/qa36/render.log",
+    "tests/qa36/traffic_jams.log",
+    "tests/qa36/van_notification.log",
+    "tests/qa36/vehicle_contact.log",
+    "tests/qa36/vehicle_delivery.log",
+    "tests/qa36/world_annotations.log",
+    "tests/qa37/feedback_coverage.log",
+    "tests/qa37/flashlight_camera.log",
+    "tests/qa37/forest_shop.log",
+    "tests/qa37/mask_equipment.log",
+    "tests/qa37/notifications_dialogues.log",
+    "tests/qa37/shop_notification.log",
+    "tests/qa37/steered_overtake.log",
+    "tests/qa37/traffic_jams.log",
+    "tests/qa37/van_notification.log",
+    "tests/qa37/vehicle_contact.log",
+    "tests/qa97/export-runtime.log",
+    "tests/qa97/hulls.log",
+    "tests/qa97/import-release.log",
+    "tests/qa97/incident-save.log",
+    "tests/qa97/incidents.log",
+    "tests/qa97/language.log",
+    "tests/qa97/market.log",
+    "tests/qa97/scenes.log",
+    "tests/qa97/traffic-flow.log",
+    "tests/qa97/v95.log",
+    "tests/qa97/v96.log",
+    "tests/qa98/adjacent.log",
+    "tests/qa98/corner.log",
+    "tests/qa98/flow.log",
+    "tests/qa98/hulls.log",
+    "tests/qa98/language.log",
+    "tests/qa98/safety.log",
+    "tests/qa98/scenes.log",
+    "tests/qa98/signals.log",
+    "tests/qa98/unit.log"
+  ],
+  "qa": {
+    "godot": "4.7.2",
+    "release_suites_passed": 16,
+    "asset_checks": 1923,
+    "android_device_tested": false
+  }
+}
