@@ -1,0 +1,517 @@
+{
+  "engine": "4.6.3.stable.official.7d41c59c4",
+  "save_version": 94,
+  "final_suite_coverage": [
+    {
+      "test": "test_cargo_bays_104.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_cargo_ui_104.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Final UI run: 18 checks including native touch and Android Back ownership"
+    },
+    {
+      "test": "test_cargo_reload_104.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run and post-change acceptance rerun"
+    },
+    {
+      "test": "test_cargo_104.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Final model run: 207 checks including separate sedan manifest"
+    },
+    {
+      "test": "test_cargo_events_104.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run and post-change acceptance rerun"
+    },
+    {
+      "test": "test_save_store_104.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run and post-change acceptance rerun"
+    },
+    {
+      "test": "test_localization_97.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_scenes_combat_97.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_market_78.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_traffic_hulls_69.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_v96_regressions.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_v95_fixes.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_local_incidents_70.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_incident_save_70.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_traffic_flow_v41.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_combat_player_99.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_speech_market_99.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_market_life_89.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_visuals_79.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_bins_77.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_bin_inventory_ui.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_bin_service.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_bin_fireflies_991.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_nc_junction_100.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_nc_flow_100.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Two clean reruns after coroutine teardown fix; functional assertions unchanged"
+    },
+    {
+      "test": "test_nc_overlap_100.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Two clean reruns after coroutine teardown fix; functional assertions unchanged"
+    },
+    {
+      "test": "test_traffic_safety_68.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_traffic_spatial_68.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_traffic_adjacent_live_69.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_traffic_lifecycle_68.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_nc_maneuvers_101.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_nc_turns_101.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_traffic_62.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_traffic_scene_63.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_cleanup_v86.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_service_streaming_102.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    },
+    {
+      "test": "test_nc_wake_reservation_102.gd",
+      "passed": true,
+      "exit_code": 0,
+      "verification": "Release run"
+    }
+  ],
+  "initial_release_run": [
+    {
+      "test": "test_cargo_bays_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cargo_ui_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cargo_reload_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cargo_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cargo_events_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_save_store_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_localization_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_scenes_combat_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_78.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_hulls_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v96_regressions.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v95_fixes.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_local_incidents_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_incident_save_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_flow_v41.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_combat_player_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_speech_market_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_life_89.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_visuals_79.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bins_77.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_inventory_ui.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_service.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_fireflies_991.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_junction_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_flow_100.gd",
+      "passed": false,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_overlap_100.gd",
+      "passed": false,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_safety_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_spatial_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_adjacent_live_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_lifecycle_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_maneuvers_101.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_turns_101.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_62.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_scene_63.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cleanup_v86.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_service_streaming_102.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_wake_reservation_102.gd",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "traffic_teardown_rechecks": [
+    {
+      "test": "test_nc_flow_100.gd",
+      "run": 1,
+      "passed": true
+    },
+    {
+      "test": "test_nc_flow_100.gd",
+      "run": 2,
+      "passed": true
+    },
+    {
+      "test": "test_nc_overlap_100.gd",
+      "run": 1,
+      "passed": true
+    },
+    {
+      "test": "test_nc_overlap_100.gd",
+      "run": 2,
+      "passed": true
+    }
+  ],
+  "post_change_acceptance": [
+    {
+      "test": "test_cargo_ui_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cargo_reload_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_cargo_events_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_save_store_104.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_contract_gps.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_trunk_and_lights.gd",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "extra_input_and_inventory": [
+    {
+      "test": "test_controls_touch.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_controls_mouse.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_controls_mixed.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_inventory_grid.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_trunk_and_lights.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_contract_gps.gd",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "cargo_checks": 207,
+  "cargo_ui_checks": 18,
+  "physical_bays_clear": 8,
+  "gui_check": {
+    "actual_scene": true,
+    "ru_en_switch": true,
+    "accept_button_loading_unloading_settlement": true,
+    "delivery_movement": "Accelerated by preview teleport; not a manual drive along every route"
+  },
+  "android": {
+    "preset_added": true,
+    "apk_created": false,
+    "on_device_tested": false,
+    "export_blocker": "Android SDK, Java SDK and matching export templates are absent"
+  },
+  "godot_4_7_2_tested": false
+}
