@@ -1,0 +1,551 @@
+{
+  "removed_count": 109,
+  "removed_bytes": 5773482,
+  "files": [
+    {
+      "path": "assets/ghetto/building_0.png",
+      "bytes": 135917,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_0.png.import",
+      "bytes": 948,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_0_night.png",
+      "bytes": 125020,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_0_night.png.import",
+      "bytes": 966,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_1.png",
+      "bytes": 148252,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_1.png.import",
+      "bytes": 948,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_1_night.png",
+      "bytes": 128104,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_1_night.png.import",
+      "bytes": 966,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_2.png",
+      "bytes": 134471,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_2.png.import",
+      "bytes": 948,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_2_night.png",
+      "bytes": 128750,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_2_night.png.import",
+      "bytes": 966,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_3.png",
+      "bytes": 156662,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_3.png.import",
+      "bytes": 948,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_3_night.png",
+      "bytes": 133753,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_3_night.png.import",
+      "bytes": 966,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_4.png",
+      "bytes": 149455,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_4.png.import",
+      "bytes": 948,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_4_night.png",
+      "bytes": 133926,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_4_night.png.import",
+      "bytes": 966,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_5.png",
+      "bytes": 146657,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_5.png.import",
+      "bytes": 948,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_5_night.png",
+      "bytes": 123006,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_5_night.png.import",
+      "bytes": 966,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_6.png",
+      "bytes": 149615,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_6.png.import",
+      "bytes": 948,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_6_night.png",
+      "bytes": 136494,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_6_night.png.import",
+      "bytes": 965,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_7.png",
+      "bytes": 137409,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_7.png.import",
+      "bytes": 947,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_7_day.png",
+      "bytes": 140357,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_7_day.png.import",
+      "bytes": 960,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_7_night.png",
+      "bytes": 123982,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/building_7_night.png.import",
+      "bytes": 966,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_0.png",
+      "bytes": 490483,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_0.png.import",
+      "bytes": 1169,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_1.png",
+      "bytes": 478150,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_1.png.import",
+      "bytes": 1170,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_2.png",
+      "bytes": 502366,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_2.png.import",
+      "bytes": 1170,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_3.png",
+      "bytes": 386645,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/extra_3.png.import",
+      "bytes": 1170,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/wanted_levels.webp",
+      "bytes": 43004,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/wanted_levels.webp.import",
+      "bytes": 959,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/workshop_diagnostics.png",
+      "bytes": 432063,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/workshop_diagnostics.png.import",
+      "bytes": 978,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/workshop_paint.png",
+      "bytes": 423449,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/workshop_paint.png.import",
+      "bytes": 960,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/workshop_tuning.png",
+      "bytes": 435958,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/ghetto/workshop_tuning.png.import",
+      "bytes": 963,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/player/player_right_1.png",
+      "bytes": 31941,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "assets/player/player_right_1.png.import",
+      "bytes": 960,
+      "reason": "Replaced legacy art; runtime static and dynamic loaders reviewed"
+    },
+    {
+      "path": "tests/qa36/editor_import.log",
+      "bytes": 1289,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/environment.log",
+      "bytes": 8480,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/forest_bike_mount.log",
+      "bytes": 3020,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/forest_night.log",
+      "bytes": 3603,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/known_medical_baseline35.log",
+      "bytes": 3462,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/phone_notifications.log",
+      "bytes": 259,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/render.log",
+      "bytes": 2607,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/traffic_jams.log",
+      "bytes": 7225,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/van_notification.log",
+      "bytes": 5047,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/vehicle_contact.log",
+      "bytes": 2686,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/vehicle_delivery.log",
+      "bytes": 8806,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa36/world_annotations.log",
+      "bytes": 4046,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/feedback_coverage.log",
+      "bytes": 115,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/flashlight_camera.log",
+      "bytes": 6460,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/forest_shop.log",
+      "bytes": 3601,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/mask_equipment.log",
+      "bytes": 237,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/notifications_dialogues.log",
+      "bytes": 10357,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/shop_notification.log",
+      "bytes": 2816,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/steered_overtake.log",
+      "bytes": 5888,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/traffic_jams.log",
+      "bytes": 7268,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/van_notification.log",
+      "bytes": 5047,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa37/vehicle_contact.log",
+      "bytes": 2686,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa34/forest_night.log",
+      "bytes": 3347,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa34/inventory_trade.log",
+      "bytes": 236,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa34/mask_equipment.log",
+      "bytes": 237,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa34/patrol_drive.log",
+      "bytes": 2395,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/export-runtime.log",
+      "bytes": 157,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/hulls.log",
+      "bytes": 166,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/import-release.log",
+      "bytes": 741,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/incident-save.log",
+      "bytes": 176,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/incidents.log",
+      "bytes": 1034,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/language.log",
+      "bytes": 112,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/market.log",
+      "bytes": 11411,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/scenes.log",
+      "bytes": 14769,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/traffic-flow.log",
+      "bytes": 2617,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/v95.log",
+      "bytes": 82,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa97/v96.log",
+      "bytes": 91,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/editor_import.log",
+      "bytes": 1476,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/environment.log",
+      "bytes": 8480,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/forest_bike_mount.log",
+      "bytes": 3020,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/forest_night.log",
+      "bytes": 3347,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/forest_shop.log",
+      "bytes": 3601,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/notifications_phone.log",
+      "bytes": 259,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/pedestrian_vehicle.log",
+      "bytes": 2537,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/render.log",
+      "bytes": 4815,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/traffic_incidents.log",
+      "bytes": 2332,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/vehicle_contact.log",
+      "bytes": 2686,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa35/vehicle_delivery.log",
+      "bytes": 8568,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/adjacent.log",
+      "bytes": 129,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/corner.log",
+      "bytes": 2866,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/flow.log",
+      "bytes": 2617,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/hulls.log",
+      "bytes": 166,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/language.log",
+      "bytes": 112,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/safety.log",
+      "bytes": 249,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/scenes.log",
+      "bytes": 11763,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/signals.log",
+      "bytes": 113,
+      "reason": "Historical generated QA log, not runtime content"
+    },
+    {
+      "path": "tests/qa98/unit.log",
+      "bytes": 112,
+      "reason": "Historical generated QA log, not runtime content"
+    }
+  ]
+}
