@@ -1,0 +1,182 @@
+[
+  {
+    "path": "QA_104_RESULTS.json",
+    "status": "new",
+    "sha256": "faa346e0e4fe0a0fdf4587f45078b785940e43be21d80dc7bb015fd5aaf16d2f"
+  },
+  {
+    "path": "QA_104_RU.txt",
+    "status": "new",
+    "sha256": "92a2006b4b3b3d37bcbf4041dc276c1b892025599b275e66b4a4095473a56219"
+  },
+  {
+    "path": "README_104_RU.txt",
+    "status": "new",
+    "sha256": "35faf4674958efc4460c82a2bf7f3b9f4c9d44f1a32f1574dc17459050444d1e"
+  },
+  {
+    "path": "export_presets.cfg",
+    "status": "new",
+    "sha256": "bba0d1e3a50098d7c397651f5797f6de1f2dbd6f0a47e5e968240da9e04a32ad"
+  },
+  {
+    "path": "localization/strings.csv",
+    "status": "modified",
+    "sha256": "ac9bb7a867e4a5206c45db458713430db46686c5b96794550af361cad78c43c7"
+  },
+  {
+    "path": "scripts/cargo/cargo_catalog.gd",
+    "status": "new",
+    "sha256": "892a75a4daac18fc06cd6023240ec423a2a63296441b399afb04dd5bc78b9d2f"
+  },
+  {
+    "path": "scripts/cargo/cargo_catalog.gd.uid",
+    "status": "new",
+    "sha256": "2762e9e25bef7f0392b9f52c30364829a6a450b358de1608a37beaef5b55fe5d"
+  },
+  {
+    "path": "scripts/cargo/cargo_panel.gd",
+    "status": "new",
+    "sha256": "e93f88c5849ed9ef4bb4bf8214d0252becce5d4c43e01f209bfae4181e4c0440"
+  },
+  {
+    "path": "scripts/cargo/cargo_panel.gd.uid",
+    "status": "new",
+    "sha256": "9e4454f269e13d6776a28be762b9db8bfd080beb751919e85ef24bf3edae2edb"
+  },
+  {
+    "path": "scripts/cargo/cargo_touch.gd",
+    "status": "new",
+    "sha256": "b7a1a08fc6aa21de0e774dfe6c499f6bd4d7f81a69725de9850e613254d61b75"
+  },
+  {
+    "path": "scripts/cargo/cargo_touch.gd.uid",
+    "status": "new",
+    "sha256": "2b98b304c9a2340caf4e235c33a4c678ec57d6d6bca2833f5cec8a49142bc476"
+  },
+  {
+    "path": "scripts/cargo/cargo_world.gd",
+    "status": "new",
+    "sha256": "8d89360c2bafc1dd8dc84e71c8c0c5e3b72f436a905a11137adf614552f50e16"
+  },
+  {
+    "path": "scripts/cargo/cargo_world.gd.uid",
+    "status": "new",
+    "sha256": "47ca656d6f97f958b63418e989fa9eed0b64f415cca72eb61b7c64c2cdc5f93c"
+  },
+  {
+    "path": "scripts/cargo_jobs_103.gd",
+    "status": "modified",
+    "sha256": "daf1a358a72b5bf612d9ed9bba0379549c2d480e88190c74abf1d6f7352ff8e9"
+  },
+  {
+    "path": "scripts/expansion_v24.gd",
+    "status": "modified",
+    "sha256": "3fbe9f348cfb30b06813ba74a1da9e6c1dedc58b2b3a9e2073f95c2e417a076b"
+  },
+  {
+    "path": "scripts/game.gd",
+    "status": "modified",
+    "sha256": "2d9b3c2ba6a738d71fa58bc33e39dfa2934e673bab2addd40fd297c26c08d937"
+  },
+  {
+    "path": "scripts/gps_waypoints.gd",
+    "status": "modified",
+    "sha256": "289ad58249eaaa5ea7bc54b7c2169ec2232143f7dbfb50a12dc2a9012105af3b"
+  },
+  {
+    "path": "scripts/navigation_52.gd",
+    "status": "modified",
+    "sha256": "7e7862a61a82ddac57d259a6a36f95adcb39a9cd75cde227b8377b334c45b275"
+  },
+  {
+    "path": "scripts/outskirts_minimap.gd",
+    "status": "modified",
+    "sha256": "5cabec4b6a075b8c6daabf5c801737ee4498d01899cf9ecc8715a1050ffec712"
+  },
+  {
+    "path": "scripts/police_custody_73.gd",
+    "status": "modified",
+    "sha256": "2fe0c1ae439afb3222d921ef138bb1c35a9176f7b8ab33fa8ad300d962ab01fa"
+  },
+  {
+    "path": "scripts/save_store.gd",
+    "status": "new",
+    "sha256": "213ad185478cb6217c92168fcb135c42c840baa311132c46f43d00a7b59d6166"
+  },
+  {
+    "path": "scripts/save_store.gd.uid",
+    "status": "new",
+    "sha256": "e79efdbe32ca0658a1e23cafcdabd882f56062f0c096a674a4b1b22fde0f46b0"
+  },
+  {
+    "path": "scripts/sleep_menu.gd",
+    "status": "modified",
+    "sha256": "6f0edb314dc48f6ca7c48ef565d2d76f3afc65cea361073d3fdd91efdff6d353"
+  },
+  {
+    "path": "scripts/vehicle_visual.gd",
+    "status": "modified",
+    "sha256": "56eaa904a4cfa475b178f6583aa995ef1455910e56adf79a5c3ff85f9027b565"
+  },
+  {
+    "path": "tests/cargo_103_probe.gd",
+    "status": "modified",
+    "sha256": "1876161ea861f6380298de6c9beafd41e04d1947ec5b39993def9f61955c390b"
+  },
+  {
+    "path": "tests/cargo_translation_keys.json",
+    "status": "new",
+    "sha256": "2daa57ad468169479e93aeb1260c58cca60d3783a03ec61cac8c02af0bad1ea6"
+  },
+  {
+    "path": "tests/preview_cargo_104.gd",
+    "status": "new",
+    "sha256": "22aa73b30010d8797d9d7f037de6914302c401d61b59cd880af7b9f5274c2b8d"
+  },
+  {
+    "path": "tests/test_cargo_104.gd",
+    "status": "new",
+    "sha256": "2b9f483505ea33ee81e3ccc4ade47d3564435351a462802adc25d2c26daadf57"
+  },
+  {
+    "path": "tests/test_cargo_bays_104.gd",
+    "status": "new",
+    "sha256": "c49c8f52c21b7a0ff3f783302546f747f0654ad6414764b8e8ef2ec8b79a94ea"
+  },
+  {
+    "path": "tests/test_cargo_events_104.gd",
+    "status": "new",
+    "sha256": "e7f0fc6e6657ebc213110ad6f8240ae392ca4ab60fe343d9cf48c7e0896ddc10"
+  },
+  {
+    "path": "tests/test_cargo_reload_104.gd",
+    "status": "new",
+    "sha256": "b48a122848f88d794f4284961c3b6122d0d24d44f0a8e3f8acaa7b97b0c4a252"
+  },
+  {
+    "path": "tests/test_cargo_ui_104.gd",
+    "status": "new",
+    "sha256": "2ea53e422eda0db109f37a5132416725814a88d46c592463ed8ef381582d102c"
+  },
+  {
+    "path": "tests/test_nc_flow_100.gd",
+    "status": "modified",
+    "sha256": "ee74e599e6cbe176d067eef54b5d9c21390461e7ea2d16f838c5efecb46bcb5d"
+  },
+  {
+    "path": "tests/test_nc_overlap_100.gd",
+    "status": "modified",
+    "sha256": "a693efe164cf1b9cb40c9788fef5dc0d815b556d08d161cc3cc0e87d16c1a4b4"
+  },
+  {
+    "path": "tests/test_save_store_104.gd",
+    "status": "new",
+    "sha256": "bc7e9382c412c4c3fea414388ee4149a5404de087ca57c12d6306026f133f064"
+  },
+  {
+    "path": "tools/run_checks_97.py",
+    "status": "modified",
+    "sha256": "70b6c67df635b0bae47c91a439e3457c8c135a0b492a9ecdc9e4706beb31ed31"
+  }
+]
