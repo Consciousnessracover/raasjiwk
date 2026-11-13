@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="180" viewBox="0 0 500 180">
+  <rect x="68" y="32" width="364" height="98" rx="6" fill="#30271d" opacity=".38"/>
+  <path d="M80 24h340v100H80z" fill="#704629" stroke="#382b1d" stroke-width="10"/>
+  <path d="M90 42h320M90 62h320M90 82h320M90 102h320" stroke="#956239" stroke-width="5" opacity=".8"/>
+  <path d="M105 124v42M395 124v42" stroke="#49331f" stroke-width="15"/>
+  <path d="M117 124v42M407 124v42" stroke="#79552d" stroke-width="5"/>
+  <text x="250" y="67" text-anchor="middle" fill="#f0d99b" font-family="sans-serif" font-size="27" font-weight="700">ЧАСТНЫЙ</text>
+  <text x="250" y="103" text-anchor="middle" fill="#fff0c7" font-family="sans-serif" font-size="27" font-weight="700">СЕКТОР »»</text>
+</svg>

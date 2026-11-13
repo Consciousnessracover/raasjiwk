@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dnhvdj5rrgupe"
+
+[deps]
+
+files=["res://assets/characters/lpc_park/CREDITS.notes.translation", "res://assets/characters/lpc_park/CREDITS.authors.translation", "res://assets/characters/lpc_park/CREDITS.licenses.translation", "res://assets/characters/lpc_park/CREDITS.urls.translation"]
+
+source_file="res://assets/characters/lpc_park/CREDITS.csv"
+dest_files=["res://assets/characters/lpc_park/CREDITS.notes.translation", "res://assets/characters/lpc_park/CREDITS.authors.translation", "res://assets/characters/lpc_park/CREDITS.licenses.translation", "res://assets/characters/lpc_park/CREDITS.urls.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
