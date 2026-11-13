@@ -1,0 +1,153 @@
+{
+  "engine": "Godot 4.7.2 Linux headless",
+  "release_suites": [
+    {
+      "test": "test_localization_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_scenes_combat_97.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_78.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_hulls_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v96_regressions.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_v95_fixes.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_local_incidents_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_incident_save_70.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_flow_v41.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_combat_player_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_speech_market_99.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_market_life_89.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_visuals_79.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bins_77.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_inventory_ui.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_service.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_bin_fireflies_991.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_junction_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_flow_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_nc_overlap_100.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_safety_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_spatial_68.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_adjacent_live_69.gd",
+      "passed": true,
+      "exit_code": 0
+    },
+    {
+      "test": "test_traffic_lifecycle_68.gd",
+      "passed": true,
+      "exit_code": 0
+    }
+  ],
+  "focused_regressions": {
+    "junction_checks": "15/15",
+    "city_flow_and_retarget": "13/13",
+    "overlap_bounded_steps": 273
+  },
+  "live_run": {
+    "zones": [
+      [
+        14900,
+        1545
+      ],
+      [
+        12100,
+        1545
+      ],
+      [
+        17250,
+        -850
+      ]
+    ],
+    "seconds_per_zone": 60,
+    "sample_frames": 900,
+    "active_nc_pair_penetrations_over_0_1px": 0,
+    "max_observed_still_seconds": 16.4,
+    "moving_samples": 723
+  },
+  "asset_checks": 1927,
+  "android_tested": false
+}

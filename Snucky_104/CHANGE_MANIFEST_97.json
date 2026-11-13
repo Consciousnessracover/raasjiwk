@@ -1,0 +1,477 @@
+{
+  "base": "Snucky_96",
+  "changes": [
+    {
+      "path": "CHANGELOG.md",
+      "status": "modified",
+      "before_sha256": "18aa4f4873f3b2a591a2951606c9f32e45a1939ca279bd74ab77d2b06e46d251",
+      "sha256": "9b578f3644d3f66e63f5cf02b0be67a0e7e2e8e93cae457d43ac069cd6331ef6"
+    },
+    {
+      "path": "README_RU.md",
+      "status": "modified",
+      "before_sha256": "40f1382b55f134b42cf93a3a609d4be06592ad815402f2f59ef28e388621b554",
+      "sha256": "3ac8a2e47c7e678ef26485ff58a3731b5b2e538981a44584b9a44e0c1a0f9286"
+    },
+    {
+      "path": "UPDATE_96_RU.md",
+      "status": "modified",
+      "before_sha256": "f23c85c3c9a1da166a9e4445dc88a7bfc1a2899f0a6f957d24d5b26a18d14a79",
+      "sha256": "955a242d1695a0f14a66bf1830bbae7424da17722613b2d47fa042d72770ec5a"
+    },
+    {
+      "path": "UPDATE_97_RU.md",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "118a4a8963944e51529a2916525de1be8da8379e65c51e25fbab20b7656e26b5"
+    },
+    {
+      "path": "addons/localization_export_97/plugin.cfg",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "0c6873d409f81bf961253b69d0e6d54a5afbc572f58172f4fa1527bc62f35cfc"
+    },
+    {
+      "path": "addons/localization_export_97/plugin.gd",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "3bd8953fc15e8799c928a4f9edbfb5c4a190aa51895c3c999d11a6fd55cc1af5"
+    },
+    {
+      "path": "addons/localization_export_97/plugin.gd.uid",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "2973e7f9cb73733be68dca7e84eb7712cabcbf3b50ed6b019a946f7e86a1621f"
+    },
+    {
+      "path": "addons/localization_export_97/runtime_catalog_export.gd",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "6db8b46ad55cc3aef56eb8995f7f0f201c385db29e24e93c8a035cd3fcd024b1"
+    },
+    {
+      "path": "addons/localization_export_97/runtime_catalog_export.gd.uid",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "07ac94ed4fdc729665b846b9f375ab63f696218c709a8c26e1f1c3ce6abddb9f"
+    },
+    {
+      "path": "assets/generated/contract_body_pixel.png",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "90758cc9be4c5518c780a20f6ecc1561a397ca0c8f8c2eba2ab7077493d16968"
+    },
+    {
+      "path": "assets/generated/contract_body_pixel.png.import",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "8b84e303be8ea16d42e328caeee47578a65725dc842cc524ea922855eb1861e9"
+    },
+    {
+      "path": "assets/generated/police_body_pixel_95.png.import",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "31202e6c9ebed6a93073f0a5fb0151b9cd4533a42fe72da8a41cf22df5b33518"
+    },
+    {
+      "path": "docs/LOCALIZATION_94.md",
+      "status": "modified",
+      "before_sha256": "f661d40b1fbb3f4f1aba97d23582bf91ade51d3b132277fe008f83dec271d61c",
+      "sha256": "c35eb7764337a67b87d06e035113100dbe857f056dce683ee3048e7dd668d5f6"
+    },
+    {
+      "path": "docs/LOCALIZATION_TODO_96.csv",
+      "status": "modified",
+      "before_sha256": "cf469ef3a9b55a4f98813be9e9ed9c5a571ce34aed46b3cb1eeb0acb9a5f645d",
+      "sha256": "53914689bd0aba1cd1095abc438996d72034940402a571592ff2046e785f977c"
+    },
+    {
+      "path": "docs/strings_sources.csv",
+      "status": "modified",
+      "before_sha256": "755a56d258461e231fdb3be0d9227309d305c6cf17ef5d7b478761849655b7e6",
+      "sha256": "56bcc1eda7dd2ccd8a990a822c2840fae666c4ccc0f2a4196d18fbff093de210"
+    },
+    {
+      "path": "localization/display_aliases_97.json",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "a109537c3ff57e008bb41062569f2d2bcc2c962a9924296a8a753764cc842169"
+    },
+    {
+      "path": "localization/strings.csv",
+      "status": "modified",
+      "before_sha256": "4276aec2459548065162bad641b1ef467abb7ab3f20d8ece36f8fe2f9071a4c4",
+      "sha256": "a2cd461ccb72f88113ea629e0621f0b346f49dd15071d83d5659aa7e703d2f62"
+    },
+    {
+      "path": "project.godot",
+      "status": "modified",
+      "before_sha256": "31f5c249ee0f82bb8ca9a793e7cdb491a389bb52611d837af3f96dcb06f52f7d",
+      "sha256": "c2ba5ac505605e204104c46342d37067654a7028a7aa297d609d5e84176b5eb4"
+    },
+    {
+      "path": "scripts/bank_access.gd",
+      "status": "modified",
+      "before_sha256": "22da029561107c3cfd5ff8014949c81833a923e8f82aaad681bfb02d7d595539",
+      "sha256": "e1571ca04218091b01f55edae3ad1f49f99c1b0491dfb1d9e9e68c1bf6373086"
+    },
+    {
+      "path": "scripts/blackjack_table.gd",
+      "status": "modified",
+      "before_sha256": "c3146d7b5af6031daee9721a46998b3eb9ad0c80b65928d2a17840c509cb56c9",
+      "sha256": "ff8b0a546acadafe951660ebf66ee101b47697f1704ac77ebdaf03b4b7f0ad7e"
+    },
+    {
+      "path": "scripts/blackjack_ui.gd",
+      "status": "modified",
+      "before_sha256": "bc5c5fc4e85cbe849f2ba3c6f0fbf5e4d2fff739cb98fcebe1c9b4f10424e274",
+      "sha256": "1a206aa87fbeb14901ddffd77aa1abeb501381174cdb47e21ecef45deec0855b"
+    },
+    {
+      "path": "scripts/casino_emotion.gd",
+      "status": "modified",
+      "before_sha256": "f3ac58f39787d9ce4ae7b0d02ee0b75699f4d5aea02a278b937bafaaa551ab63",
+      "sha256": "b7cd633dccd3e2f64244c06ebbb139cdd4cca67ba67bf84664d442951c994943"
+    },
+    {
+      "path": "scripts/casino_result_board.gd",
+      "status": "modified",
+      "before_sha256": "63ddbe0c8b619bc15ade50e2014b779145a43c57cd2dc1279a823a0c998d6b34",
+      "sha256": "d8ed29b99050e0b3fc7319f77192450d8d2d320c335e90cecbb5baf2b9a33ff2"
+    },
+    {
+      "path": "scripts/casino_security_guard.gd",
+      "status": "modified",
+      "before_sha256": "94977883251d7db5767b3e5c805d6a6c5846924e3599e5fb3d0491448078a849",
+      "sha256": "543ce00d968b4de2f6135364be38e10b8122fa5dba8fd65d0f63aad71c8a9307"
+    },
+    {
+      "path": "scripts/city_npc.gd",
+      "status": "modified",
+      "before_sha256": "e82ee4f8d90957051cb01378d7987a31d98a2f962d89390432fdf30fbbd03d52",
+      "sha256": "14bf3578cdc36c875055587dfea5fee8d30621af81de127a7c91dcb0968cdc86"
+    },
+    {
+      "path": "scripts/city_streamer.gd",
+      "status": "modified",
+      "before_sha256": "248f425c32941177aa34bdadbb4d52f0d3a7a4f1eba21cbf1f5b2add8850402a",
+      "sha256": "9d72522c0706082ccc8cabf6ea9045ad47d7b851efc7ad0e1e91624e1b12cf65"
+    },
+    {
+      "path": "scripts/combat_health_bar.gd",
+      "status": "modified",
+      "before_sha256": "865d23e71d2e1d1c57cf1810d57f55b4b4d57bea074b8e46b322e7ee79af0668",
+      "sha256": "76f56684fd03035d9e2f90554ed04a73d8eb2325039c44c6ff5adace8a577737"
+    },
+    {
+      "path": "scripts/combat_round_button.gd",
+      "status": "modified",
+      "before_sha256": "d228bde5ea9f0ed98894e8afe58c010c6cf0fc18fcf35f73cd8ea1412a50f7d3",
+      "sha256": "fd1ef136e0dbc4e78ac0ec7eb48f2d7a8476bdf3f2a9a19045095de4a510839f"
+    },
+    {
+      "path": "scripts/dialog_pages_67.gd",
+      "status": "modified",
+      "before_sha256": "e8a9688be03275bd84136b1ef5633067285d69f60ce36d8172d9a96df4afa419",
+      "sha256": "99fc5ae336278ba3eba83fb3c5021baa9b782972d0e83ab60deaf10eccdd5b77"
+    },
+    {
+      "path": "scripts/dialogue_typewriter.gd",
+      "status": "modified",
+      "before_sha256": "199be93d73231700433da0996827808d516f0e42d48a21166963ddf15df25286",
+      "sha256": "e69b65ebdfeca44268a454b3d8d7873ee8efb3ded96a831479b909aa93631cfc"
+    },
+    {
+      "path": "scripts/event_npc_52.gd",
+      "status": "modified",
+      "before_sha256": "b9d8d7456404d2f9a9a58688db5d7eb23b757d40989601dccfe2149668242d3c",
+      "sha256": "ab139042195b2cf481adce75d9bfadd836cb46aea875921be5663f0ae895c54b"
+    },
+    {
+      "path": "scripts/game.gd",
+      "status": "modified",
+      "before_sha256": "12c922c2836ba7b80ddf5a334c2e4910d33acca224898e4f847b3bf0f4904dc9",
+      "sha256": "425990fac350e5904375a20bfebf5cd9cc940df2e3a4ee4ed12f57dff162eb63"
+    },
+    {
+      "path": "scripts/ghetto_medic.gd",
+      "status": "modified",
+      "before_sha256": "617c313bf7784d4233cb411d2c7e9e2fab64b0cead9279c06399912083d2fa53",
+      "sha256": "e8e708a9880611b02b147d63d80de3bc4ded6e72d7d58356b47ed26180815a10"
+    },
+    {
+      "path": "scripts/ghetto_npc.gd",
+      "status": "modified",
+      "before_sha256": "5dbd158f22ab3a6f7678b158e74d63e833a254eda157284773cfa4f0bb4e29b5",
+      "sha256": "5e0507387a06e77b0056d11b9c97d82694981c7381dd1a90d60d0e826b8e6202"
+    },
+    {
+      "path": "scripts/guard.gd",
+      "status": "modified",
+      "before_sha256": "b174598e8ca50a5dc693d6f6c3a41d9cbb03c6387f1707ac0f6c1ae3a670a8a1",
+      "sha256": "f6dc003b0f3becdfcea9a49498ebcb464d999d22bee291e04e252df9a320de7c"
+    },
+    {
+      "path": "scripts/gunsmith_56.gd",
+      "status": "modified",
+      "before_sha256": "104a83f9e3f930ecb6769ddba783dbdc9dc831adb90375070eacad5e52d1eb97",
+      "sha256": "9f0d19278f7e7110e2a2f7ab8c290aff5e919f06bfe763992410297ef108acbe"
+    },
+    {
+      "path": "scripts/heist/drill_minigame.gd",
+      "status": "modified",
+      "before_sha256": "b32fa709cb0a5e70e2cbf23a094906331d415c39ab3050d2eabe65e0bfe47458",
+      "sha256": "c45913243c397fd337365817272a992038be67c3ccb5bb6addfb4cbd9329cdea"
+    },
+    {
+      "path": "scripts/i18n_94.gd",
+      "status": "modified",
+      "before_sha256": "7015990948b8f817bf4c9139e27ee7ee06cac0e1c9dc3137874bcb047c9bace1",
+      "sha256": "894a8357d41b8ae7a125d00bf44e7578e16aad58002e5d50c44094caf646473a"
+    },
+    {
+      "path": "scripts/i18n_94.gd.uid",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "3affe1d0dcd613615bb2b0fd1634c38ccb5419c51ae7d7862ac11df071999254"
+    },
+    {
+      "path": "scripts/local_incidents_70.gd",
+      "status": "modified",
+      "before_sha256": "b414090979eab5fcf47926ef6cf1c4a16054f7f70b2ae556b9f9255a03913c06",
+      "sha256": "bcc7d923ac13315582dec4481fd7aa586c43207fdf7e6d89888cb75e6784dbc9"
+    },
+    {
+      "path": "scripts/localized_initial_97.gd",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "0e33c802943f405b137e824e786f258173ecacdf9ed90539fb00ac1e8aa0a309"
+    },
+    {
+      "path": "scripts/localized_initial_97.gd.uid",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "43d9673d775763356dae56fb7145cc2bc00ab121fe02d5e4f35e3d18a05de69f"
+    },
+    {
+      "path": "scripts/navigation_52.gd",
+      "status": "modified",
+      "before_sha256": "448d62440b947ec2f96e7d4d5af7ba02fb1aec93f7577c3529e6974545d8065e",
+      "sha256": "a5fb242db6ec0798bdc4965be4c723d60ebbb27297bae6f96db6b967712c6c01"
+    },
+    {
+      "path": "scripts/nc_walkers_41.gd",
+      "status": "modified",
+      "before_sha256": "df3594fac0185aa22d3e85d7f3ce7638bdbcee8c18d3e51ac5fd880cee9b161d",
+      "sha256": "81313e373938898f0b73f784b9d0b6baa00aa6874dd39da31a8633ad7e04ae7a"
+    },
+    {
+      "path": "scripts/npc_body_state.gd",
+      "status": "modified",
+      "before_sha256": "7cb0e8b4b467a9780638ee8c4eb9dbb2cc424aed6945df8d8db47866c4c0c508",
+      "sha256": "782dcc1e58bb5a9d4b21e700a483739ab402efacff624fbd4919ec7546f5d808"
+    },
+    {
+      "path": "scripts/outskirts.gd",
+      "status": "modified",
+      "before_sha256": "1fb5452789d53df712b7b802beb0895a976f9850a8dedb826fecdc75fa7fa660",
+      "sha256": "49afda8e700e82bedef8f34c6164116a15d6936421938916014f993a7f403de3"
+    },
+    {
+      "path": "scripts/outskirts_minimap.gd",
+      "status": "modified",
+      "before_sha256": "ed770ed78f40af11ea4e0975f650f667f1c6fac6b4f5c3fbb649b59a51322fc1",
+      "sha256": "1a268807d442a9f5755079febf25cc623b059a12c69c927b5fb96015487e08ed"
+    },
+    {
+      "path": "scripts/player.gd",
+      "status": "modified",
+      "before_sha256": "19db59c070a33579c77bf99f2ed324d39a75c864fe5fabc4b477744b43b87901",
+      "sha256": "9e26174609422046091d1bf1733c10eabd018242e9795eee583f1286a6c6fda1"
+    },
+    {
+      "path": "scripts/police_antistuck_93.gd.uid",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "04e076fb8189706cf0e1e47fc0aaae276ee6c935528c16e12785537a7c352529"
+    },
+    {
+      "path": "scripts/roulette_chips.gd",
+      "status": "modified",
+      "before_sha256": "69a91c10d1a275d94e1c78808c8f3360414ecc09a94d8b4fe60950d95d6cfa34",
+      "sha256": "4e2a7da7754c0c18ae46a46f038d40086989b824a9cf0ca9c39bb148e49f92b3"
+    },
+    {
+      "path": "scripts/roulette_ui.gd",
+      "status": "modified",
+      "before_sha256": "755c523b463930b1eddcc56716257e9e7b11d856955a7e8e9ea63e53f59a8e63",
+      "sha256": "313df821e803d4a57ebb31a438677f03f0170208b4bdc9563c69c07b9980b670"
+    },
+    {
+      "path": "scripts/runtime_translation_97.gd",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "ebd2d359e72a84c7e29dcf958f77cfcf6c7e4406c3629b43557a62d8cfe89d12"
+    },
+    {
+      "path": "scripts/runtime_translation_97.gd.uid",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "0a2f906cc975341cc03a813dc14d4ba7ceb07c8c0d38a95b67d856ca506b175e"
+    },
+    {
+      "path": "scripts/save_migrations_94.gd.uid",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "34e472e9a476027bfabc0d6896959edc0ddb6afa24b508ad51b6e45c92a5b10c"
+    },
+    {
+      "path": "scripts/street_combat.gd",
+      "status": "modified",
+      "before_sha256": "d18ee2b28beda46a1362d681b203bfe9e434a74bf78d9d0a8c2fda2d7d27cf8a",
+      "sha256": "45e9b24d93f3e7ecac7681af564976c8dae533f128d95fe53313a2252d9c3724"
+    },
+    {
+      "path": "scripts/taxi_depot_64.gd",
+      "status": "modified",
+      "before_sha256": "a7b2a513a6388fe814b985b863b66e98d3fac115773e8a0cf4078043bbe0f8a4",
+      "sha256": "0637b0555d848747177e781d5e6d48bfbf3f863271b623427904cb95c2c888f0"
+    },
+    {
+      "path": "tests/LOCALIZATION_COVERAGE_97.json",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "a203535563cb4bc33e6f96fe079eb7e6cc262833bdcc218db34c00edda484d85"
+    },
+    {
+      "path": "tests/QA_96.json",
+      "status": "modified",
+      "before_sha256": "72e07d9fea32ab34de2b3c228218f863016c369fa13ce9615c42ae16925d6601",
+      "sha256": "c25ec5f54d83ae94b2def13cc8d60072d495e02329202b2276c3ae434b3a5f0d"
+    },
+    {
+      "path": "tests/QA_97.json",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "91034fcd265558a53c4703043b4eec8b31a819e18eeaabe37ad97b551cf8cc6c"
+    },
+    {
+      "path": "tests/localization_cases_97.json",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "66f6552d37c54e383010536c38650831b7fb2f06c4ea794693f5b94ac4f09203"
+    },
+    {
+      "path": "tests/qa97/export-runtime.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "ac68cc30bc024c4ae127d699ad5442e0feef12ad40dfccf5cd6e9d30928221c9"
+    },
+    {
+      "path": "tests/qa97/hulls.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "37a0ae693680fe2eb5065b7007bfcd737c2d3807780c668e7fa02764358ba7bb"
+    },
+    {
+      "path": "tests/qa97/import-release.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "158dc26483d8d869bb4480668f32464988ed3003b2875bc33b61e42167002daa"
+    },
+    {
+      "path": "tests/qa97/incident-save.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "49fd5782dad08b348e4f071a375b0b33d8eca2325e654feafab2367fd75fde2e"
+    },
+    {
+      "path": "tests/qa97/incidents.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "452a1d48bffb767d6e67ffdd1a49a4b31557893f376db4465a88c415521db936"
+    },
+    {
+      "path": "tests/qa97/language.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "e9be32cb83439dfc010225b355651e9beaab46cf94aed25c58f3743013442bb3"
+    },
+    {
+      "path": "tests/qa97/market.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "7ad879ef609728490db1f2165ac341c4432c76bb8f5e45fd36f5eeb04e36640d"
+    },
+    {
+      "path": "tests/qa97/scenes.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "f43c217dec84fc36e9b1a56c6b979007c5de7191aa95a08b33444d65a86993ac"
+    },
+    {
+      "path": "tests/qa97/traffic-flow.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "6a72520ee7d48b9a1baaeac3378547e517f0b4a1ebf86a5c7b8dca54691d06fa"
+    },
+    {
+      "path": "tests/qa97/v95.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "d76afd494233a143bcc0461d9c135e47a442e409892b2e709c2b9e186f4b6f5f"
+    },
+    {
+      "path": "tests/qa97/v96.log",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "ebefe74fe875c0d8a614d44e4b0d032dbc9b90d08aef47ea6b1afdf0eb3d99d1"
+    },
+    {
+      "path": "tests/test_localization_97.gd",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "ad019b70bf4cef219264c5fc3f58109cc7155d8a9a9dcbed7434a3526a0261d8"
+    },
+    {
+      "path": "tests/test_scenes_combat_97.gd",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "e9f507b398bca969588b97f11bad042faaf9262fa6da5f19bfcb16d20cdf9f2a"
+    },
+    {
+      "path": "tests/test_v95_fixes.gd",
+      "status": "modified",
+      "before_sha256": "c1875a507a6e5dc770e9f1892d316248a2c4ccbcdd449c0a25da38ec1553ba45",
+      "sha256": "0e2be73bcee2dde830dca00870095e53142606518e98ed66dde06fcc6bd169b3"
+    },
+    {
+      "path": "tests/test_v96_regressions.gd",
+      "status": "modified",
+      "before_sha256": "45829ac72faab24f21a614711885bf6398c38d877cabe0bdb00d3136d3f9edb6",
+      "sha256": "92cbdfbb8b75dd8e9d86c502dffaf7d21d38e7f21e04cee4fa4eae24869200b5"
+    },
+    {
+      "path": "tools/build_localization_97.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "78005cdf2d31c65481e53e76ba49285046749a21006cf755a66fb62ccb59815d"
+    },
+    {
+      "path": "tools/run_checks_97.py",
+      "status": "added",
+      "before_sha256": null,
+      "sha256": "fbb15c81326b44efcd2eb1b3f1defe93a3d3f5244dda24c941e2a129f919ad28"
+    },
+    {
+      "path": "tools/validate_v96.py",
+      "status": "modified",
+      "before_sha256": "794af808c3a6613c7c37bb6eccb87f5b70b5d5b5833b2d724187b49a50dbdff5",
+      "sha256": "38c0d36d3c68f90d46a5386a783eb99b07265f9552c51f94fa771eb1b4eff124"
+    }
+  ],
+  "deleted": [],
+  "original_body_pixels_unchanged": true,
+  "body_rgba_sha256": "0e2dc69573960bb56a4691fb89ffbccf46d9e7834cd2235ce2d996c01690f28b",
+  "tests": "tests/QA_97.json"
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#18252b"/><stop offset="1" stop-color="#0d151a"/></linearGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#b7c7c2"/><stop offset="1" stop-color="#728684"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#70c9d8" stop-opacity=".88"/><stop offset="1" stop-color="#263e49"/></linearGradient>
+    <pattern id="tiles" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ecf1e7" stroke-width="2" opacity=".22"/>
+      <path d="M3 61H61" stroke="#31494c" stroke-width="1" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#091116"/>
+  <rect x="28" y="100" width="1544" height="770" fill="url(#floor)"/>
+  <rect x="28" y="100" width="1544" height="770" fill="url(#tiles)"/>
+  <rect width="1600" height="112" fill="url(#wall)"/>
+  <rect x="475" y="18" width="650" height="64" rx="12" fill="#202e33" stroke="#7b6c4a" stroke-width="4"/>
+  <text x="800" y="61" text-anchor="middle" fill="#f4d279" font-family="sans-serif" font-size="30" font-weight="700" letter-spacing="6">НОЧНОЙ ТЕХНО-МАРКЕТ</text>
+  <path d="M28 870H1572" stroke="#d4ae56" stroke-width="7" opacity=".7"/>
+  <rect x="702" y="840" width="196" height="60" fill="url(#glass)" stroke="#20343c" stroke-width="8"/>
+
+  <g stroke="#253238" stroke-width="9">
+    <rect x="80" y="220" width="132" height="490" rx="12" fill="#435356"/>
+    <rect x="390" y="245" width="106" height="410" rx="10" fill="#45565a"/>
+    <rect x="700" y="245" width="106" height="410" rx="10" fill="#45565a"/>
+    <rect x="1010" y="245" width="106" height="410" rx="10" fill="#45565a"/>
+    <rect x="1330" y="205" width="174" height="520" rx="14" fill="url(#glass)"/>
+  </g>
+  <g stroke="#d7e0dc" stroke-width="4" opacity=".82">
+    <path d="M89 312H203M89 408H203M89 504H203M89 600H203"/>
+    <path d="M399 345H487M399 455H487M399 565H487M709 345H797M709 455H797M709 565H797"/>
+    <path d="M1019 345H1107M1019 455H1107M1019 565H1107"/>
+    <path d="M1340 310H1494M1340 420H1494M1340 530H1494M1340 640H1494"/>
+  </g>
+  <g fill="#dda844" stroke="#805e2c" stroke-width="3">
+    <rect x="105" y="238" width="34" height="57" rx="7"/><rect x="153" y="238" width="34" height="57" rx="7"/>
+    <rect x="414" y="264" width="30" height="60" rx="6"/><rect x="452" y="264" width="30" height="60" rx="6"/>
+    <rect x="724" y="264" width="30" height="60" rx="6"/><rect x="762" y="264" width="30" height="60" rx="6"/>
+    <rect x="1034" y="264" width="30" height="60" rx="6"/><rect x="1072" y="264" width="30" height="60" rx="6"/>
+  </g>
+  <g fill="#e9e5d3" opacity=".9">
+    <rect x="1340" y="222" width="70" height="72" rx="8"/><rect x="1420" y="222" width="70" height="72" rx="8"/>
+    <rect x="1340" y="332" width="70" height="72" rx="8"/><rect x="1420" y="332" width="70" height="72" rx="8"/>
+    <rect x="1340" y="442" width="70" height="72" rx="8"/><rect x="1420" y="442" width="70" height="72" rx="8"/>
+  </g>
+  <g>
+    <rect x="280" y="740" width="300" height="76" rx="12" fill="#39474a" stroke="#202d32" stroke-width="8"/>
+    <rect x="302" y="754" width="256" height="44" rx="6" fill="#667a7a"/>
+    <path d="M310 806H550" stroke="#efc96b" stroke-width="5"/>
+  </g>
+  <g fill="#f5df9e" opacity=".74"><circle cx="300" cy="260" r="5"/><circle cx="610" cy="260" r="5"/><circle cx="920" cy="260" r="5"/><circle cx="1240" cy="260" r="5"/></g>
+</svg>
